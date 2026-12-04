@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nelisi Tavares Andrelino – Portfolio BTS SIO SLAM</title>
+<meta name="description" content="Portfolio de Nelisi Tavares Andrelino Ture, étudiant en BTS SIO option SLAM à l'ESTIAM Paris : parcours, réalisations E5 et E6, veille technologique.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+<style>
+/* ===== 1. COULEURS ET BASE (change les couleurs ici) ===== */
+:root{
+--bg:#faf7ff;
+--panel:#ffffff;
+--ink:#1c1a24;
+--mute:#5b5668;
+--line:#e4dcf2;
+--acc:#7c3aed;
+--acc2:#db2777;
+--warm:#d97706;
+--pink:#e11d48;
+--soft:#efe8fb;
+--ok:#059669;
+color-scheme:light
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.7 "Manrope","Segoe UI",Arial,sans-serif}
+h1,h2,h3,h4{margin:0;line-height:1.2}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+section{padding:64px 0;border-top:1px solid var(--line)}
+h2{font-size:1.9rem;font-weight:800;margin-bottom:8px}
+.sub{color:var(--mute);margin:0 0 32px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px 24px}
+
+/* ===== 2. MENU ===== */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:6px;overflow-x:auto;padding-top:12px;padding-bottom:12px}
+nav b{margin-right:auto;padding-right:16px;white-space:nowrap}
+nav a{color:var(--mute);text-decoration:none;font-size:.92rem;padding:4px 10px;white-space:nowrap}
+nav a.on{color:var(--acc);font-weight:700}
+
+/* ===== 3. ACCUEIL ===== */
+header{padding:clamp(48px,9vw,96px) 0}
+header .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.tag{display:inline-block;background:var(--soft);color:var(--acc);font-weight:700;font-size:.9rem;padding:4px 14px;border-radius:99px;margin-bottom:18px}
+h1{font-size:clamp(2.3rem,6vw,3.8rem);font-weight:800;letter-spacing:-.03em}
+h1 span{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+header p{color:var(--mute);font-size:1.15rem;margin:18px 0 28px;max-width:30em}
+.btn{display:inline-block;padding:12px 22px;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;border-radius:8px;font-weight:700;text-decoration:none;margin:0 8px 8px 0;transition:transform .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn.alt{background:none;color:var(--ink);border:1px solid var(--line)}
+.btn.petit{padding:8px 16px;font-size:.9rem}
+.code{color:#e4e4e7;background:#0d0a14;border:1px solid var(--line);border-radius:12px;padding:20px 22px;font:.9rem/1.7 ui-monospace,Consolas,monospace;overflow-x:auto;margin:0}
+.code i{color:#c4a8ff;font-style:normal}
+.code em{color:#e9c98a;font-style:normal}
+.cur{display:inline-block;width:8px;height:1em;background:#c4a8ff;vertical-align:-2px;animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+
+/* ===== 4. COMPÉTENCES (barres et anneaux animés) ===== */
+.bar{margin-bottom:18px}
+.bar div{display:flex;justify-content:space-between;margin-bottom:6px}
+.bar .track{display:block;height:8px;background:var(--line);border-radius:9px;overflow:hidden}
+.bar .fill{display:block;position:relative;height:100%;width:0;background:linear-gradient(90deg,var(--acc),var(--acc2));border-radius:9px;transition:width 1.4s cubic-bezier(.2,.7,.2,1)}
+.bar .fill::after{content:"";position:absolute;top:0;bottom:0;width:40px;left:-40px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.7),transparent);animation:shine 2.8s 1.6s infinite}
+.bar:nth-of-type(2) .fill{background:linear-gradient(90deg,#a78bfa,var(--pink))}
+.bar:nth-of-type(3) .fill{background:linear-gradient(90deg,var(--warm),var(--pink))}
+.bar:nth-of-type(4) .fill{background:linear-gradient(90deg,var(--acc2),var(--acc))}
+.bar:nth-of-type(5) .fill{background:linear-gradient(90deg,#ffd86b,var(--warm))}
+.niveau{margin:-8px 0 20px;color:var(--mute);font-size:.93rem}
+.niveau b{color:var(--warm)}
+@keyframes shine{to{left:110%}}
+
+.rings{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:16px;margin-top:28px}
+.ring{text-align:center}
+.ring svg{width:110px;height:110px;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:9}
+.ring .bg{stroke:var(--line)}
+.ring .val{stroke:var(--acc2);stroke-linecap:round;stroke-dasharray:283;stroke-dashoffset:283;transition:stroke-dashoffset 1.6s cubic-bezier(.2,.7,.2,1)}
+.ring .num{margin-top:-72px;height:72px;font-weight:800;font-size:1.3rem}
+.ring p{margin:0;color:var(--mute);font-size:.9rem}
+
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.tags li{background:var(--soft);padding:4px 12px;border-radius:99px;font-size:.9rem;transition:transform .2s,background .2s}
+.tags li:hover{background:var(--acc);color:#fff;transform:translateY(-3px)}
+.tags li a{color:inherit;text-decoration:none}
+.js .tags li{opacity:0;transform:scale(.6)}
+.js .in .tags li,.js .tags.in li{opacity:1;transform:none;transition:opacity .4s,transform .4s cubic-bezier(.3,1.6,.5,1)}
+
+.qualites{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-top:28px}
+.qualites .card{transition:transform .25s,border-color .25s}
+.qualites .card:hover{transform:translateY(-5px);border-color:var(--acc)}
+.qualites h4{margin-bottom:4px}
+.qualites .card:nth-child(1){border-top:3px solid var(--acc)}
+.qualites .card:nth-child(2){border-top:3px solid var(--acc2)}
+.qualites .card:nth-child(3){border-top:3px solid var(--warm)}
+.qualites .card:nth-child(4){border-top:3px solid var(--pink)}
+.qualites p{margin:0;color:var(--mute);font-size:.93rem}
+
+/* ===== 5. PARCOURS (frise) ===== */
+.tl{list-style:none;margin:0 0 30px;padding:0 0 0 22px;border-left:2px solid var(--line)}
+.tl li{position:relative;padding-bottom:22px}
+.tl li::before{content:"";position:absolute;left:-29px;top:.45em;width:12px;height:12px;border-radius:50%;background:var(--acc2)}
+.tl time{font-size:.88rem;color:var(--mute)}
+.tl h4{margin:2px 0}
+.tl p{margin:0;color:var(--mute)}
+h3.blk{margin-bottom:16px}
+
+/* ===== 6. CARTES, E5, E6 ===== */
+.card h4{margin:16px 0 4px}
+.card h3+h4{margin-top:12px}
+.card p{margin:0;color:var(--mute)}
+.card ul.list{margin:10px 0 0;padding-left:1.2em;color:var(--mute)}
+.card ul.list li{margin-bottom:6px}
+.etiquette{display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.04em;color:var(--acc);background:var(--soft);padding:3px 10px;border-radius:6px;margin-bottom:10px}
+.etiquette.attente{color:var(--warm);background:#fff4e0}
+.liens{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+
+/* Tableau compétences × réalisations (E5) */
+.tableau-wrap{overflow-x:auto;margin-top:8px}
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:.93rem}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:center}
+th{background:var(--soft);font-weight:800;font-size:.85rem}
+td:first-child,th:first-child{text-align:left}
+td.oui{color:var(--ok);font-weight:800}
+td.non{color:#c8c2d6}
+.legende{font-size:.88rem;color:var(--mute);margin-top:10px}
+
+.realisations{display:grid;gap:24px}
+.realisation{border-left:4px solid var(--acc)}
+.realisation.r2{border-left-color:var(--warm)}
+.realisation .grid2{gap:24px;margin-top:6px}
+.captures{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.captures img{width:100%;border:1px solid var(--line);border-radius:8px}
+.capture-vide{display:flex;align-items:center;justify-content:center;min-height:120px;border:2px dashed var(--line);border-radius:8px;color:var(--mute);font-size:.88rem;text-align:center;padding:10px}
+
+/* ===== 7. VEILLE ===== */
+.articles{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.articles li a{display:block;text-decoration:none;color:var(--ink)}
+.articles li .card{transition:transform .2s,border-color .2s}
+.articles li a:hover .card{transform:translateY(-3px);border-color:var(--acc)}
+.articles small{display:block;color:var(--mute);margin-top:4px}
+.maj{font-size:.85rem;color:var(--mute);margin:8px 0 16px}
+
+/* ===== 8. CONTACT ET PIED ===== */
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.contact h4{color:var(--mute);font-weight:500;font-size:.9rem;margin:0 0 4px}
+.contact a,.contact p{font-weight:700;color:var(--ink);word-break:break-word}
+.contact a{color:var(--acc)}
+.contact a[href^="mailto"]{white-space:nowrap;font-size:.95rem}
+footer{padding:30px 0 40px;border-top:1px solid var(--line);color:var(--mute);font-size:.9rem;text-align:center}
+
+/* ===== 9. APPARITION AU SCROLL ===== */
+.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}
+.js .reveal.in{opacity:1;transform:none}
+
+@media(max-width:760px){header .wrap,.grid2{grid-template-columns:1fr}}
+@media(max-width:400px){.contact a[href^="mailto"]{font-size:.85rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .reveal,.js .tags li{opacity:1;transform:none}}
+</style>
+
+<script>document.documentElement.classList.add("js")</script>
+</head>
+
+<body>
+
+<!-- ===== MENU : toutes les sections du portfolio ===== -->
+<nav>
+<div class="wrap">
+<b>Nelisi T. A.</b>
+<a href="#about">Présentation</a>
+<a href="#competences">Compétences</a>
+<a href="#parcours">Parcours</a>
+<a href="#e5">E5</a>
+<a href="#e6">E6</a>
+<a href="#veille">Veille</a>
+<a href="#alternance">Alternance</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<!-- ===== ACCUEIL ===== -->
+<header>
+<div class="wrap">
+<div>
+<span class="tag">BTS SIO · Option SLAM · ESTIAM Paris</span>
+<h1>Nelisi <span>Tavares Andrelino</span></h1>
+<p>Étudiant en développement, je crée des applications web et logicielles, de l’analyse du besoin jusqu’aux tests.</p>
+<a class="btn" href="#e6">Voir mes réalisations</a>
+<a class="btn alt" href="CV-Nelisi-Tavares-Andrelino.pdf" target="_blank" rel="noopener">Mon CV (PDF)</a>
+</div>
+
+<pre class="code" aria-label="Résumé de profil"><i>const</i> profil = {
+  prenom: <em>"Nelisi"</em>,
+  formation: <em>"BTS SIO SLAM"</em>,
+  interets: [<em>"Web"</em>, <em>"Logiciel"</em>,
+             <em>"Sécurité"</em>],
+  recherche: <em>"Alternance"</em>
+};<span class="cur"></span></pre>
+</div>
+</header>
+
+<main>
+
+<!-- ===== PRÉSENTATION ===== -->
+<section id="about">
+<div class="wrap">
+<h2 class="reveal">Présentation</h2>
+<p class="sub reveal">Qui je suis et ce que je sais faire.</p>
+<div class="reveal">
+<p>Je prépare le BTS Services Informatiques aux Organisations, option Solutions Logicielles et Applications Métiers, à l’ESTIAM Paris. J’aime transformer un besoin en application qui fonctionne : analyser, modéliser, coder, tester et corriger.</p>
+<p>Après un Bac Pro MELEC et deux stages d’électricien, je me suis tourné vers le développement. Du terrain, je garde la rigueur, le respect des règles de sécurité et le sens du travail bien fini. Je recherche une alternance pour poursuivre en licence professionnelle ou Bachelor en développement informatique.</p>
+</div>
+</div>
+</section>
+
+<!-- ===== COMPÉTENCES ===== -->
+<section id="competences">
+<div class="wrap">
+<h2 class="reveal">Compétences</h2>
+<p class="sub reveal">Les langages et outils que j’utilise en cours et en projet.</p>
+
+<div class="grid2">
+<div class="card reveal" id="bars">
+<h3 style="margin-bottom:18px">Langages</h3>
+<p class="niveau">Niveau <b>débutant</b> : je progresse avec les cours et mes projets.</p>
+<!-- data-niveau = pourcentage. Modifie les chiffres ici -->
+<div class="bar" data-niveau="55"><div>HTML / CSS <b class="pct">0%</b></div><span class="track"><span class="fill"></span></span></div>
+<div class="bar" data-niveau="35"><div>PHP <b class="pct">0%</b></div><span class="track"><span class="fill"></span></span></div>
+<div class="bar" data-niveau="35"><div>Java <b class="pct">0%</b></div><span class="track"><span class="fill"></span></span></div>
+<div class="bar" data-niveau="40"><div>SQL / MySQL <b class="pct">0%</b></div><span class="track"><span class="fill"></span></span></div>
+<div class="bar" data-niveau="30"><div>JavaScript <b class="pct">0%</b></div><span class="track"><span class="fill"></span></span></div>
+</div>
+
+<div class="reveal">
+<h3 style="margin-bottom:16px">Outils</h3>
+<ul class="tags">
+<li>HTML5</li><li>CSS3</li><li>PHP</li><li>Java</li><li>MySQL</li><li>phpMyAdmin</li>
+<li>XAMPP</li><li>Bootstrap</li><li>Git</li><li>GitHub</li>
+</ul>
+<div class="rings" id="rings">
+<!-- data-niveau = pourcentage de l’anneau -->
+<div class="ring" data-niveau="40"><svg viewBox="0 0 100 100"><circle class="bg" cx="50" cy="50" r="45"/><circle class="val" cx="50" cy="50" r="45"/></svg><div class="num">0%</div><p>Git</p></div>
+<div class="ring" data-niveau="45"><svg viewBox="0 0 100 100"><circle class="bg" cx="50" cy="50" r="45"/><circle class="val" cx="50" cy="50" r="45"/></svg><div class="num">0%</div><p>Modélisation</p></div>
+</div>
+</div>
+</div>
+
+<div class="qualites">
+<div class="card reveal"><h4>Curiosité</h4><p>J’apprends vite de nouvelles technologies.</p></div>
+<div class="card reveal"><h4>Rigueur</h4><p>Je teste et je corrige mon code.</p></div>
+<div class="card reveal"><h4>Autonomie</h4><p>Je cherche seul avant de demander.</p></div>
+<div class="card reveal"><h4>Esprit d’équipe</h4><p>Je travaille en groupe avec Git.</p></div>
+</div>
+</div>
+</section>
+
+<!-- ===== PARCOURS : formation, expériences, langues (base de l'épreuve E5) ===== -->
+<section id="parcours">
+<div class="wrap">
+<h2 class="reveal">Mon parcours</h2>
+<p class="sub reveal">Formation, expériences et langues.</p>
+<div class="grid2">
+<div class="reveal">
+<h3 class="blk">Formation</h3>
+<ul class="tl">
+<li><time>2025 – 2027</time><h4>BTS SIO option SLAM</h4><p>ESTIAM, Paris</p></li>
+<li><time>2022 – 2024</time><h4>Bac Pro MELEC</h4><p>Lycée Pierre de Coubertin, Meaux</p></li>
+</ul>
+<h3 class="blk">Expériences</h3>
+<ul class="tl">
+<li><time>Novembre 2024 – Juin 2025</time><h4>Stage électricien</h4><p>PROXISERVE, Stains · Préparation du matériel, tirage de câbles, installation de prises et d’interrupteurs, remplacement de fusibles</p></li>
+<li><time>Janvier 2024 – Juin 2024</time><h4>Stage électricien</h4><p>BTB GES, Chessy · Tirage de câbles, test d’installation au multimètre, vérification des disjoncteurs, repérage sur un tableau électrique</p></li>
+<!-- À AJOUTER : ton stage de BTS SIO (entreprise, dates, missions) -->
+</ul>
+</div>
+<div class="reveal">
+<h3 class="blk">Langues</h3>
+<p style="margin:0 0 30px;color:var(--mute)">Français : langue maternelle<br>Anglais : niveau B1<br>Espagnol : niveau B1</p>
+<a class="btn" href="CV-Nelisi-Tavares-Andrelino.pdf" target="_blank" rel="noopener">Télécharger mon CV (PDF)</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ===== E5 : parcours de professionnalisation + tableau des compétences ===== -->
+<section id="e5">
+<div class="wrap">
+<h2 class="reveal">Épreuve E5</h2>
+<p class="sub reveal">Support et mise à disposition de services informatiques : mes réalisations et les compétences qu’elles mobilisent.</p>
+
+<div class="grid2 reveal" style="margin-bottom:32px">
+<div class="card">
+<span class="etiquette">R1</span>
+<h3>HelpDesk : application de ticketing</h3>
+<p style="margin-top:8px">Les utilisateurs signalent un incident informatique et suivent sa résolution ; les techniciens attribuent, traitent et clôturent les tickets.</p>
+<p style="margin-top:8px"><small>Productions : application PHP/MySQL, base de données, documentation d’installation.</small></p>
+</div>
+<div class="card">
+<span class="etiquette">R2</span>
+<h3>Portfolio professionnel</h3>
+<p style="margin-top:8px">Conception et mise en ligne de ce site pour présenter mon parcours, mes réalisations et ma veille.</p>
+<p style="margin-top:8px"><small>Productions : site HTML/CSS/JavaScript publié sur GitHub Pages.</small></p>
+</div>
+<div class="card">
+<span class="etiquette">R3</span>
+<h3>Veille technologique automatisée</h3>
+<p style="margin-top:8px">Suivi de l’actualité sur l’IA dans le développement : collecte automatique d’articles par flux RSS.</p>
+<p style="margin-top:8px"><small>Productions : script PHP, tâche planifiée GitHub Actions, section Veille.</small></p>
+</div>
+<div class="card">
+<span class="etiquette attente">R4 · À COMPLÉTER</span>
+<h3>[Réalisation en stage ou en cours]</h3>
+<p style="margin-top:8px">[Décris en deux phrases le besoin, ce que tu as fait, et le résultat.]</p>
+</div>
+</div>
+
+<h3 class="reveal" style="margin-bottom:8px">Compétences mobilisées</h3>
+<div class="tableau-wrap reveal">
+<table>
+<thead>
+<tr><th>Compétence du bloc 1</th><th>R1</th><th>R2</th><th>R3</th><th>R4</th></tr>
+</thead>
+<tbody>
+<tr><td>Gérer le patrimoine informatique</td><td class="oui">✔</td><td class="non">–</td><td class="non">–</td><td></td></tr>
+<tr><td>Répondre aux incidents et aux demandes d’assistance et d’évolution</td><td class="oui">✔</td><td class="non">–</td><td class="non">–</td><td></td></tr>
+<tr><td>Développer la présence en ligne de l’organisation</td><td class="non">–</td><td class="oui">✔</td><td class="non">–</td><td></td></tr>
+<tr><td>Travailler en mode projet</td><td class="oui">✔</td><td class="oui">✔</td><td class="non">–</td><td></td></tr>
+<tr><td>Mettre à disposition des utilisateurs un service informatique</td><td class="oui">✔</td><td class="oui">✔</td><td class="non">–</td><td></td></tr>
+<tr><td>Organiser son développement professionnel</td><td class="non">–</td><td class="non">–</td><td class="oui">✔</td><td></td></tr>
+</tbody>
+</table>
+</div>
+<p class="legende reveal">Le détail de chaque réalisation figure dans mon tableau de synthèse officiel.
+<a href="tableau-de-synthese-E5.xlsx">Télécharger le tableau de synthèse (.xlsx)</a></p>
+</div>
+</section>
+
+<!-- ===== E6 : les deux réalisations professionnelles ===== -->
+<section id="e6">
+<div class="wrap">
+<h2 class="reveal">Épreuve E6</h2>
+<p class="sub reveal">Conception et développement d’applications : mes deux réalisations professionnelles.</p>
+
+<div class="realisations">
+
+<!-- Réalisation 1 -->
+<article class="card realisation reveal">
+<span class="etiquette">RÉALISATION 1</span>
+<h3>HelpDesk : application web de gestion de tickets</h3>
+<p style="margin-top:10px">Application permettant aux utilisateurs de signaler un problème informatique, de suivre son évolution, et aux techniciens de prendre en charge les demandes, comme dans le service informatique d’une entreprise.</p>
+
+<div class="grid2">
+<div>
+<h4>Fonctionnalités</h4>
+<ul class="list">
+<li>Inscription, connexion sécurisée et trois rôles (utilisateur, technicien, administrateur)</li>
+<li>Création de tickets : catégorie, priorité, description</li>
+<li>Suivi des statuts, commentaires et historique des interventions</li>
+<li>Tableau de bord avec statistiques et graphiques</li>
+<li>Recherche, filtres, attribution des tickets, gestion des utilisateurs</li>
+</ul>
+</div>
+<div>
+<h4>Technologies</h4>
+<ul class="tags"><li>PHP 8 (MVC)</li><li>MySQL</li><li>PDO</li><li>Bootstrap 5</li><li>Chart.js</li><li>JavaScript</li><li>Git</li></ul>
+<h4>Sécurité</h4>
+<p>Requêtes préparées, mots de passe hachés (password_hash), protection XSS et CSRF, contrôle des droits par rôle.</p>
+<h4>Compétences E6</h4>
+<p>Concevoir et développer une solution applicative · Gérer les données.</p>
+</div>
+</div>
+
+<!-- Remplace chaque bloc par <img src="images/helpdesk-dashboard.png" alt="Tableau de bord du HelpDesk"> -->
+<div class="captures">
+<div class="capture-vide">[Capture : tableau de bord]</div>
+<div class="capture-vide">[Capture : liste des tickets]</div>
+<div class="capture-vide">[Capture : détail d’un ticket]</div>
+</div>
+
+<div class="liens">
+<a class="btn petit" href="https://github.com/Sidney1030/helpdesk" target="_blank" rel="noopener">Code source (GitHub)</a>
+<a class="btn petit alt" href="fiche-E6-realisation-1.pdf" target="_blank" rel="noopener">Fiche descriptive (PDF)</a>
+</div>
+</article>
+
+<!-- Réalisation 2 -->
+<article class="card realisation r2 reveal">
+<span class="etiquette attente">RÉALISATION 2 · À COMPLÉTER</span>
+<h3>[Nom de la 2e application]</h3>
+<p style="margin-top:10px">[Contexte et besoin en deux phrases.] De préférence une application réalisée dans une autre technologie que le HelpDesk, par exemple en Java.</p>
+<div class="grid2">
+<div>
+<h4>Fonctionnalités</h4>
+<ul class="list"><li>[Fonctionnalité 1]</li><li>[Fonctionnalité 2]</li><li>[Fonctionnalité 3]</li></ul>
+</div>
+<div>
+<h4>Technologies</h4>
+<ul class="tags"><li>[Techno]</li><li>[Techno]</li></ul>
+<h4>Compétences E6</h4>
+<p>Assurer la maintenance corrective ou évolutive d’une solution applicative · [autre compétence].</p>
+</div>
+</div>
+<div class="liens">
+<a class="btn petit" href="https://github.com/Sidney1030" target="_blank" rel="noopener">Code source (GitHub)</a>
+<a class="btn petit alt" href="fiche-E6-realisation-2.pdf" target="_blank" rel="noopener">Fiche descriptive (PDF)</a>
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
+<!-- ===== VEILLE : texte fixe + articles mis à jour automatiquement ===== -->
+<section id="veille">
+<div class="wrap">
+<h2 class="reveal">Ma veille technologique</h2>
+<p class="sub reveal">Je surveille régulièrement l’actualité du numérique pour rester à jour.</p>
+
+<div class="card reveal" style="margin-bottom:20px">
+<h3>Thème : L’intelligence artificielle dans le développement logiciel</h3>
+<p style="margin-top:8px">Les assistants de programmation à base d’IA changent la façon dont on écrit, teste et relit du code. Comme futur développeur, je veux comprendre ce qu’ils apportent et à quoi faire attention.</p>
+</div>
+
+<div class="grid2" style="gap:20px;margin-bottom:28px">
+<div class="card reveal"><h4 style="margin-top:0">Le contexte</h4><p>Des outils comme GitHub Copilot ou ChatGPT proposent du code, expliquent des erreurs et aident à écrire des tests. Ils sont de plus en plus utilisés dans les équipes de développement et dans les écoles.</p></div>
+<div class="card reveal"><h4 style="margin-top:0">Les enjeux</h4><p>Ces outils font gagner du temps, mais le code proposé peut être faux ou peu sécurisé, et les données confidentielles envoyées à l’outil posent un risque. Le RGPD et le règlement européen sur l’IA encadrent ces usages. Le développeur reste responsable de ce qu’il livre.</p></div>
+</div>
+
+<h3 class="reveal">Dernières actualités</h3>
+<!-- Cette liste est remplie par le script en bas de page, à partir du fichier data/veille.json
+     qui est mis à jour automatiquement 2 fois par jour (voir .github/workflows/veille.yml) -->
+<p class="maj reveal" id="veille-maj">Chargement des articles…</p>
+<ul class="articles reveal" id="veille-articles"></ul>
+
+<h4 class="reveal" style="margin:28px 0 10px">Mes sources</h4>
+<ul class="tags reveal">
+<li><a href="https://www.lemondeinformatique.fr/" target="_blank" rel="noopener">Le Monde Informatique</a></li>
+<li><a href="https://www.developpez.com/" target="_blank" rel="noopener">Developpez.com</a></li>
+<li><a href="https://cyber.gouv.fr/" target="_blank" rel="noopener">ANSSI</a></li>
+<li><a href="https://www.cnil.fr/" target="_blank" rel="noopener">CNIL</a></li>
+</ul>
+</div>
+</section>
+
+<!-- ===== ALTERNANCE ===== -->
+<section id="alternance">
+<div class="wrap">
+<h2 class="reveal">Ma recherche d’alternance</h2>
+<p class="sub reveal">Je souhaite continuer ma formation en alliant études et expérience en entreprise.</p>
+<div class="grid2">
+<div class="card reveal">
+<h3>Ce que je recherche</h3>
+<h4>Poste</h4><p>Alternant développeur d’applications web et logicielles</p>
+<h4>Formation visée</h4><p>Licence pro ou Bachelor en développement informatique</p>
+<h4>Rythme</h4><p>4 jours par semaine en entreprise</p>
+<h4>Disponibilité</h4><p>À la rentrée qui suit l’obtention de mon BTS (2027)</p>
+<h4>Zone géographique</h4><p>Meaux et Île-de-France</p>
+</div>
+<div class="card reveal">
+<h3>Ce que j’apporte</h3>
+<ul class="list">
+<li>Des bases en développement web et logiciel</li>
+<li>La conception de bases de données</li>
+<li>Le travail en équipe avec Git</li>
+<li>L’envie d’apprendre de nouvelles technologies</li>
+</ul>
+<p style="margin-top:22px"><a class="btn" href="#contact">Me proposer une offre</a></p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact">
+<div class="wrap">
+<h2 class="reveal">Me contacter</h2>
+<p class="sub reveal">Pour une alternance, une opportunité ou simplement échanger.</p>
+<div class="contact">
+<div class="card reveal"><h4>Email</h4><a href="mailto:nelisitavares@gmail.com">nelisitavares@gmail.com</a></div>
+<div class="card reveal"><h4>Téléphone</h4><a href="tel:+33766822473">07 66 82 24 73</a></div>
+<div class="card reveal"><h4>Localisation</h4><p>Meaux, France</p></div>
+<div class="card reveal"><h4>Réseaux</h4><p>
+<a href="https://github.com/Sidney1030" target="_blank" rel="noopener">GitHub</a> ·
+<a href="https://www.linkedin.com/in/nelisi-sidney-tavares-andrelino-ture-854333404/" target="_blank" rel="noopener">LinkedIn</a>
+</p></div>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="wrap">© 2026 Nelisi Tavares Andrelino · BTS SIO option SLAM · ESTIAM Paris</div>
+</footer>
+
+<script>
+/* ===== A. Fait apparaître les blocs quand on scrolle ===== */
+const vu = new IntersectionObserver((liste) => {
+  liste.forEach((e) => {
+    if (!e.isIntersecting) return;
+    e.target.classList.add("in");
+    vu.unobserve(e.target);
+    if (e.target.id === "bars") animerBarres();
+    if (e.target.id === "rings") animerAnneaux();
+  });
+}, { threshold: 0.15 });
+document.querySelectorAll(".reveal, .tags, #rings").forEach((el) => vu.observe(el));
+
+/* Les tags d’un même groupe arrivent l’un après l’autre */
+document.querySelectorAll(".tags").forEach((ul) => {
+  ul.querySelectorAll("li").forEach((li, i) => (li.style.transitionDelay = i * 90 + "ms"));
+});
+
+/* ===== B. Compteur : fait monter un nombre de 0 à la valeur ===== */
+function compter(el, cible, duree) {
+  const debut = performance.now();
+  function pas(maintenant) {
+    const t = Math.min((maintenant - debut) / duree, 1);
+    const ease = 1 - Math.pow(1 - t, 3);
+    el.textContent = Math.round(cible * ease) + "%";
+    if (t < 1) requestAnimationFrame(pas);
+  }
+  requestAnimationFrame(pas);
+}
+
+/* ===== C. Barres de compétences ===== */
+function animerBarres() {
+  document.querySelectorAll(".bar").forEach((barre, i) => {
+    const niveau = Number(barre.dataset.niveau);
+    setTimeout(() => {
+      barre.querySelector(".fill").style.width = niveau + "%";
+      compter(barre.querySelector(".pct"), niveau, 1400);
+    }, i * 150);
+  });
+}
+
+/* ===== D. Anneaux (le cercle fait 283 de long, voir le CSS) ===== */
+function animerAnneaux() {
+  document.querySelectorAll(".ring").forEach((anneau) => {
+    const niveau = Number(anneau.dataset.niveau);
+    anneau.querySelector(".val").style.strokeDashoffset = 283 - (283 * niveau) / 100;
+    compter(anneau.querySelector(".num"), niveau, 1600);
+  });
+}
+
+/* ===== E. Surligne le lien du menu de la section visible ===== */
+const liens = document.querySelectorAll("nav a");
+const menu = new IntersectionObserver((liste) => {
+  liste.forEach((e) => {
+    if (e.isIntersecting) liens.forEach((a) => a.classList.toggle("on", a.getAttribute("href") === "#" + e.target.id));
+  });
+}, { rootMargin: "-45% 0px -50% 0px" });
+document.querySelectorAll("section[id]").forEach((s) => menu.observe(s));
+
+/* ===== F. Veille automatique =====
+   Lit data/veille.json (rempli automatiquement par GitHub Actions)
+   et affiche les articles. textContent est utilisé partout :
+   un titre d'article ne peut donc jamais injecter de code HTML (protection XSS). */
+async function afficherVeille() {
+  const zoneMaj = document.getElementById("veille-maj");
+  const liste = document.getElementById("veille-articles");
+  try {
+    const reponse = await fetch("data/veille.json", { cache: "no-store" });
+    if (!reponse.ok) throw new Error("fichier introuvable");
+    const donnees = await reponse.json();
+    const articles = donnees.articles || [];
+
+    if (articles.length === 0) {
+      zoneMaj.textContent = "Les articles apparaîtront ici après la prochaine mise à jour automatique.";
+      return;
+    }
+
+    const date = new Date(donnees.date * 1000);
+    zoneMaj.textContent = "Mise à jour automatique · dernière mise à jour le " + date.toLocaleDateString("fr-FR");
+
+    articles.forEach((article) => {
+      // Seuls les liens http(s) sont acceptés
+      if (!/^https?:\/\//.test(article.lien)) return;
+
+      const li = document.createElement("li");
+      const a = document.createElement("a");
+      a.href = article.lien;
+      a.target = "_blank";
+      a.rel = "noopener";
+
+      const carte = document.createElement("div");
+      carte.className = "card";
+      const titre = document.createElement("strong");
+      titre.textContent = article.titre;
+      const infos = document.createElement("small");
+      infos.textContent = article.source + " · " + new Date(article.timestamp * 1000).toLocaleDateString("fr-FR");
+      carte.append(titre, infos);
+      if (article.resume) {
+        const resume = document.createElement("p");
+        resume.style.marginTop = "6px";
+        resume.textContent = article.resume;
+        carte.append(resume);
+      }
+
+      a.append(carte);
+      li.append(a);
+      liste.append(li);
+    });
+  } catch (erreur) {
+    // Page ouverte en double-cliquant (file://) ou fichier absent
+    zoneMaj.textContent = "Les dernières actualités s’affichent quand le site est en ligne ou ouvert via un serveur (XAMPP).";
+  }
+}
+afficherVeille();
+</script>
+
+</body>
+</html>

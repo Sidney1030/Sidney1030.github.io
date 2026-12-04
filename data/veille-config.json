@@ -1,0 +1,50 @@
+{
+  "_explication": "Réglages de la veille automatique. flux = adresses RSS des sources ; mots_cles = un article est gardé s'il contient l'un de ces mots.",
+  "flux": [
+    {
+      "nom": "Le Monde Informatique",
+      "url": "https://www.lemondeinformatique.fr/flux-rss/thematique/toutes-les-actualites/rss.xml"
+    },
+    {
+      "nom": "Le Monde Informatique",
+      "url": "https://www.lemondeinformatique.fr/flux-rss/thematique/logiciel/rss.xml"
+    },
+    {
+      "nom": "Developpez.com",
+      "url": "https://www.developpez.com/index/rss"
+    },
+    {
+      "nom": "Developpez.com Sécurité",
+      "url": "https://securite.developpez.com/index/rss"
+    },
+    {
+      "nom": "CERT-FR (ANSSI)",
+      "url": "https://www.cert.ssi.gouv.fr/feed/"
+    },
+    {
+      "nom": "CNIL",
+      "url": "https://www.cnil.fr/fr/rss.xml"
+    }
+  ],
+  "mots_cles": [
+    "IA",
+    "IA générative",
+    "intelligence artificielle",
+    "ChatGPT",
+    "OpenAI",
+    "Copilot",
+    "LLM",
+    "GPT",
+    "Gemini",
+    "Claude",
+    "Mistral",
+    "Anthropic",
+    "agent IA",
+    "agents IA",
+    "AI Act",
+    "machine learning",
+    "apprentissage automatique",
+    "chatbot"
+  ],
+  "nombre_articles": 6
+}
