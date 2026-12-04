@@ -1,4 +1,53 @@
 {
-    "date": 0,
-    "articles": []
+    "date": 1796380174,
+    "articles": [
+        {
+            "titre": "Bouygues Telecom et Ericsson dopent les débits 5G grâce à l'IA",
+            "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/bouygues-telecom-et-ericsson-dopent-les-debits-5g-grace-a-l-ia",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-04",
+            "timestamp": 1796378790,
+            "resume": "Bouygues Telecom et Ericsson ont testé une fonctionnalité d'intelligence artificielle sur un réseau 5G commercial en Île-de-France. Activée par une simple mise à jour logicielle, …"
+        },
+        {
+            "titre": "Un agent autonome a tenté de pirater Perplexity pour dérober des identifiants cloud",
+            "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/un-agent-autonome-a-tente-de-pirater-perplexity-pour-derober-des-identifiants-cloud",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-04",
+            "timestamp": 1796378405,
+            "resume": "Entre fin octobre et début novembre, Perplexity a été la cible d'une campagne de cyberattaque orchestrée par un agent autonome utilisant l’IA. L'objectif était de récupérer des id…"
+        },
+        {
+            "titre": "Tesla se tourne vers Intel pour sécuriser sa production de puces IA",
+            "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/tesla-se-tourne-vers-intel-pour-securiser-sa-production-de-puces-ia",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-04",
+            "timestamp": 1796377960,
+            "resume": "Face aux retards potentiels de son projet d'usine Terafab, Tesla aurait engagé des discussions avec Intel pour lui confier la fabrication de certains de ses processeurs dédiés à l…"
+        },
+        {
+            "titre": "Les craintes d'une IA capable de casser le chiffrement secouent les marchés financiers",
+            "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-craintes-d-une-ia-capable-de-casser-le-chiffrement-secouent-les-marches-financiers",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-04",
+            "timestamp": 1796377419,
+            "resume": "Les récentes découvertes en cryptographie et les avertissements des autorités américaines ébranlent les marchés des cryptoactifs et profitent aux valeurs de la cybersécurité. Alor…"
+        },
+        {
+            "titre": "Nvidia : Jensen Huang sous pression du Sénat américain sur les transferts de puces IA vers la Chine",
+            "lien": "https://www.lemondeinformatique.fr/poste-travail/nvidia-jensen-huang-sous-pression-du-senat-americain-sur-les-transferts-de-puces-ia-vers-la-chine",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-04",
+            "timestamp": 1796375937,
+            "resume": "Lors de sa première audition publique devant le Sénat américain, le 3 décembre, Jensen Huang, PDG de Nvidia, a été interrogé par des élus républicains et démocrates sur les risque…"
+        },
+        {
+            "titre": "Adopt AI 2026 : l'industrialisation de l'IA à l'épreuve des coûts et de la souveraineté",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/adopt-ai-2026-l-industrialisation-de-l-ia-a-l-epreuve-des-couts-et-de-la-souverainete",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-04",
+            "timestamp": 1796371493,
+            "resume": "Les 3 et 4 décembre, le sommet Adopt AI réunit au Grand Palais à Paris dirigeants d'entreprise, fournisseurs technologiques et responsables politiques autour de l'industrialisatio…"
+        }
+    ]
 }
