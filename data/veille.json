@@ -1,53 +1,53 @@
 {
-    "date": 1796380174,
+    "date": 1796427536,
     "articles": [
         {
-            "titre": "Bouygues Telecom et Ericsson dopent les débits 5G grâce à l'IA",
-            "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/bouygues-telecom-et-ericsson-dopent-les-debits-5g-grace-a-l-ia",
-            "source": "Le Monde Informatique",
+            "titre": "La bulle de l'IA a-t-elle éclaté ? OpenAI peine à lever des fonds et accuse un manque à gagner de près de 20 % sur ses prévisions de recettes internes, la demande pour GPT-6.2 s'étant avérée décevante",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/389798/La-bulle-de-l-IA-a-t-elle-eclate-OpenAI-peine-a-lever-des-fonds-et-accuse-un-manque-a-gagner-de-pres-de-20-pourcent-sur-ses-previsions-de-recettes-internes-la-demande-pour-GPT-6-2-s-etant-averee-decevante/",
+            "source": "Developpez.com",
             "date": "2026-12-04",
-            "timestamp": 1796378790,
-            "resume": "Bouygues Telecom et Ericsson ont testé une fonctionnalité d'intelligence artificielle sur un réseau 5G commercial en Île-de-France. Activée par une simple mise à jour logicielle, …"
+            "timestamp": 1796411040,
+            "resume": "La bulle de l'IA a-t-elle éclaté ? OpenAI peine à lever des fonds et accuse un manque à gagner de près de 20 % sur ses prévisions de recettes internes, la demande pour GPT-6.2 s'é…"
         },
         {
-            "titre": "Un agent autonome a tenté de pirater Perplexity pour dérober des identifiants cloud",
-            "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/un-agent-autonome-a-tente-de-pirater-perplexity-pour-derober-des-identifiants-cloud",
+            "titre": "IA et cryptographie : l’ANSII appelle à accélérer la transition post-quantique",
+            "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030",
             "source": "Le Monde Informatique",
             "date": "2026-12-04",
-            "timestamp": 1796378405,
-            "resume": "Entre fin octobre et début novembre, Perplexity a été la cible d'une campagne de cyberattaque orchestrée par un agent autonome utilisant l’IA. L'objectif était de récupérer des id…"
+            "timestamp": 1796407473,
+            "resume": "Les avancées de l'intelligence artificielle dans la résolution de problèmes mathématiques utilisés en cryptographie ne constituent pas, à ce stade, une menace opérationnelle imméd…"
         },
         {
-            "titre": "Tesla se tourne vers Intel pour sécuriser sa production de puces IA",
-            "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/tesla-se-tourne-vers-intel-pour-securiser-sa-production-de-puces-ia",
+            "titre": "Google accélère les échanges vocaux avec Gemini 4 Live et Live Translate",
+            "lien": "https://www.lemondeinformatique.fr/poste-travail/google-accelere-les-echanges-vocaux-avec-gemini-4-live-et-live-translate",
             "source": "Le Monde Informatique",
             "date": "2026-12-04",
-            "timestamp": 1796377960,
-            "resume": "Face aux retards potentiels de son projet d'usine Terafab, Tesla aurait engagé des discussions avec Intel pour lui confier la fabrication de certains de ses processeurs dédiés à l…"
+            "timestamp": 1796401324,
+            "resume": "Google dévoile Gemini 4 Live et Gemini 4 Live Translate, deux nouveaux modèles unifiés dédiés aux interactions vocales en temps réel. Le groupe mise sur une réduction importante d…"
         },
         {
-            "titre": "Les craintes d'une IA capable de casser le chiffrement secouent les marchés financiers",
-            "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-craintes-d-une-ia-capable-de-casser-le-chiffrement-secouent-les-marches-financiers",
+            "titre": "HPE Hybrid Cloud dépasse son budget trimestriel d'IA en seulement un mois",
+            "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/hpe-hybrid-cloud-depasse-son-budget-trimestriel-d-ia-en-seulement-un-mois",
             "source": "Le Monde Informatique",
             "date": "2026-12-04",
-            "timestamp": 1796377419,
-            "resume": "Les récentes découvertes en cryptographie et les avertissements des autorités américaines ébranlent les marchés des cryptoactifs et profitent aux valeurs de la cybersécurité. Alor…"
+            "timestamp": 1796397207,
+            "resume": "La division Hybrid Cloud de Hewlett Packard Enterprise (HPE) a consommé davantage de tokens que prévu dès le premier mois de son exercice fiscal 2027. L'entreprise anticipe désorm…"
         },
         {
-            "titre": "Nvidia : Jensen Huang sous pression du Sénat américain sur les transferts de puces IA vers la Chine",
-            "lien": "https://www.lemondeinformatique.fr/poste-travail/nvidia-jensen-huang-sous-pression-du-senat-americain-sur-les-transferts-de-puces-ia-vers-la-chine",
-            "source": "Le Monde Informatique",
+            "titre": "Le modèle d'IA à poids ouvert Alibaba Qwen4-35B-A3B est disponible et peut être exécuté localement sur un PC avec seulement 18 Go de RAM, grâce à une technique de stockage des paramètres sur SSD",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/389793/Le-modele-d-IA-a-poids-ouvert-Alibaba-Qwen4-35B-A3B-est-disponible-et-peut-etre-execute-localement-sur-un-PC-avec-seulement-18-Go-de-RAM-grace-a-une-technique-de-stockage-des-parametres-sur-SSD/",
+            "source": "Developpez.com",
             "date": "2026-12-04",
-            "timestamp": 1796375937,
-            "resume": "Lors de sa première audition publique devant le Sénat américain, le 3 décembre, Jensen Huang, PDG de Nvidia, a été interrogé par des élus républicains et démocrates sur les risque…"
+            "timestamp": 1796396820,
+            "resume": "Le modèle d'IA à poids ouvert Alibaba Qwen4-35B-A3B est disponible et peut être exécuté localement sur un PC avec seulement 18 Go de RAM, grâce à une technique de stockage des par…"
         },
         {
-            "titre": "Adopt AI 2026 : l'industrialisation de l'IA à l'épreuve des coûts et de la souveraineté",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/adopt-ai-2026-l-industrialisation-de-l-ia-a-l-epreuve-des-couts-et-de-la-souverainete",
+            "titre": "IA agentique : Salesforce veut garder la main sur les processus métiers",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-agentique-salesforce-veut-garder-la-main-sur-les-processus-metiers",
             "source": "Le Monde Informatique",
             "date": "2026-12-04",
-            "timestamp": 1796371493,
-            "resume": "Les 3 et 4 décembre, le sommet Adopt AI réunit au Grand Palais à Paris dirigeants d'entreprise, fournisseurs technologiques et responsables politiques autour de l'industrialisatio…"
+            "timestamp": 1796395212,
+            "resume": "Six mois après l’annonce d’un investissement de 2 milliards de dollars en France à l’horizon 2030, Salesforce accélère dans l’IA agentique. L’éditeur américain, qui revendique plu…"
         }
     ]
 }
