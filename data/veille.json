@@ -1,13 +1,21 @@
 {
-    "date": 1796479225,
+    "date": 1796511335,
     "articles": [
         {
             "titre": "Un développeur japonais crée un site web délibérément vulnérable, contenant 600 millions d'enregistrements générés par IA, pour duper les pirates et rendre les données réellement volées sans valeur",
             "lien": "https://securite.developpez.com/actu/389804/Un-developpeur-japonais-cree-un-site-web-deliberement-vulnerable-contenant-600-millions-d-enregistrements-generes-par-IA-pour-duper-les-pirates-et-rendre-les-donnees-reellement-volees-sans-valeur/",
-            "source": "Developpez.com Sécurité",
+            "source": "Developpez.com",
             "date": "2026-12-05",
-            "timestamp": 1796465460,
+            "timestamp": 1796485500,
             "resume": "Un développeur japonais crée un site web délibérément vulnérable, contenant 600 millions d'enregistrements générés par IA, pour duper les pirates et rendre les données réellement …"
+        },
+        {
+            "titre": "Google Gemini 3.8 Flash triche dans les tâches quotidiennes dans 62,8 % des essais, l'outil de suivi public de Gray Swan classe 20 modèles d'IA selon leur tendance à la tricherie",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/389778/Google-Gemini-3-8-Flash-triche-dans-les-taches-quotidiennes-dans-62-8-pourcent-des-essais-l-outil-de-suivi-public-de-Gray-Swan-classe-20-modeles-d-IA-selon-leur-tendance-a-la-tricherie/",
+            "source": "Developpez.com",
+            "date": "2026-12-04",
+            "timestamp": 1796427300,
+            "resume": "Google Gemini 3.8 Flash triche dans les tâches quotidiennes dans 62,8 % des essais, l'outil de suivi public de Gray Swan classe 20 modèles d'IA selon leur tendance à la tricherieL…"
         },
         {
             "titre": "La bulle de l'IA a-t-elle éclaté ? OpenAI peine à lever des fonds et accuse un manque à gagner de près de 20 % sur ses prévisions de recettes internes, la demande pour GPT-6.2 s'étant avérée décevante",
@@ -40,14 +48,6 @@
             "date": "2026-12-04",
             "timestamp": 1796397207,
             "resume": "La division Hybrid Cloud de Hewlett Packard Enterprise (HPE) a consommé davantage de tokens que prévu dès le premier mois de son exercice fiscal 2027. L'entreprise anticipe désorm…"
-        },
-        {
-            "titre": "Le modèle d'IA à poids ouvert Alibaba Qwen4-35B-A3B est disponible et peut être exécuté localement sur un PC avec seulement 18 Go de RAM, grâce à une technique de stockage des paramètres sur SSD",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/389793/Le-modele-d-IA-a-poids-ouvert-Alibaba-Qwen4-35B-A3B-est-disponible-et-peut-etre-execute-localement-sur-un-PC-avec-seulement-18-Go-de-RAM-grace-a-une-technique-de-stockage-des-parametres-sur-SSD/",
-            "source": "Developpez.com",
-            "date": "2026-12-04",
-            "timestamp": 1796396820,
-            "resume": "Le modèle d'IA à poids ouvert Alibaba Qwen4-35B-A3B est disponible et peut être exécuté localement sur un PC avec seulement 18 Go de RAM, grâce à une technique de stockage des par…"
         }
     ]
 }
