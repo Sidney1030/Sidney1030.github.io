@@ -1,6 +1,14 @@
 {
-    "date": 1796427536,
+    "date": 1796479225,
     "articles": [
+        {
+            "titre": "Un développeur japonais crée un site web délibérément vulnérable, contenant 600 millions d'enregistrements générés par IA, pour duper les pirates et rendre les données réellement volées sans valeur",
+            "lien": "https://securite.developpez.com/actu/389804/Un-developpeur-japonais-cree-un-site-web-deliberement-vulnerable-contenant-600-millions-d-enregistrements-generes-par-IA-pour-duper-les-pirates-et-rendre-les-donnees-reellement-volees-sans-valeur/",
+            "source": "Developpez.com Sécurité",
+            "date": "2026-12-05",
+            "timestamp": 1796465460,
+            "resume": "Un développeur japonais crée un site web délibérément vulnérable, contenant 600 millions d'enregistrements générés par IA, pour duper les pirates et rendre les données réellement …"
+        },
         {
             "titre": "La bulle de l'IA a-t-elle éclaté ? OpenAI peine à lever des fonds et accuse un manque à gagner de près de 20 % sur ses prévisions de recettes internes, la demande pour GPT-6.2 s'étant avérée décevante",
             "lien": "https://intelligence-artificielle.developpez.com/actu/389798/La-bulle-de-l-IA-a-t-elle-eclate-OpenAI-peine-a-lever-des-fonds-et-accuse-un-manque-a-gagner-de-pres-de-20-pourcent-sur-ses-previsions-de-recettes-internes-la-demande-pour-GPT-6-2-s-etant-averee-decevante/",
@@ -40,14 +48,6 @@
             "date": "2026-12-04",
             "timestamp": 1796396820,
             "resume": "Le modèle d'IA à poids ouvert Alibaba Qwen4-35B-A3B est disponible et peut être exécuté localement sur un PC avec seulement 18 Go de RAM, grâce à une technique de stockage des par…"
-        },
-        {
-            "titre": "IA agentique : Salesforce veut garder la main sur les processus métiers",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-agentique-salesforce-veut-garder-la-main-sur-les-processus-metiers",
-            "source": "Le Monde Informatique",
-            "date": "2026-12-04",
-            "timestamp": 1796395212,
-            "resume": "Six mois après l’annonce d’un investissement de 2 milliards de dollars en France à l’horizon 2030, Salesforce accélère dans l’IA agentique. L’éditeur américain, qui revendique plu…"
         }
     ]
 }
