@@ -1,6 +1,30 @@
 {
-    "date": 1796661668,
+    "date": 1796707990,
     "articles": [
+        {
+            "titre": "Goldman Sachs constate les premiers signes de la suppression d'emplois aux USA due à l'IA, le taux de chômage des jeunes travailleurs du secteur technologique dépasse celui de l'ensemble ce secteur",
+            "lien": "https://emploi.developpez.com/actu/389790/Goldman-Sachs-constate-les-premiers-signes-de-la-suppression-d-emplois-aux-USA-due-a-l-IA-le-taux-de-chomage-des-jeunes-travailleurs-du-secteur-technologique-depasse-celui-de-l-ensemble-ce-secteur/",
+            "source": "Developpez.com",
+            "date": "2026-12-07",
+            "timestamp": 1796686620,
+            "resume": "Goldman Sachs constate les premiers signes de la suppression d'emplois aux USA due à l'IA, le taux de chômage des jeunes travailleurs du secteur technologique dépasse celui de l'e…"
+        },
+        {
+            "titre": "Les laboratoires d'IA comme OpenAI et Anthropic pourraient détenir des découvertes susceptibles de fragiliser les systèmes de chiffrement actuels, selon le chercheur en informatique théorique Scott Aaronson",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/389839/Les-laboratoires-d-IA-comme-OpenAI-et-Anthropic-pourraient-detenir-des-decouvertes-susceptibles-de-fragiliser-les-systemes-de-chiffrement-actuels-selon-le-chercheur-en-informatique-theorique-Scott-Aaronson/",
+            "source": "Developpez.com",
+            "date": "2026-12-07",
+            "timestamp": 1796673660,
+            "resume": "Les laboratoires d'IA comme OpenAI et Anthropic pourraient détenir des découvertes susceptibles de fragiliser les systèmes de chiffrement actuels\nselon le chercheur en informatiqu…"
+        },
+        {
+            "titre": "Arlequin AI mise sur les GPU B300 de Scaleway pour entraîner ses modèles d'IA",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/arlequin-ai-mise-sur-les-gpu-b300-de-scaleway-pour-entrainer-ses-modeles-d-ia",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-07",
+            "timestamp": 1796661412,
+            "resume": "Après avoir levé 28 M€ en septembre et conclu un partenariat de recherche avec Inria, Arlequin AI se rapproche de Scaleway pour accroître ses capacités de calcul. La jeune entrepr…"
+        },
         {
             "titre": "Sam Altman appelle les laboratoires d'IA à encadrer la course à la superintelligence",
             "lien": "https://www.lemondeinformatique.fr/donnees-ia/sam-altman-appelle-les-laboratoires-d-ia-a-encadrer-la-course-a-la-superintelligence",
@@ -24,30 +48,6 @@
             "date": "2026-12-07",
             "timestamp": 1796648760,
             "resume": "La tentative de Donald Trump d'imposer la terminologie Super Intelligence a la place de IA a déclenché une espèce de ruée vers l'or sur le nom de domaine .si attribué à la Slovéni…"
-        },
-        {
-            "titre": "Le président Donald Trump aurait initialement exigé 50 % des ventes de puces de Nvidia en Chine, selon Jensen Huang, et serait impliqué dans la vente illégale de puces d'IA à la Chine",
-            "lien": "https://hardware.developpez.com/actu/389814/Le-president-Donald-Trump-aurait-initialement-exige-50-pourcent-des-ventes-de-puces-de-Nvidia-en-Chine-selon-Jensen-Huang-et-serait-implique-dans-la-vente-illegale-de-puces-d-IA-a-la-Chine/",
-            "source": "Developpez.com",
-            "date": "2026-12-07",
-            "timestamp": 1796648340,
-            "resume": "Le président Donald Trump aurait initialement exigé 50 % des ventes de puces de Nvidia en Chine, selon Jensen Huang, et serait impliqué dans la vente illégale de puces d'IA à la C…"
-        },
-        {
-            "titre": "Des entreprises russes obtiennent pour 108 millions $ de produits Nvidia malgré les sanctions occidentales, les puces d'IA de Nvidia propulsant les missiles de croisière furtifs russes",
-            "lien": "https://hardware.developpez.com/actu/389820/Des-entreprises-russes-obtiennent-pour-108-millions-de-produits-Nvidia-malgre-les-sanctions-occidentales-les-puces-d-IA-de-Nvidia-propulsant-les-missiles-de-croisiere-furtifs-russes/",
-            "source": "Developpez.com",
-            "date": "2026-12-07",
-            "timestamp": 1796648160,
-            "resume": "Des entreprises russes obtiennent pour 108 millions $ de produits Nvidia malgré les sanctions occidentales, les puces d'IA de Nvidia propulsant les missiles de croisière furtifs r…"
-        },
-        {
-            "titre": "Alphabrand veut accélérer l'IA dans le marketing",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/alphabrand-veut-accelerer-l-ia-dans-le-marketing",
-            "source": "Le Monde Informatique",
-            "date": "2026-12-07",
-            "timestamp": 1796637360,
-            "resume": "Présentée lors d'Adopt AI, la startup Alphabrand développe une plateforme qui prépare les données des entreprises à l'intelligence artificielle. Pierre Bérard et Jean Knapik défen…"
         }
     ]
 }
