@@ -1,53 +1,53 @@
 {
-    "date": 1796707990,
+    "date": 1796782655,
     "articles": [
         {
-            "titre": "Goldman Sachs constate les premiers signes de la suppression d'emplois aux USA due à l'IA, le taux de chômage des jeunes travailleurs du secteur technologique dépasse celui de l'ensemble ce secteur",
-            "lien": "https://emploi.developpez.com/actu/389790/Goldman-Sachs-constate-les-premiers-signes-de-la-suppression-d-emplois-aux-USA-due-a-l-IA-le-taux-de-chomage-des-jeunes-travailleurs-du-secteur-technologique-depasse-celui-de-l-ensemble-ce-secteur/",
+            "titre": "LibreOffice bat des records : il atteint 6 millions de téléchargements mensuels et plus de 22 000 donateurs, porté par la version 26.8 « sans IA » et le rejet croissant des technologies américaines",
+            "lien": "https://solutions-entreprise.developpez.com/actu/389894/LibreOffice-bat-des-records-il-atteint-6-millions-de-telechargements-mensuels-et-plus-de-22-000-donateurs-porte-par-la-version-26-8-sans-IA-et-le-rejet-croissant-des-technologies-americaines/",
             "source": "Developpez.com",
-            "date": "2026-12-07",
-            "timestamp": 1796686620,
-            "resume": "Goldman Sachs constate les premiers signes de la suppression d'emplois aux USA due à l'IA, le taux de chômage des jeunes travailleurs du secteur technologique dépasse celui de l'e…"
+            "date": "2026-12-08",
+            "timestamp": 1796758140,
+            "resume": "LibreOffice bat des records : il atteint 6 millions de téléchargements mensuels et plus de 22 000 donateurs, porté par la version 26.8 « sans IA » et le rejet croissant des techno…"
         },
         {
-            "titre": "Les laboratoires d'IA comme OpenAI et Anthropic pourraient détenir des découvertes susceptibles de fragiliser les systèmes de chiffrement actuels, selon le chercheur en informatique théorique Scott Aaronson",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/389839/Les-laboratoires-d-IA-comme-OpenAI-et-Anthropic-pourraient-detenir-des-decouvertes-susceptibles-de-fragiliser-les-systemes-de-chiffrement-actuels-selon-le-chercheur-en-informatique-theorique-Scott-Aaronson/",
+            "titre": "La bulle de l'IA repose sur un vaste système de financements circulaires, dont l'opacité et l'ampleur croissante suscitent l'inquiétude des institutions financières. L'argent quitte Nvidia pour y revenir",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/389891/La-bulle-de-l-IA-repose-sur-un-vaste-systeme-de-financements-circulaires-dont-l-opacite-et-l-ampleur-croissante-suscitent-l-inquietude-des-institutions-financieres-L-argent-quitte-Nvidia-pour-y-revenir/",
             "source": "Developpez.com",
-            "date": "2026-12-07",
-            "timestamp": 1796673660,
-            "resume": "Les laboratoires d'IA comme OpenAI et Anthropic pourraient détenir des découvertes susceptibles de fragiliser les systèmes de chiffrement actuels\nselon le chercheur en informatiqu…"
+            "date": "2026-12-08",
+            "timestamp": 1796744520,
+            "resume": "La bulle de l'IA repose sur un vaste système de financements circulaires, dont l'opacité et l'ampleur croissante suscitent l'inquiétude des institutions financières.\nL'argent quit…"
         },
         {
-            "titre": "Arlequin AI mise sur les GPU B300 de Scaleway pour entraîner ses modèles d'IA",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/arlequin-ai-mise-sur-les-gpu-b300-de-scaleway-pour-entrainer-ses-modeles-d-ia",
+            "titre": "Anthropic et OpenAI : le New York Times révèle des faiblesses mathématiques dans la cryptographie ECC",
+            "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-le-new-york-times-revele-des-faiblesses-mathematiques-dans-la-cryptographie-ecc",
             "source": "Le Monde Informatique",
-            "date": "2026-12-07",
-            "timestamp": 1796661412,
-            "resume": "Après avoir levé 28 M€ en septembre et conclu un partenariat de recherche avec Inria, Arlequin AI se rapproche de Scaleway pour accroître ses capacités de calcul. La jeune entrepr…"
+            "date": "2026-12-08",
+            "timestamp": 1796741270,
+            "resume": "Selon le New York Times, Anthropic et OpenAI ont identifié, à l’aide de leurs modèles d’intelligence artificielle, des faiblesses mathématiques dans la cryptographie sur les courb…"
         },
         {
-            "titre": "Sam Altman appelle les laboratoires d'IA à encadrer la course à la superintelligence",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/sam-altman-appelle-les-laboratoires-d-ia-a-encadrer-la-course-a-la-superintelligence",
+            "titre": "JetBrains annonce TeamCity 2026.3, la dernière version de son serveur de gestion des builds et d'intégration CI/CD, avec l'IA dans les builds, des caches multinuds, et des améliorations des pipelines",
+            "lien": "https://jetbrains.developpez.com/actu/389860/JetBrains-annonce-TeamCity-2026-3-la-derniere-version-de-son-serveur-de-gestion-des-builds-et-d-integration-CI-CD-avec-l-IA-dans-les-builds-des-caches-multinoeuds-et-des-ameliorations-des-pipelines/",
+            "source": "Developpez.com",
+            "date": "2026-12-08",
+            "timestamp": 1796741100,
+            "resume": "JetBrains annonce que TeamCity 2026.3, la dernière version de son serveur de gestion des builds et d'intégration CI/CD, avec l'IA dans les builds, des caches multinoeuds, et des a…"
+        },
+        {
+            "titre": "Le créateur de l'outil de dé-censure de l'IA Heretic a été retrouvé mort, son outil automatisait la méthode d'« ablitération » pour supprimer les garde-fous des LLM et autoriser les prompts sensibles",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/389877/Le-createur-de-l-outil-de-de-censure-de-l-IA-Heretic-a-ete-retrouve-mort-son-outil-automatisait-la-methode-d-abliteration-pour-supprimer-les-garde-fous-des-LLM-et-autoriser-les-prompts-sensibles/",
+            "source": "Developpez.com",
+            "date": "2026-12-08",
+            "timestamp": 1796740860,
+            "resume": "Le créateur de l'outil de décensure de l'IA Heretic a été retrouvé mort, son outil automatisait la méthode d'« ablitération » pour supprimer les garde-fous des LLM et autoriser le…"
+        },
+        {
+            "titre": "Emploi : l’IA va transformer le marché du travail, 89 millions de postes supplémentaires attendus d’ici 2032",
+            "lien": "https://www.lemondeinformatique.fr/poste-travail/emploi-l-ia-va-transformer-le-marche-du-travail-89-millions-de-postes-supplementaires-attendus-d-ici-2032",
             "source": "Le Monde Informatique",
-            "date": "2026-12-07",
-            "timestamp": 1796656442,
-            "resume": "Face à l'accélération des progrès de l'intelligence artificielle, Sam Altman plaide pour des limites communes entre les principaux laboratoires. Le directeur général d'OpenAI s'in…"
-        },
-        {
-            "titre": "Les marchés reculent après une vague de ventes dans la tech liée aux objectifs de chiffre d'affaires manqués par OpenAI en Q4, la bulle IA étant jugée pire que celle d'Internet à la fin des années 1990",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/389827/Les-marches-reculent-apres-une-vague-de-ventes-dans-la-tech-liee-aux-objectifs-de-chiffre-d-affaires-manques-par-OpenAI-en-Q4-la-bulle-IA-etant-jugee-pire-que-celle-d-Internet-a-la-fin-des-annees-1990/",
-            "source": "Developpez.com",
-            "date": "2026-12-07",
-            "timestamp": 1796649960,
-            "resume": "Les marchés reculent après une vague de ventes dans la tech liée aux objectifs de chiffre d'affaires manqués par OpenAI au Q4, la bulle IA étant jugée pire que celle d'Internet à …"
-        },
-        {
-            "titre": "La tentative de Donald Trump d'imposer la terminologie Super Intelligence a la place de intelligence artificielle a déclenché une ruée vers l'or sur le nom de domaine .si attribué à la Slovénie",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/389828/La-tentative-de-Donald-Trump-d-imposer-la-terminologie-Super-Intelligence-a-la-place-de-intelligence-artificielle-a-declenche-une-ruee-vers-l-or-sur-le-nom-de-domaine-si-attribue-a-la-Slovenie/",
-            "source": "Developpez.com",
-            "date": "2026-12-07",
-            "timestamp": 1796648760,
-            "resume": "La tentative de Donald Trump d'imposer la terminologie Super Intelligence a la place de IA a déclenché une espèce de ruée vers l'or sur le nom de domaine .si attribué à la Slovéni…"
+            "date": "2026-12-08",
+            "timestamp": 1796739201,
+            "resume": "Le World Economic Forum anticipe une profonde recomposition du marché mondial de l’emploi à l’horizon 2032. Si 217 millions de postes devraient être créés, 128 millions pourraient…"
         }
     ]
 }
