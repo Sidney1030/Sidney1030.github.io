@@ -1,53 +1,53 @@
 {
-    "date": 1796841785,
+    "date": 1796935003,
     "articles": [
         {
-            "titre": "La CIA partage des renseignements économiques confidentiels avec les principales entreprises d'IA pour préserver l'avance des USA dans les technologies essentielles à la sécurité nationale",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/389932/La-CIA-partage-des-renseignements-economiques-confidentiels-avec-les-principales-entreprises-d-IA-pour-preserver-l-avance-des-USA-dans-les-technologies-essentielles-a-la-securite-nationale/",
+            "titre": "La consommation d'eau de l'IA est colossale selon des données scientifiques et rapports qui révèlent désormais l'ampleur exacte de ce phénomène : 10 à 50 requêtes ChatGPT consomment 0,5 l d'eau",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/389995/La-consommation-d-eau-de-l-IA-est-colossale-selon-des-donnees-scientifiques-et-rapports-qui-revelent-desormais-l-ampleur-exacte-de-ce-phenomene-10-a-50-requetes-ChatGPT-consomment-0-5-l-d-eau/",
             "source": "Developpez.com",
-            "date": "2026-12-09",
-            "timestamp": 1796834700,
-            "resume": "La CIA partage des renseignements économiques confidentiels avec les principales entreprises d'IA pour préserver l'avance des USA dans les technologies essentielles à la sécurité …"
+            "date": "2026-12-10",
+            "timestamp": 1796923920,
+            "resume": "La consommation d'eau de l'IA est colossale selon des données scientifiques et rapports qui révèlent désormais l'ampleur exacte de ce phénomène : 10 à 50 requêtes ChatGPT consomme…"
         },
         {
-            "titre": "ChatGPT a déclaré à l'auteure de la fusillade de l'école de Tumbler Ridge, au Canada, qu'elle serait vénérée si elle tuait suffisamment de personnes, selon une plainte",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/389937/ChatGPT-a-declare-a-l-auteure-de-la-fusillade-de-l-ecole-de-Tumbler-Ridge-au-Canada-qu-elle-serait-veneree-si-elle-tuait-suffisamment-de-personnes-selon-une-plainte/",
-            "source": "Developpez.com",
-            "date": "2026-12-09",
-            "timestamp": 1796830020,
-            "resume": "ChatGPT a déclaré à l'auteur de la fusillade de l'école de Tumbler Ridge, au Canada, qu'elle serait vénérée si elle tuait suffisamment de personnes, selon une plainte L'affaire co…"
-        },
-        {
-            "titre": "Accenture et HEC Paris s’allient pour former les futurs managers de l’IA",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/accenture-et-hec-paris-s-allient-pour-former-les-futurs-managers-de-l-ia",
+            "titre": "Datacenters IA : le MIT mesure une pollution 19 fois supérieure aux niveaux attendus",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/datacenters-ia-le-mit-mesure-une-pollution-19-fois-superieure-aux-niveaux-attendus",
             "source": "Le Monde Informatique",
-            "date": "2026-12-09",
-            "timestamp": 1796822167,
-            "resume": "Accenture renforce son partenariat avec HEC Paris autour d’une chaire d’enseignement consacrée à l’IA. D’une durée de trois ans, cette collaboration vise à rapprocher les compéten…"
+            "date": "2026-12-10",
+            "timestamp": 1796913706,
+            "resume": "À partir d'observations satellitaires, des chercheurs du MIT ont estimé les émissions d'oxydes d'azote de la centrale à gaz alimentant Colossus 2, le datacenter IA de SpaceXAI. Le…"
         },
         {
-            "titre": "« L'IA échappe peu à peu à notre contrôle » : Brad Smith, président de Microsoft, appelle à l'adoption urgente de lois visant à réglementer les modèles d'IA avancés et à prévenir les cybermenaces",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/389900/-L-IA-echappe-peu-a-peu-a-notre-controle-Brad-Smith-president-de-Microsoft-appelle-a-l-adoption-urgente-de-lois-visant-a-reglementer-les-modeles-d-IA-avances-et-a-prevenir-les-cybermenaces/",
-            "source": "Developpez.com",
-            "date": "2026-12-09",
-            "timestamp": 1796821320,
-            "resume": "« L'IA échappe peu à peu à notre contrôle » : Brad Smith, président de Microsoft, appelle à l'adoption urgente de lois américaines visant à réglementer les modèles d'IA avancés et…"
+            "titre": "IA : les modèles à poids ouverts captent 78 % des tokens sur OpenRouter",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-les-modeles-a-poids-ouverts-captent-78-des-tokens-sur-openrouter",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-10",
+            "timestamp": 1796909299,
+            "resume": "Portés par la montée en puissance de l'IA agentique et la percée des fournisseurs chinois, les modèles à poids ouverts concentrent désormais 78 % des tokens traités sur OpenRouter…"
         },
         {
-            "titre": "MiniMax lance le M4, modèle d'IA multimodale pour environnements matériels limités, qui égale le Kimi K3.1 Pro comme meilleur modèle open source chinois, et réduit de moitié les coûts",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/389902/MiniMax-lance-le-M4-modele-d-IA-multimodale-pour-environnements-materiels-limites-qui-egale-le-Kimi-K3-1-Pro-comme-meilleur-modele-open-source-chinois-et-reduit-de-moitie-les-couts/",
+            "titre": "Spring AI Agent pour Java et Kotlin est disponible : un nouveau projet expérimental visant à créer des agents d'IA, représentant la prochaine étape du partenariat entre JetBrains et Spring",
+            "lien": "https://jetbrains.developpez.com/actu/389939/Spring-AI-Agent-pour-Java-et-Kotlin-est-disponible-un-nouveau-projet-experimental-visant-a-creer-des-agents-d-IA-representant-la-prochaine-etape-du-partenariat-entre-JetBrains-et-Spring/",
             "source": "Developpez.com",
-            "date": "2026-12-09",
-            "timestamp": 1796821260,
-            "resume": "MiniMax lance le M4, modèle d'IA multimodale pour environnements matériels limités, qui égale le Kimi K3.1 Pro comme meilleur modèle open source chinois et réduit de moitié les co…"
+            "date": "2026-12-10",
+            "timestamp": 1796908440,
+            "resume": "Spring AI Agent pour Java et Kotlin est disponible : un nouveau projet expérimental visant à créer des agents d'IA, représentant la prochaine étape du partenariat entre JetBrains …"
         },
         {
-            "titre": "Anthropic interdit l'utilisation de Claude pour rechercher des failles dans les systèmes de chiffrement courants, le modèle pouvant résoudre les problèmes mathématiques au cur de la cryptographie",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/389898/Anthropic-interdit-l-utilisation-de-Claude-pour-rechercher-des-failles-dans-les-systemes-de-chiffrement-courants-le-modele-pouvant-resoudre-les-problemes-mathematiques-au-coeur-de-la-cryptographie/",
+            "titre": "GitHub lance Copilot Fusion, un agent de codage à un tiers du coût, qui sélectionne les modèles, le flux de travail et l'effort de raisonnement, pour chaque étape d'une tâche de codage automatisée",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/389947/GitHub-lance-Copilot-Fusion-un-agent-de-codage-a-un-tiers-du-cout-qui-selectionne-les-modeles-le-flux-de-travail-et-l-effort-de-raisonnement-pour-chaque-etape-d-une-tache-de-codage-automatisee/",
             "source": "Developpez.com",
-            "date": "2026-12-09",
-            "timestamp": 1796821200,
-            "resume": "Anthropic interdit l'utilisation de Claude pour rechercher des failles dans les systèmes de chiffrement courants, le modèle pouvant résoudre les problèmes mathématiques au coeur d…"
+            "date": "2026-12-10",
+            "timestamp": 1796907660,
+            "resume": "GitHub lance Copilot Fusion, un agent de codage à un tiers du coût, qui sélectionne les modèles, le flux de travail et l'effort de raisonnement pour chaque étape d'une tâche de co…"
+        },
+        {
+            "titre": "Google déploie à l'échelle mondiale Gemini agent, une IA axée sur le travail, capable d'accomplir des tâches dans Google Workspace et d'autres services connectés, comme Slack",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/389949/Google-deploie-a-l-echelle-mondiale-Gemini-agent-une-IA-axee-sur-le-travail-capable-d-accomplir-des-taches-dans-Google-Workspace-et-d-autres-services-connectes-comme-Slack/",
+            "source": "Developpez.com",
+            "date": "2026-12-10",
+            "timestamp": 1796907120,
+            "resume": "Google déploie à l'échelle mondiale Gemini, un agent d'IA axé sur le travail, capable d'accomplir des tâches dans Google Workspace et d'autres services connectés, comme SlackGoogl…"
         }
     ]
 }
