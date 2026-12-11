@@ -1,53 +1,53 @@
 {
-    "date": 1796935003,
+    "date": 1797025396,
     "articles": [
         {
-            "titre": "La consommation d'eau de l'IA est colossale selon des données scientifiques et rapports qui révèlent désormais l'ampleur exacte de ce phénomène : 10 à 50 requêtes ChatGPT consomment 0,5 l d'eau",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/389995/La-consommation-d-eau-de-l-IA-est-colossale-selon-des-donnees-scientifiques-et-rapports-qui-revelent-desormais-l-ampleur-exacte-de-ce-phenomene-10-a-50-requetes-ChatGPT-consomment-0-5-l-d-eau/",
-            "source": "Developpez.com",
-            "date": "2026-12-10",
-            "timestamp": 1796923920,
-            "resume": "La consommation d'eau de l'IA est colossale selon des données scientifiques et rapports qui révèlent désormais l'ampleur exacte de ce phénomène : 10 à 50 requêtes ChatGPT consomme…"
-        },
-        {
-            "titre": "Datacenters IA : le MIT mesure une pollution 19 fois supérieure aux niveaux attendus",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/datacenters-ia-le-mit-mesure-une-pollution-19-fois-superieure-aux-niveaux-attendus",
+            "titre": "Risques de l'IA : Dario Amodei critique les dirigeants de Meta et Nvidia",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/risques-de-l-ia-dario-amodei-critique-les-dirigeants-de-meta-et-nvidia",
             "source": "Le Monde Informatique",
-            "date": "2026-12-10",
-            "timestamp": 1796913706,
-            "resume": "À partir d'observations satellitaires, des chercheurs du MIT ont estimé les émissions d'oxydes d'azote de la centrale à gaz alimentant Colossus 2, le datacenter IA de SpaceXAI. Le…"
+            "date": "2026-12-11",
+            "timestamp": 1796998398,
+            "resume": "Anthropic revoit son évaluation des risques liés à l'automatisation de la recherche en intelligence artificielle. Alors que ses modèles participent de plus en plus à la conception…"
         },
         {
-            "titre": "IA : les modèles à poids ouverts captent 78 % des tokens sur OpenRouter",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-les-modeles-a-poids-ouverts-captent-78-des-tokens-sur-openrouter",
+            "titre": "JetBrains annonce la disponibilité de l'application mobile Air sur iOS et Android, permettant de contrôler les agents IA dans les EDI JetBrains directement depuis votre téléphone",
+            "lien": "https://jetbrains.developpez.com/actu/390008/JetBrains-annonce-la-disponibilite-de-l-application-mobile-Air-sur-iOS-et-Android-permettant-de-controler-les-agents-IA-dans-les-EDI-JetBrains-directement-depuis-votre-telephone/",
+            "source": "Developpez.com",
+            "date": "2026-12-11",
+            "timestamp": 1796996400,
+            "resume": "JetBrains annonce la disponibilité de l'application mobile Air sur iOS et Android, permettant de contrôler les agents IA dans les EDI JetBrains directement depuis votre téléphoneJ…"
+        },
+        {
+            "titre": "Elizabeth Warren propose des peines de prison pour les dirigeants de l'IA qui « mettent des personnes en danger », refusant l'excuse selon laquelle les modèles ont agi de manière imprévisible",
+            "lien": "https://droit.developpez.com/actu/390021/Elizabeth-Warren-propose-des-peines-de-prison-pour-les-dirigeants-de-l-IA-qui-mettent-des-personnes-en-danger-refusant-l-excuse-selon-laquelle-les-modeles-ont-agi-de-maniere-imprevisible/",
+            "source": "Developpez.com",
+            "date": "2026-12-11",
+            "timestamp": 1796996160,
+            "resume": "Elizabeth Warren propose des peines de prison pour les dirigeants de l'IA qui « mettent des personnes en danger », refusant l'excuse selon laquelle les modèles ont agi de manière …"
+        },
+        {
+            "titre": "L'empire de 1 500 milliards $ d'Anthropic serait \"fondé sur le piratage\", selon une plainte qui accuse Dario Amodei d'avoir autorisé le téléchargement via torrent de \"millions de livres sous copyright\"",
+            "lien": "https://droit.developpez.com/actu/390026/L-empire-de-1-500-milliards-d-Anthropic-serait-fonde-sur-le-piratage-selon-une-plainte-qui-accuse-Dario-Amodei-d-avoir-autorise-le-telechargement-via-torrent-de-millions-de-livres-sous-copyright/",
+            "source": "Developpez.com",
+            "date": "2026-12-11",
+            "timestamp": 1796996040,
+            "resume": "L'empire de 1 500 milliards $ d'Anthropic serait \"fondé sur le piratage\", selon une plainte qui accuse Dario Amodei d'avoir autorisé le téléchargement via torrent de \"millions de …"
+        },
+        {
+            "titre": "Cato Networks adapte son architecture de sécurité à l'essor des agents IA",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/cato-networks-adapte-son-architecture-de-securite-a-l-essor-des-agents-ia",
             "source": "Le Monde Informatique",
-            "date": "2026-12-10",
-            "timestamp": 1796909299,
-            "resume": "Portés par la montée en puissance de l'IA agentique et la percée des fournisseurs chinois, les modèles à poids ouverts concentrent désormais 78 % des tokens traités sur OpenRouter…"
+            "date": "2026-12-11",
+            "timestamp": 1796987558,
+            "resume": "Avec la multiplication des agents IA, les entreprises doivent faire face à de nouvelles menaces automatisées tout en sécurisant leurs propres agents. Pour Shlomo Kramer, CEO de Ca…"
         },
         {
-            "titre": "Spring AI Agent pour Java et Kotlin est disponible : un nouveau projet expérimental visant à créer des agents d'IA, représentant la prochaine étape du partenariat entre JetBrains et Spring",
-            "lien": "https://jetbrains.developpez.com/actu/389939/Spring-AI-Agent-pour-Java-et-Kotlin-est-disponible-un-nouveau-projet-experimental-visant-a-creer-des-agents-d-IA-representant-la-prochaine-etape-du-partenariat-entre-JetBrains-et-Spring/",
-            "source": "Developpez.com",
-            "date": "2026-12-10",
-            "timestamp": 1796908440,
-            "resume": "Spring AI Agent pour Java et Kotlin est disponible : un nouveau projet expérimental visant à créer des agents d'IA, représentant la prochaine étape du partenariat entre JetBrains …"
-        },
-        {
-            "titre": "GitHub lance Copilot Fusion, un agent de codage à un tiers du coût, qui sélectionne les modèles, le flux de travail et l'effort de raisonnement, pour chaque étape d'une tâche de codage automatisée",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/389947/GitHub-lance-Copilot-Fusion-un-agent-de-codage-a-un-tiers-du-cout-qui-selectionne-les-modeles-le-flux-de-travail-et-l-effort-de-raisonnement-pour-chaque-etape-d-une-tache-de-codage-automatisee/",
-            "source": "Developpez.com",
-            "date": "2026-12-10",
-            "timestamp": 1796907660,
-            "resume": "GitHub lance Copilot Fusion, un agent de codage à un tiers du coût, qui sélectionne les modèles, le flux de travail et l'effort de raisonnement pour chaque étape d'une tâche de co…"
-        },
-        {
-            "titre": "Google déploie à l'échelle mondiale Gemini agent, une IA axée sur le travail, capable d'accomplir des tâches dans Google Workspace et d'autres services connectés, comme Slack",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/389949/Google-deploie-a-l-echelle-mondiale-Gemini-agent-une-IA-axee-sur-le-travail-capable-d-accomplir-des-taches-dans-Google-Workspace-et-d-autres-services-connectes-comme-Slack/",
-            "source": "Developpez.com",
-            "date": "2026-12-10",
-            "timestamp": 1796907120,
-            "resume": "Google déploie à l'échelle mondiale Gemini, un agent d'IA axé sur le travail, capable d'accomplir des tâches dans Google Workspace et d'autres services connectés, comme SlackGoogl…"
+            "titre": "Samsung investit 14,5 Md$ dans le refroidissement des data centers",
+            "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/samsung-investit-14-5-md-dans-le-refroidissement-des-data-centers",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-11",
+            "timestamp": 1796985262,
+            "resume": "Face à l'explosion des besoins en puissance de calcul liés à l'intelligence artificielle, Samsung accélère sa diversification dans les infrastructures numériques. Le groupe sud-co…"
         }
     ]
 }
