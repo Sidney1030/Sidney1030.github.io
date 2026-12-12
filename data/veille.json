@@ -1,6 +1,22 @@
 {
-    "date": 1797025396,
+    "date": 1797107202,
     "articles": [
+        {
+            "titre": "Gitlab injecte des prompts sur chaque instance. Le service en ligne justifie la manuvre sujette à controverse par la nécessité d'orienter le comportement des agents d'intelligence artificielle",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390051/Gitlab-injecte-des-prompts-sur-chaque-instance-Le-service-en-ligne-justifie-la-manoeuvre-sujette-a-controverse-par-la-necessite-d-orienter-le-comportement-des-agents-d-intelligence-artificielle/",
+            "source": "Developpez.com",
+            "date": "2026-12-12",
+            "timestamp": 1797077700,
+            "resume": "Gitlab injecte des prompts sur chaque instance. Le service en ligne justifie la manoeuvre sujette à controverse par la nécessité d'orienter le comportement des agents d'intelligen…"
+        },
+        {
+            "titre": "Dario Amodei, PDG d'Anthropic, chercherait à interdire les modèles d'IA à poids ouverts par le biais de la loi controversée « TRACE », un ultime pari pour empêcher l'éclatement de la bulle de l'IA",
+            "lien": "https://droit.developpez.com/actu/390048/Dario-Amodei-PDG-d-Anthropic-chercherait-a-interdire-les-modeles-d-IA-a-poids-ouverts-par-le-biais-de-la-loi-controversee-TRACE-un-ultime-pari-pour-empecher-l-eclatement-de-la-bulle-de-l-IA/",
+            "source": "Developpez.com",
+            "date": "2026-12-12",
+            "timestamp": 1797038040,
+            "resume": "Dario Amodei, PDG d'Anthropic, chercherait à interdire les modèles d'IA à poids ouverts par le biais de la loi controversée « TRACE »\nun ultime pari pour empêcher l'éclatement de …"
+        },
         {
             "titre": "Risques de l'IA : Dario Amodei critique les dirigeants de Meta et Nvidia",
             "lien": "https://www.lemondeinformatique.fr/donnees-ia/risques-de-l-ia-dario-amodei-critique-les-dirigeants-de-meta-et-nvidia",
@@ -32,22 +48,6 @@
             "date": "2026-12-11",
             "timestamp": 1796996040,
             "resume": "L'empire de 1 500 milliards $ d'Anthropic serait \"fondé sur le piratage\", selon une plainte qui accuse Dario Amodei d'avoir autorisé le téléchargement via torrent de \"millions de …"
-        },
-        {
-            "titre": "Cato Networks adapte son architecture de sécurité à l'essor des agents IA",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/cato-networks-adapte-son-architecture-de-securite-a-l-essor-des-agents-ia",
-            "source": "Le Monde Informatique",
-            "date": "2026-12-11",
-            "timestamp": 1796987558,
-            "resume": "Avec la multiplication des agents IA, les entreprises doivent faire face à de nouvelles menaces automatisées tout en sécurisant leurs propres agents. Pour Shlomo Kramer, CEO de Ca…"
-        },
-        {
-            "titre": "Samsung investit 14,5 Md$ dans le refroidissement des data centers",
-            "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/samsung-investit-14-5-md-dans-le-refroidissement-des-data-centers",
-            "source": "Le Monde Informatique",
-            "date": "2026-12-11",
-            "timestamp": 1796985262,
-            "resume": "Face à l'explosion des besoins en puissance de calcul liés à l'intelligence artificielle, Samsung accélère sa diversification dans les infrastructures numériques. Le groupe sud-co…"
         }
     ]
 }
