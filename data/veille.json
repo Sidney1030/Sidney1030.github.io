@@ -1,53 +1,53 @@
 {
-    "date": 1797191029,
+    "date": 1797285551,
     "articles": [
         {
-            "titre": "Gitlab injecte des prompts sur chaque instance. Le service en ligne justifie la manuvre sujette à controverse par la nécessité d'orienter le comportement des agents d'intelligence artificielle",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390051/Gitlab-injecte-des-prompts-sur-chaque-instance-Le-service-en-ligne-justifie-la-manoeuvre-sujette-a-controverse-par-la-necessite-d-orienter-le-comportement-des-agents-d-intelligence-artificielle/",
+            "titre": "« En sursis », pour Brad Smith, président de Microsoft, un incident lié à l'IA pourrait affecter des infrastructures critiques d'ici 60 jours, la recherche en IA devant être surveillée par le gouvernement",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390115/-En-sursis-pour-Brad-Smith-president-de-Microsoft-un-incident-lie-a-l-IA-pourrait-affecter-des-infrastructures-critiques-d-ici-60-jours-la-recherche-en-IA-devant-etre-surveillee-par-le-gouvernement/",
             "source": "Developpez.com",
-            "date": "2026-12-12",
-            "timestamp": 1797077700,
-            "resume": "Gitlab injecte des prompts sur chaque instance. Le service en ligne justifie la manoeuvre sujette à controverse par la nécessité d'orienter le comportement des agents d'intelligen…"
+            "date": "2026-12-14",
+            "timestamp": 1797266040,
+            "resume": "« En sursis » pour Brad Smith, président de Microsoft, un incident lié à l'IA pourrait affecter des infrastructures critiques d'ici 60 jours, la recherche en IA devant être survei…"
         },
         {
-            "titre": "Dario Amodei, PDG d'Anthropic, chercherait à interdire les modèles d'IA à poids ouverts par le biais de la loi controversée « TRACE », un ultime pari pour empêcher l'éclatement de la bulle de l'IA",
-            "lien": "https://droit.developpez.com/actu/390048/Dario-Amodei-PDG-d-Anthropic-chercherait-a-interdire-les-modeles-d-IA-a-poids-ouverts-par-le-biais-de-la-loi-controversee-TRACE-un-ultime-pari-pour-empecher-l-eclatement-de-la-bulle-de-l-IA/",
-            "source": "Developpez.com",
-            "date": "2026-12-12",
-            "timestamp": 1797038040,
-            "resume": "Dario Amodei, PDG d'Anthropic, chercherait à interdire les modèles d'IA à poids ouverts par le biais de la loi controversée « TRACE »\nun ultime pari pour empêcher l'éclatement de …"
-        },
-        {
-            "titre": "Risques de l'IA : Dario Amodei critique les dirigeants de Meta et Nvidia",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/risques-de-l-ia-dario-amodei-critique-les-dirigeants-de-meta-et-nvidia",
+            "titre": "Stag lève 10,2 M$ pour anticiper les défaillances liées au code généré par IA",
+            "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/stag-leve-10-2-m-pour-anticiper-les-defaillances-liees-au-code-genere-par-ia",
             "source": "Le Monde Informatique",
-            "date": "2026-12-11",
-            "timestamp": 1796998398,
-            "resume": "Anthropic revoit son évaluation des risques liés à l'automatisation de la recherche en intelligence artificielle. Alors que ses modèles participent de plus en plus à la conception…"
+            "date": "2026-12-14",
+            "timestamp": 1797261867,
+            "resume": "La start-up américaine Stag a bouclé un tour de table d'amorçage de 10,2 M$ pour développer sa plateforme de simulation des changements logiciels et d'infrastructure. Son objectif…"
         },
         {
-            "titre": "JetBrains annonce la disponibilité de l'application mobile Air sur iOS et Android, permettant de contrôler les agents IA dans les EDI JetBrains directement depuis votre téléphone",
-            "lien": "https://jetbrains.developpez.com/actu/390008/JetBrains-annonce-la-disponibilite-de-l-application-mobile-Air-sur-iOS-et-Android-permettant-de-controler-les-agents-IA-dans-les-EDI-JetBrains-directement-depuis-votre-telephone/",
+            "titre": "OpenAI déploie GPT-6.3 Astra, qui offre des interactions plus naturelles, une meilleure compréhension contextuelle et des intentions de l'utilisateur, ainsi qu'une meilleure efficacité de calcul",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390077/OpenAI-deploie-GPT-6-3-Astra-qui-offre-des-interactions-plus-naturelles-une-meilleure-comprehension-contextuelle-et-des-intentions-de-l-utilisateur-ainsi-qu-une-meilleure-efficacite-de-calcul/",
             "source": "Developpez.com",
-            "date": "2026-12-11",
-            "timestamp": 1796996400,
-            "resume": "JetBrains annonce la disponibilité de l'application mobile Air sur iOS et Android, permettant de contrôler les agents IA dans les EDI JetBrains directement depuis votre téléphoneJ…"
+            "date": "2026-12-14",
+            "timestamp": 1797257220,
+            "resume": "OpenAI déploie GPT-6.3 Astra, qui offre des interactions plus naturelles, une meilleure compréhension contextuelle et des intentions de l'utilisateur, ainsi qu'une meilleure effic…"
         },
         {
-            "titre": "Elizabeth Warren propose des peines de prison pour les dirigeants de l'IA qui « mettent des personnes en danger », refusant l'excuse selon laquelle les modèles ont agi de manière imprévisible",
-            "lien": "https://droit.developpez.com/actu/390021/Elizabeth-Warren-propose-des-peines-de-prison-pour-les-dirigeants-de-l-IA-qui-mettent-des-personnes-en-danger-refusant-l-excuse-selon-laquelle-les-modeles-ont-agi-de-maniere-imprevisible/",
+            "titre": "Le PDG d'Anthropic, Dario Amodei, met en garde contre le caractère imprévisible et la complexité de la technologie IA, et les acteurs clés du secteur devraient s'en inquiéter sérieusement",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390080/Le-PDG-d-Anthropic-Dario-Amodei-met-en-garde-contre-le-caractere-imprevisible-et-la-complexite-de-la-technologie-IA-et-les-acteurs-cles-du-secteur-devraient-s-en-inquieter-serieusement/",
             "source": "Developpez.com",
-            "date": "2026-12-11",
-            "timestamp": 1796996160,
-            "resume": "Elizabeth Warren propose des peines de prison pour les dirigeants de l'IA qui « mettent des personnes en danger », refusant l'excuse selon laquelle les modèles ont agi de manière …"
+            "date": "2026-12-14",
+            "timestamp": 1797257100,
+            "resume": "Le PDG d'Anthropic, Dario Amodei, met en garde contre le caractère imprévisible et la complexité de la technologie d'IA, bien plus grande que ne le pensent certains acteurs du sec…"
         },
         {
-            "titre": "L'empire de 1 500 milliards $ d'Anthropic serait \"fondé sur le piratage\", selon une plainte qui accuse Dario Amodei d'avoir autorisé le téléchargement via torrent de \"millions de livres sous copyright\"",
-            "lien": "https://droit.developpez.com/actu/390026/L-empire-de-1-500-milliards-d-Anthropic-serait-fonde-sur-le-piratage-selon-une-plainte-qui-accuse-Dario-Amodei-d-avoir-autorise-le-telechargement-via-torrent-de-millions-de-livres-sous-copyright/",
+            "titre": "Cyberattaques : l’IA utilisée pour cibler près de 80 agences gouvernementales américaines",
+            "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-l-ia-utilisee-pour-cibler-pres-de-80-agences-gouvernementales-americaines",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-14",
+            "timestamp": 1797257069,
+            "resume": "La NASA, le département américain de l’Énergie et l’Office des brevets figurent parmi les victimes d’une nouvelle vague de cyberattaques assistées par IA."
+        },
+        {
+            "titre": "Le président américain Trump ordonne aux agences fédérales d'utiliser des outils d'IA pour accélérer le processus de protection de leurs systèmes face à une vague de cyberattaques basées sur l'IA",
+            "lien": "https://securite.developpez.com/actu/390085/Le-president-americain-Trump-ordonne-aux-agences-federales-d-utiliser-des-outils-d-IA-pour-accelerer-le-processus-de-protection-de-leurs-systemes-face-a-une-vague-de-cyberattaques-basees-sur-l-IA/",
             "source": "Developpez.com",
-            "date": "2026-12-11",
-            "timestamp": 1796996040,
-            "resume": "L'empire de 1 500 milliards $ d'Anthropic serait \"fondé sur le piratage\", selon une plainte qui accuse Dario Amodei d'avoir autorisé le téléchargement via torrent de \"millions de …"
+            "date": "2026-12-14",
+            "timestamp": 1797256800,
+            "resume": "Le président américain Trump ordonne aux agences fédérales d'utiliser des outils d'IA pour accélérer le processus de protection de leurs systèmes face à une vague de cyberattaques…"
         }
     ]
 }
