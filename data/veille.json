@@ -1,6 +1,30 @@
 {
-    "date": 1797436124,
+    "date": 1797463225,
     "articles": [
+        {
+            "titre": "L'action Nvidia a perdu près de 50 % en deux mois, effaçant 2 900 milliards de dollars de capitalisation boursière, sur fond de scandale visant le PDG Jensen Huang et d'inquiétudes liées à la bulle de l'IA",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390210/L-action-Nvidia-a-perdu-pres-de-50-pourcent-en-deux-mois-effacant-2-900-milliards-de-dollars-de-capitalisation-boursiere-sur-fond-de-scandale-visant-le-PDG-Jensen-Huang-et-d-inquietudes-liees-a-la-bulle-de-l-IA/",
+            "source": "Developpez.com",
+            "date": "2026-12-16",
+            "timestamp": 1797446760,
+            "resume": "L'action Nvidia a perdu près de 50 % en deux mois, effaçant 2 900 milliards de dollars de capitalisation boursière, sur fond de scandale visant le PDG Jensen Huang et d'inquiétude…"
+        },
+        {
+            "titre": "Les dirigeants mondiaux mettent en garde contre une catastrophe liée à l'IA pouvant survenir d'ici quelques semaines, Friedrich Merz la compare à l'attaque surprise de Pearl Harbor",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390207/Les-dirigeants-mondiaux-mettent-en-garde-contre-une-catastrophe-liee-a-l-IA-pouvant-survenir-d-ici-quelques-semaines-Friedrich-Merz-la-compare-a-l-attaque-surprise-de-Pearl-Harbor/",
+            "source": "Developpez.com",
+            "date": "2026-12-16",
+            "timestamp": 1797438000,
+            "resume": "Les dirigeants mondiaux mettent en garde contre une catastrophe liée à l'IA pouvant survenir d'ici quelques semaines ou mois, Friedrich Merz la compare à l'attaque surprise de Pea…"
+        },
+        {
+            "titre": "Adobe lance un agent IA pour adapter le commerce en ligne aux assistants d'achat",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/adobe-lance-un-agent-ia-pour-adapter-le-commerce-en-ligne-aux-assistants-d-achat",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-16",
+            "timestamp": 1797436309,
+            "resume": "Adobe a dévoilé le 16 décembre 2026 Commerce Business Agent, un nouvel outil intégré à sa suite CX Enterprise. Il doit permettre aux marques d'identifier les agents d'achat person…"
+        },
         {
             "titre": "IA en entreprise : 95 % des organisations l'adoptent, mais seules 10 % sont suffisamment protégées",
             "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-en-entreprise-95-des-organisations-l-adoptent-mais-seules-10-sont-suffisamment-protegees",
@@ -24,30 +48,6 @@
             "date": "2026-12-16",
             "timestamp": 1797432476,
             "resume": "Google étend aux utilisateurs gratuits de Gemini sur Mac sa fonction Computer Use, capable d'effectuer des opérations directement dans les applications de bureau. Annoncée le 15 d…"
-        },
-        {
-            "titre": "IA au travail : l'Europe veut interdire les licenciements décidés par les algorithmes",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-l-europe-veut-interdire-les-licenciements-decides-par-les-algorithmes",
-            "source": "Le Monde Informatique",
-            "date": "2026-12-16",
-            "timestamp": 1797431670,
-            "resume": "Avec son projet de Quality Jobs Act, la Commission européenne entend encadrer plus strictement l’utilisation de l'IA dans le monde du travail. Au programme, interdiction des licen…"
-        },
-        {
-            "titre": "Salesforce capitalise sur ses acquisitions pour refondre Marketing Cloud",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/salesforce-capitalise-sur-ses-acquisitions-pour-refondre-marketing-cloud",
-            "source": "Le Monde Informatique",
-            "date": "2026-12-16",
-            "timestamp": 1797428044,
-            "resume": "Salesforce dévoile une nouvelle génération de Marketing Cloud associant les technologies de Palmata, Listen Labs, Qualified et Cimulate à des agents IA. L'éditeur de CRM entend ai…"
-        },
-        {
-            "titre": "Google présente le nouvel agent IA Gemini gratuit, « une avancée majeure vers la transformation de Gemini en assistant IA universel », qui s'intègre dans une conversation unique et continue sur mobile",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390172/Google-presente-le-nouvel-agent-IA-Gemini-gratuit-une-avancee-majeure-vers-la-transformation-de-Gemini-en-assistant-IA-universel-qui-s-integre-dans-une-conversation-unique-et-continue-sur-mobile/",
-            "source": "Developpez.com",
-            "date": "2026-12-16",
-            "timestamp": 1797425580,
-            "resume": "Google présente le nouvel agent IA Gemini gratuit, « une avancée majeure vers la transformation de Gemini en assistant IA universel », qui s'intègre dans une conversation unique e…"
         }
     ]
 }
