@@ -1,53 +1,53 @@
 {
-    "date": 1797382560,
+    "date": 1797436124,
     "articles": [
         {
-            "titre": "OpenAI ferait face à un net ralentissement de son chiffre d'affaires : ses ventes aux entreprises seraient inférieures de 42 % à l'objectif, et ses abonnements grand public resteraient sous les prévisions",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390162/OpenAI-ferait-face-a-un-net-ralentissement-de-son-chiffre-d-affaires-ses-ventes-aux-entreprises-seraient-inferieures-de-42-pourcent-a-l-objectif-et-ses-abonnements-grand-public-resteraient-sous-les-previsions/",
-            "source": "Developpez.com",
-            "date": "2026-12-15",
-            "timestamp": 1797364920,
-            "resume": "OpenAI ferait face à un net ralentissement de son chiffre d'affaires : ses ventes aux entreprises seraient inférieures de 42 % à l'objectif, et ses abonnements grand public rester…"
-        },
-        {
-            "titre": "Cloudflare a signé un accord de sept ans de plus de 8,6 milliards $ avec une entreprise américaine d'IA non divulguée, pour fournir l'infrastructure nécessaire aux agents d'IA à grande échelle",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390148/Cloudflare-a-signe-un-accord-de-sept-ans-de-plus-de-8-6-milliards-avec-une-entreprise-americaine-d-IA-non-divulguee-pour-fournir-l-infrastructure-necessaire-aux-agents-d-IA-a-grande-echelle/",
-            "source": "Developpez.com",
-            "date": "2026-12-15",
-            "timestamp": 1797346200,
-            "resume": "Cloudflare a signé un accord de sept ans de plus de 8,6 milliards $ avec une entreprise américaine d'IA non divulguée pour fournir l'infrastructure nécessaire aux agents d'IA à gr…"
-        },
-        {
-            "titre": "ONLYOFFICE présente Agent Skills, une collection de ressources pour les agents de programmation basés sur l'IA",
-            "lien": "https://onlyoffice.developpez.com/actu/390149/ONLYOFFICE-presente-Agent-Skills-une-collection-de-ressources-pour-les-agents-de-programmation-bases-sur-l-IA/",
-            "source": "Developpez.com",
-            "date": "2026-12-15",
-            "timestamp": 1797345600,
-            "resume": "ONLYOFFICE présente Agent Skills, une collection de ressources pour les agents de programmation basés sur l'IAONLYOFFICE est une suite bureautique open source conçue pour les déve…"
-        },
-        {
-            "titre": "Proton lance Lumo Code, un agent IA open source pour les développeurs",
-            "lien": "https://www.lemondeinformatique.fr/poste-travail/proton-lance-lumo-code-un-agent-ia-open-source-pour-les-developpeurs",
+            "titre": "IA en entreprise : 95 % des organisations l'adoptent, mais seules 10 % sont suffisamment protégées",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-en-entreprise-95-des-organisations-l-adoptent-mais-seules-10-sont-suffisamment-protegees",
             "source": "Le Monde Informatique",
-            "date": "2026-12-15",
-            "timestamp": 1797344151,
-            "resume": "Disponible sur macOS, Windows et Linux, cet agent peut analyser et modifier du code, exécuter des tests et s'appuyer sur différents modèles d'IA."
+            "date": "2026-12-16",
+            "timestamp": 1797433376,
+            "resume": "Selon une étude d'Accenture, seules 10 % des organisations disposent de l'ensemble des mesures nécessaires pour sécuriser leurs usages de l'IA."
         },
         {
-            "titre": "« Nous créons des modèles d'IA, mais nous ne savons pas comment ils fonctionnent », a reconnu Dario Amodei, PDG d'Anthropic",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390135/-Nous-creons-des-modeles-d-IA-mais-nous-ne-savons-pas-comment-ils-fonctionnent-a-reconnu-Dario-Amodei-PDG-d-Anthropic/",
+            "titre": "Nvidia rejoint le nombre croissant d'entreprises tech qui lancent un modèle de décision : Nvidia Nemotron 3.5 Decision, un modèle IA à poids ouvert, personnalisable, avec 8 milliards de paramètres",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390204/Nvidia-rejoint-le-nombre-croissant-d-entreprises-tech-qui-lancent-un-modele-de-decision-Nvidia-Nemotron-3-5-Decision-un-modele-IA-a-poids-ouvert-personnalisable-avec-8-milliards-de-parametres/",
             "source": "Developpez.com",
-            "date": "2026-12-15",
-            "timestamp": 1797342000,
-            "resume": "« Nous créons des modèles d'IA, mais nous ne savons pas comment ils fonctionnent », a reconnu Dario Amodei, PDG d'AnthropicDario Amodei, PDG d'Anthropic, a fait un aveu franc conc…"
+            "date": "2026-12-16",
+            "timestamp": 1797432960,
+            "resume": "Nvidia rejoint le nombre croissant d'entreprises tech qui lancent un modèle de décision : Nvidia Nemotron 3.5 Decision, un modèle à poids ouverts, personnalisable, avec 8 milliard…"
         },
         {
-            "titre": "DeepSeek lance la version V4.1-Flash-1214 de son modèle d'IA, avec son interface web, son application mobile et son API passant toutes simultanément au nouveau modèle",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390131/DeepSeek-lance-la-version-V4-1-Flash-1214-de-son-modele-d-IA-avec-son-interface-web-son-application-mobile-et-son-API-passant-toutes-simultanement-au-nouveau-modele/",
+            "titre": "Google ouvre gratuitement l'automatisation de Mac par Gemini",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-ouvre-gratuitement-l-automatisation-de-mac-par-gemini",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-16",
+            "timestamp": 1797432476,
+            "resume": "Google étend aux utilisateurs gratuits de Gemini sur Mac sa fonction Computer Use, capable d'effectuer des opérations directement dans les applications de bureau. Annoncée le 15 d…"
+        },
+        {
+            "titre": "IA au travail : l'Europe veut interdire les licenciements décidés par les algorithmes",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-l-europe-veut-interdire-les-licenciements-decides-par-les-algorithmes",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-16",
+            "timestamp": 1797431670,
+            "resume": "Avec son projet de Quality Jobs Act, la Commission européenne entend encadrer plus strictement l’utilisation de l'IA dans le monde du travail. Au programme, interdiction des licen…"
+        },
+        {
+            "titre": "Salesforce capitalise sur ses acquisitions pour refondre Marketing Cloud",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/salesforce-capitalise-sur-ses-acquisitions-pour-refondre-marketing-cloud",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-16",
+            "timestamp": 1797428044,
+            "resume": "Salesforce dévoile une nouvelle génération de Marketing Cloud associant les technologies de Palmata, Listen Labs, Qualified et Cimulate à des agents IA. L'éditeur de CRM entend ai…"
+        },
+        {
+            "titre": "Google présente le nouvel agent IA Gemini gratuit, « une avancée majeure vers la transformation de Gemini en assistant IA universel », qui s'intègre dans une conversation unique et continue sur mobile",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390172/Google-presente-le-nouvel-agent-IA-Gemini-gratuit-une-avancee-majeure-vers-la-transformation-de-Gemini-en-assistant-IA-universel-qui-s-integre-dans-une-conversation-unique-et-continue-sur-mobile/",
             "source": "Developpez.com",
-            "date": "2026-12-15",
-            "timestamp": 1797341940,
-            "resume": "DeepSeek lance la version V4.1-Flash-1214 de son modèle d'IA, avec son interface web, son application mobile et son API passant toutes simultanément au nouveau modèleDeepSeek a la…"
+            "date": "2026-12-16",
+            "timestamp": 1797425580,
+            "resume": "Google présente le nouvel agent IA Gemini gratuit, « une avancée majeure vers la transformation de Gemini en assistant IA universel », qui s'intègre dans une conversation unique e…"
         }
     ]
 }
