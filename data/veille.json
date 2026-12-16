@@ -1,53 +1,53 @@
 {
-    "date": 1797285551,
+    "date": 1797382560,
     "articles": [
         {
-            "titre": "« En sursis », pour Brad Smith, président de Microsoft, un incident lié à l'IA pourrait affecter des infrastructures critiques d'ici 60 jours, la recherche en IA devant être surveillée par le gouvernement",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390115/-En-sursis-pour-Brad-Smith-president-de-Microsoft-un-incident-lie-a-l-IA-pourrait-affecter-des-infrastructures-critiques-d-ici-60-jours-la-recherche-en-IA-devant-etre-surveillee-par-le-gouvernement/",
+            "titre": "OpenAI ferait face à un net ralentissement de son chiffre d'affaires : ses ventes aux entreprises seraient inférieures de 42 % à l'objectif, et ses abonnements grand public resteraient sous les prévisions",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390162/OpenAI-ferait-face-a-un-net-ralentissement-de-son-chiffre-d-affaires-ses-ventes-aux-entreprises-seraient-inferieures-de-42-pourcent-a-l-objectif-et-ses-abonnements-grand-public-resteraient-sous-les-previsions/",
             "source": "Developpez.com",
-            "date": "2026-12-14",
-            "timestamp": 1797266040,
-            "resume": "« En sursis » pour Brad Smith, président de Microsoft, un incident lié à l'IA pourrait affecter des infrastructures critiques d'ici 60 jours, la recherche en IA devant être survei…"
+            "date": "2026-12-15",
+            "timestamp": 1797364920,
+            "resume": "OpenAI ferait face à un net ralentissement de son chiffre d'affaires : ses ventes aux entreprises seraient inférieures de 42 % à l'objectif, et ses abonnements grand public rester…"
         },
         {
-            "titre": "Stag lève 10,2 M$ pour anticiper les défaillances liées au code généré par IA",
-            "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/stag-leve-10-2-m-pour-anticiper-les-defaillances-liees-au-code-genere-par-ia",
+            "titre": "Cloudflare a signé un accord de sept ans de plus de 8,6 milliards $ avec une entreprise américaine d'IA non divulguée, pour fournir l'infrastructure nécessaire aux agents d'IA à grande échelle",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390148/Cloudflare-a-signe-un-accord-de-sept-ans-de-plus-de-8-6-milliards-avec-une-entreprise-americaine-d-IA-non-divulguee-pour-fournir-l-infrastructure-necessaire-aux-agents-d-IA-a-grande-echelle/",
+            "source": "Developpez.com",
+            "date": "2026-12-15",
+            "timestamp": 1797346200,
+            "resume": "Cloudflare a signé un accord de sept ans de plus de 8,6 milliards $ avec une entreprise américaine d'IA non divulguée pour fournir l'infrastructure nécessaire aux agents d'IA à gr…"
+        },
+        {
+            "titre": "ONLYOFFICE présente Agent Skills, une collection de ressources pour les agents de programmation basés sur l'IA",
+            "lien": "https://onlyoffice.developpez.com/actu/390149/ONLYOFFICE-presente-Agent-Skills-une-collection-de-ressources-pour-les-agents-de-programmation-bases-sur-l-IA/",
+            "source": "Developpez.com",
+            "date": "2026-12-15",
+            "timestamp": 1797345600,
+            "resume": "ONLYOFFICE présente Agent Skills, une collection de ressources pour les agents de programmation basés sur l'IAONLYOFFICE est une suite bureautique open source conçue pour les déve…"
+        },
+        {
+            "titre": "Proton lance Lumo Code, un agent IA open source pour les développeurs",
+            "lien": "https://www.lemondeinformatique.fr/poste-travail/proton-lance-lumo-code-un-agent-ia-open-source-pour-les-developpeurs",
             "source": "Le Monde Informatique",
-            "date": "2026-12-14",
-            "timestamp": 1797261867,
-            "resume": "La start-up américaine Stag a bouclé un tour de table d'amorçage de 10,2 M$ pour développer sa plateforme de simulation des changements logiciels et d'infrastructure. Son objectif…"
+            "date": "2026-12-15",
+            "timestamp": 1797344151,
+            "resume": "Disponible sur macOS, Windows et Linux, cet agent peut analyser et modifier du code, exécuter des tests et s'appuyer sur différents modèles d'IA."
         },
         {
-            "titre": "OpenAI déploie GPT-6.3 Astra, qui offre des interactions plus naturelles, une meilleure compréhension contextuelle et des intentions de l'utilisateur, ainsi qu'une meilleure efficacité de calcul",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390077/OpenAI-deploie-GPT-6-3-Astra-qui-offre-des-interactions-plus-naturelles-une-meilleure-comprehension-contextuelle-et-des-intentions-de-l-utilisateur-ainsi-qu-une-meilleure-efficacite-de-calcul/",
+            "titre": "« Nous créons des modèles d'IA, mais nous ne savons pas comment ils fonctionnent », a reconnu Dario Amodei, PDG d'Anthropic",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390135/-Nous-creons-des-modeles-d-IA-mais-nous-ne-savons-pas-comment-ils-fonctionnent-a-reconnu-Dario-Amodei-PDG-d-Anthropic/",
             "source": "Developpez.com",
-            "date": "2026-12-14",
-            "timestamp": 1797257220,
-            "resume": "OpenAI déploie GPT-6.3 Astra, qui offre des interactions plus naturelles, une meilleure compréhension contextuelle et des intentions de l'utilisateur, ainsi qu'une meilleure effic…"
+            "date": "2026-12-15",
+            "timestamp": 1797342000,
+            "resume": "« Nous créons des modèles d'IA, mais nous ne savons pas comment ils fonctionnent », a reconnu Dario Amodei, PDG d'AnthropicDario Amodei, PDG d'Anthropic, a fait un aveu franc conc…"
         },
         {
-            "titre": "Le PDG d'Anthropic, Dario Amodei, met en garde contre le caractère imprévisible et la complexité de la technologie IA, et les acteurs clés du secteur devraient s'en inquiéter sérieusement",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390080/Le-PDG-d-Anthropic-Dario-Amodei-met-en-garde-contre-le-caractere-imprevisible-et-la-complexite-de-la-technologie-IA-et-les-acteurs-cles-du-secteur-devraient-s-en-inquieter-serieusement/",
+            "titre": "DeepSeek lance la version V4.1-Flash-1214 de son modèle d'IA, avec son interface web, son application mobile et son API passant toutes simultanément au nouveau modèle",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390131/DeepSeek-lance-la-version-V4-1-Flash-1214-de-son-modele-d-IA-avec-son-interface-web-son-application-mobile-et-son-API-passant-toutes-simultanement-au-nouveau-modele/",
             "source": "Developpez.com",
-            "date": "2026-12-14",
-            "timestamp": 1797257100,
-            "resume": "Le PDG d'Anthropic, Dario Amodei, met en garde contre le caractère imprévisible et la complexité de la technologie d'IA, bien plus grande que ne le pensent certains acteurs du sec…"
-        },
-        {
-            "titre": "Cyberattaques : l’IA utilisée pour cibler près de 80 agences gouvernementales américaines",
-            "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-l-ia-utilisee-pour-cibler-pres-de-80-agences-gouvernementales-americaines",
-            "source": "Le Monde Informatique",
-            "date": "2026-12-14",
-            "timestamp": 1797257069,
-            "resume": "La NASA, le département américain de l’Énergie et l’Office des brevets figurent parmi les victimes d’une nouvelle vague de cyberattaques assistées par IA."
-        },
-        {
-            "titre": "Le président américain Trump ordonne aux agences fédérales d'utiliser des outils d'IA pour accélérer le processus de protection de leurs systèmes face à une vague de cyberattaques basées sur l'IA",
-            "lien": "https://securite.developpez.com/actu/390085/Le-president-americain-Trump-ordonne-aux-agences-federales-d-utiliser-des-outils-d-IA-pour-accelerer-le-processus-de-protection-de-leurs-systemes-face-a-une-vague-de-cyberattaques-basees-sur-l-IA/",
-            "source": "Developpez.com",
-            "date": "2026-12-14",
-            "timestamp": 1797256800,
-            "resume": "Le président américain Trump ordonne aux agences fédérales d'utiliser des outils d'IA pour accélérer le processus de protection de leurs systèmes face à une vague de cyberattaques…"
+            "date": "2026-12-15",
+            "timestamp": 1797341940,
+            "resume": "DeepSeek lance la version V4.1-Flash-1214 de son modèle d'IA, avec son interface web, son application mobile et son API passant toutes simultanément au nouveau modèleDeepSeek a la…"
         }
     ]
 }
