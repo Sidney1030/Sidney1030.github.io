@@ -1,53 +1,53 @@
 {
-    "date": 1797463225,
+    "date": 1797506851,
     "articles": [
         {
-            "titre": "L'action Nvidia a perdu près de 50 % en deux mois, effaçant 2 900 milliards de dollars de capitalisation boursière, sur fond de scandale visant le PDG Jensen Huang et d'inquiétudes liées à la bulle de l'IA",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390210/L-action-Nvidia-a-perdu-pres-de-50-pourcent-en-deux-mois-effacant-2-900-milliards-de-dollars-de-capitalisation-boursiere-sur-fond-de-scandale-visant-le-PDG-Jensen-Huang-et-d-inquietudes-liees-a-la-bulle-de-l-IA/",
-            "source": "Developpez.com",
-            "date": "2026-12-16",
-            "timestamp": 1797446760,
-            "resume": "L'action Nvidia a perdu près de 50 % en deux mois, effaçant 2 900 milliards de dollars de capitalisation boursière, sur fond de scandale visant le PDG Jensen Huang et d'inquiétude…"
-        },
-        {
-            "titre": "Les dirigeants mondiaux mettent en garde contre une catastrophe liée à l'IA pouvant survenir d'ici quelques semaines, Friedrich Merz la compare à l'attaque surprise de Pearl Harbor",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390207/Les-dirigeants-mondiaux-mettent-en-garde-contre-une-catastrophe-liee-a-l-IA-pouvant-survenir-d-ici-quelques-semaines-Friedrich-Merz-la-compare-a-l-attaque-surprise-de-Pearl-Harbor/",
-            "source": "Developpez.com",
-            "date": "2026-12-16",
-            "timestamp": 1797438000,
-            "resume": "Les dirigeants mondiaux mettent en garde contre une catastrophe liée à l'IA pouvant survenir d'ici quelques semaines ou mois, Friedrich Merz la compare à l'attaque surprise de Pea…"
-        },
-        {
-            "titre": "Adobe lance un agent IA pour adapter le commerce en ligne aux assistants d'achat",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/adobe-lance-un-agent-ia-pour-adapter-le-commerce-en-ligne-aux-assistants-d-achat",
+            "titre": "Replit rachète Cline pour renforcer son offre de développement logiciel avec l'IA",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/replit-rachete-cline-pour-renforcer-son-offre-de-developpement-logiciel-avec-l-ia",
             "source": "Le Monde Informatique",
-            "date": "2026-12-16",
-            "timestamp": 1797436309,
-            "resume": "Adobe a dévoilé le 16 décembre 2026 Commerce Business Agent, un nouvel outil intégré à sa suite CX Enterprise. Il doit permettre aux marques d'identifier les agents d'achat person…"
+            "date": "2026-12-17",
+            "timestamp": 1797504566,
+            "resume": "Replit a annoncé le rachat de Cline, éditeur d'un agent de programmation open source utilisé par les développeurs. L'opération doit renforcer ses capacités de déploiement en entre…"
         },
         {
-            "titre": "IA en entreprise : 95 % des organisations l'adoptent, mais seules 10 % sont suffisamment protégées",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-en-entreprise-95-des-organisations-l-adoptent-mais-seules-10-sont-suffisamment-protegees",
+            "titre": "SpaceX préparerait sa propre puce IA avec Broadcom",
+            "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/spacex-preparerait-sa-propre-puce-ia-avec-broadcom",
             "source": "Le Monde Informatique",
-            "date": "2026-12-16",
-            "timestamp": 1797433376,
-            "resume": "Selon une étude d'Accenture, seules 10 % des organisations disposent de l'ensemble des mesures nécessaires pour sécuriser leurs usages de l'IA."
+            "date": "2026-12-17",
+            "timestamp": 1797502082,
+            "resume": "Selon Reuters, une fabrication pourrait être envisagée à partir de 2028, avec TSMC comme fondeur. Mais le projet reste incertain et Elon Musk a publiquement contesté l’information."
         },
         {
-            "titre": "Nvidia rejoint le nombre croissant d'entreprises tech qui lancent un modèle de décision : Nvidia Nemotron 3.5 Decision, un modèle IA à poids ouvert, personnalisable, avec 8 milliards de paramètres",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390204/Nvidia-rejoint-le-nombre-croissant-d-entreprises-tech-qui-lancent-un-modele-de-decision-Nvidia-Nemotron-3-5-Decision-un-modele-IA-a-poids-ouvert-personnalisable-avec-8-milliards-de-parametres/",
-            "source": "Developpez.com",
-            "date": "2026-12-16",
-            "timestamp": 1797432960,
-            "resume": "Nvidia rejoint le nombre croissant d'entreprises tech qui lancent un modèle de décision : Nvidia Nemotron 3.5 Decision, un modèle à poids ouverts, personnalisable, avec 8 milliard…"
-        },
-        {
-            "titre": "Google ouvre gratuitement l'automatisation de Mac par Gemini",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-ouvre-gratuitement-l-automatisation-de-mac-par-gemini",
+            "titre": "Ce que l’IA vocale doit entendre en français",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/ce-que-l-ia-vocale-doit-entendre-en-francais",
             "source": "Le Monde Informatique",
-            "date": "2026-12-16",
-            "timestamp": 1797432476,
-            "resume": "Google étend aux utilisateurs gratuits de Gemini sur Mac sa fonction Computer Use, capable d'effectuer des opérations directement dans les applications de bureau. Annoncée le 15 d…"
+            "date": "2026-12-17",
+            "timestamp": 1797501600,
+            "resume": "Le français arrive en tête pour le débit d’information dans une étude portant sur 17 langues. Qu’en conclure pour l’IA vocale ? En entreprise, tout dépend de ce que l’assistant co…"
+        },
+        {
+            "titre": "Oracle élargit ses Cloud Universal Credits pour regrouper les achats de cloud et d’IA",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/oracle-elargit-ses-cloud-universal-credits-pour-regrouper-les-achats-de-cloud-et-d-ia",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-17",
+            "timestamp": 1797501485,
+            "resume": "Oracle dévoile Cloud Universal Credits, un nouveau dispositif contractuel destiné à simplifier l’accès à ses services cloud, à ses bases de données et à ses applications intégrant…"
+        },
+        {
+            "titre": "Muse Video 2 / Muse Image 2 : Meta étend ses capacités de génération et de retouche multimédia",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-muse-video-2-et-muse-image-2-meta-etend-ses-capacites-de-generation-et-de-retouche-multimedia",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-17",
+            "timestamp": 1797500700,
+            "resume": "Meta lance deux modèles d'IA dédiés à la génération et à la retouche d'images et de vidéos. Accessibles par API, ils permettent notamment de produire des séquences vidéo sonorisée…"
+        },
+        {
+            "titre": "Google Cloud balise le passage en production des agents IA multimodaux",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-cloud-balise-le-passage-en-production-des-agents-ia-multimodaux",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-17",
+            "timestamp": 1797498000,
+            "resume": "Google Cloud a publié une architecture de référence pour industrialiser le déploiement d'agents vocaux et vidéo en temps réel. Fondée sur Gemini 3.8 Live, celle-ci apporte des rép…"
         }
     ]
 }
