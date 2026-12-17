@@ -1,53 +1,53 @@
 {
-    "date": 1797506851,
+    "date": 1797541073,
     "articles": [
         {
-            "titre": "Replit rachète Cline pour renforcer son offre de développement logiciel avec l'IA",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/replit-rachete-cline-pour-renforcer-son-offre-de-developpement-logiciel-avec-l-ia",
-            "source": "Le Monde Informatique",
+            "titre": "La série de lancements de modèles d'IA de Google se poursuit avec Lyria 4, un modèle de génération musicale capable de créer jusqu'à cinq minutes d'audio, que certains qualifieraient de musique",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390257/La-serie-de-lancements-de-modeles-d-IA-de-Google-se-poursuit-avec-Lyria-4-un-modele-de-generation-musicale-capable-de-creer-jusqu-a-cinq-minutes-d-audio-que-certains-qualifieraient-de-musique/",
+            "source": "Developpez.com",
             "date": "2026-12-17",
-            "timestamp": 1797504566,
-            "resume": "Replit a annoncé le rachat de Cline, éditeur d'un agent de programmation open source utilisé par les développeurs. L'opération doit renforcer ses capacités de déploiement en entre…"
+            "timestamp": 1797526380,
+            "resume": "La série de lancements de modèles d'IA de Google se poursuit avec Lyria 4, un modèle de génération musicale capable de créer jusqu'à cinq minutes d'audio que certains qualifieraie…"
         },
         {
-            "titre": "SpaceX préparerait sa propre puce IA avec Broadcom",
-            "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/spacex-preparerait-sa-propre-puce-ia-avec-broadcom",
+            "titre": "Cohere lance North Code, une plateforme de développement assisté par IA sous contrôle des entreprises",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/cohere-lance-north-code-une-plateforme-de-developpement-assiste-par-ia-sous-controle-des-entreprises",
             "source": "Le Monde Informatique",
             "date": "2026-12-17",
-            "timestamp": 1797502082,
-            "resume": "Selon Reuters, une fabrication pourrait être envisagée à partir de 2028, avec TSMC comme fondeur. Mais le projet reste incertain et Elon Musk a publiquement contesté l’information."
+            "timestamp": 1797522238,
+            "resume": "L'éditeur canadien Cohere dévoile North Code, une plateforme de développement logiciel reposant sur des agents IA. Destinée aux grandes entreprises, elle mise sur la maîtrise des …"
         },
         {
-            "titre": "Ce que l’IA vocale doit entendre en français",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/ce-que-l-ia-vocale-doit-entendre-en-francais",
+            "titre": "Anthropic s'associe à Arm pour permettre aux agents IA de piloter des équipements physiques",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-s-associe-a-arm-pour-permettre-aux-agents-ia-de-piloter-des-equipements-physiques",
             "source": "Le Monde Informatique",
             "date": "2026-12-17",
-            "timestamp": 1797501600,
-            "resume": "Le français arrive en tête pour le débit d’information dans une étude portant sur 17 langues. Qu’en conclure pour l’IA vocale ? En entreprise, tout dépend de ce que l’assistant co…"
+            "timestamp": 1797515515,
+            "resume": "Anthropic renforce son Model Hardware Standard (MHS) avec le concours d'Arm et du centre de recherche HHMI Janelia. Cette spécification doit permettre aux agents IA de découvrir e…"
         },
         {
-            "titre": "Oracle élargit ses Cloud Universal Credits pour regrouper les achats de cloud et d’IA",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/oracle-elargit-ses-cloud-universal-credits-pour-regrouper-les-achats-de-cloud-et-d-ia",
-            "source": "Le Monde Informatique",
+            "titre": "« Charte des droits en matière d'IA » : les démocrates dévoilent un plan pour encadrer le développement de l'IA et conditionner la construction de centre de données à l'accord des collectivités locales",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390247/-Charte-des-droits-en-matiere-d-IA-les-democrates-devoilent-un-plan-pour-encadrer-le-developpement-de-l-IA-et-conditionner-la-construction-de-centre-de-donnees-a-l-accord-des-collectivites-locales/",
+            "source": "Developpez.com",
             "date": "2026-12-17",
-            "timestamp": 1797501485,
-            "resume": "Oracle dévoile Cloud Universal Credits, un nouveau dispositif contractuel destiné à simplifier l’accès à ses services cloud, à ses bases de données et à ses applications intégrant…"
+            "timestamp": 1797513720,
+            "resume": "« Charte des droits en matière d'IA » : les démocrates dévoilent un plan pour encadrer le développement de l'IA et conditionner la construction de centre de données à l'accord des…"
         },
         {
-            "titre": "Muse Video 2 / Muse Image 2 : Meta étend ses capacités de génération et de retouche multimédia",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-muse-video-2-et-muse-image-2-meta-etend-ses-capacites-de-generation-et-de-retouche-multimedia",
+            "titre": "I-Tracing mise sur l'IA agentique pour accélérer la qualification des vulnérabilités critiques",
+            "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/i-tracing-mise-sur-l-ia-agentique-pour-accelerer-la-qualification-des-vulnerabilites-critiques",
             "source": "Le Monde Informatique",
             "date": "2026-12-17",
-            "timestamp": 1797500700,
-            "resume": "Meta lance deux modèles d'IA dédiés à la génération et à la retouche d'images et de vidéos. Accessibles par API, ils permettent notamment de produire des séquences vidéo sonorisée…"
+            "timestamp": 1797513300,
+            "resume": "Avec Agentic VOC, I-Tracing développe un service de qualification des vulnérabilités reposant sur des agents IA. L'objectif est d'identifier les systèmes potentiellement exposés d…"
         },
         {
-            "titre": "Google Cloud balise le passage en production des agents IA multimodaux",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-cloud-balise-le-passage-en-production-des-agents-ia-multimodaux",
-            "source": "Le Monde Informatique",
+            "titre": "JetBrains lance le programme d'accès anticipé à Kite, un agent IA sur Slack qui s'adapte au fonctionnement de votre équipe de développement logiciel",
+            "lien": "https://jetbrains.developpez.com/actu/390215/JetBrains-lance-le-programme-d-acces-anticipe-a-Kite-un-agent-IA-sur-Slack-qui-s-adapte-au-fonctionnement-de-votre-equipe-de-developpement-logiciel/",
+            "source": "Developpez.com",
             "date": "2026-12-17",
-            "timestamp": 1797498000,
-            "resume": "Google Cloud a publié une architecture de référence pour industrialiser le déploiement d'agents vocaux et vidéo en temps réel. Fondée sur Gemini 3.8 Live, celle-ci apporte des rép…"
+            "timestamp": 1797512340,
+            "resume": "JetBrains lance le programme d'accès anticipé à Kite, un agent IA sur Slack qui s'adapte au fonctionnement de votre équipe de développement logicielJetBrains est une société multi…"
         }
     ]
 }
