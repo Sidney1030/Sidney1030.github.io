@@ -1,53 +1,53 @@
 {
-    "date": 1797591402,
+    "date": 1797627426,
     "articles": [
         {
-            "titre": "Anthropic étend les capacités vocales de Claude",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-etend-les-capacites-vocales-de-claude",
+            "titre": "Google lance Gemini Helium, un modèle taillé pour les architectures multi-agents",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-lance-gemini-helium-un-modele-taille-pour-les-architectures-multi-agents",
             "source": "Le Monde Informatique",
             "date": "2026-12-18",
-            "timestamp": 1797585232,
-            "resume": "Au menu, dictée directement dans les applications, traduction orale en 50 langues et exécution de tâches complexes à la voix. Mais les offres Team et Enterprise restent pour l'ins…"
+            "timestamp": 1797615482,
+            "resume": "Avec Gemini Helium, Google enrichit son offre de modèles d’intelligence artificielle destinés à l’automatisation des processus métiers et au développement logiciel. Le fournisseur…"
         },
         {
-            "titre": "Puces IA : Huawei vise plus de deux millions d'Ascend en 2027 malgré la pénurie de mémoire HBM",
-            "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/puces-ia-huawei-vise-plus-de-deux-millions-d-ascend-en-2027-malgre-la-penurie-de-memoire-hbm",
+            "titre": "Nvidia renforce la surveillance des utilisateurs de ses puces chez les fournisseurs cloud",
+            "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-renforce-la-surveillance-des-utilisateurs-de-ses-puces-chez-les-fournisseurs-cloud",
             "source": "Le Monde Informatique",
             "date": "2026-12-18",
-            "timestamp": 1797583500,
-            "resume": "Huawei ambitionne de doubler ses livraisons de processeurs d'intelligence artificielle en 2027 pour gagner du terrain face à Nvidia en Chine. La pénurie de mémoire HBM et les rest…"
+            "timestamp": 1797609259,
+            "resume": "Nvidia demande aux fournisseurs de cloud spécialisés dans l'IA de mieux contrôler l'identité des entreprises qui utilisent leurs infrastructures, y compris les clients de leurs pr…"
         },
         {
-            "titre": "Salesforce développe des agents IA capables d'améliorer ses propres modèles",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/salesforce-developpe-des-agents-ia-capables-d-ameliorer-ses-propres-modeles",
+            "titre": "Vsora, la puce IA française qui veut bousculer Nvidia sur le marché de l'inférence",
+            "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/vsora-la-puce-ia-francaise-qui-veut-bousculer-nvidia-sur-le-marche-de-l-inference",
             "source": "Le Monde Informatique",
             "date": "2026-12-18",
-            "timestamp": 1797582600,
-            "resume": "Lors d'une conférence de presse à laquelle a assisté Le Monde Informatique, Salesforce a détaillé ses travaux sur l'automatisation de la R&D en intelligence artificielle, la sécur…"
+            "timestamp": 1797604648,
+            "resume": "Basée à Meudon, la jeune pousse française Vsora prépare la commercialisation de Jotunn8, un processeur conçu pour accélérer l'inférence IA dans les data centers. Soutenue par plus…"
         },
         {
-            "titre": "Mistral 5 Nano et Flash : Mistral AI s'attaque aux coûts d'inférence avec Nvidia",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/mistral-5-nano-et-flash-mistral-ai-s-attaque-aux-couts-d-inference-avec-nvidia",
+            "titre": "Data centers : l'explosion de la demande électrique menace la stabilité des réseaux",
+            "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/data-centers-l-explosion-de-la-demande-electrique-menace-la-stabilite-des-reseaux",
             "source": "Le Monde Informatique",
             "date": "2026-12-18",
-            "timestamp": 1797581529,
-            "resume": "Mistral AI a dévoilé le 17 décembre Mistral 5 Nano et Mistral 5 Flash, ses deux premiers modèles de cinquième génération, développés avec Nvidia et proposés en poids ouverts. Le p…"
+            "timestamp": 1797600804,
+            "resume": "L'essor des centres de données, alimenté par les besoins croissants de l’IA, met sous pression le réseau électrique américain. PJM, qui dessert près de 67 millions de personnes, e…"
         },
         {
-            "titre": "D'anciens chercheurs d'OpenAI et d'Anthropic affirment que les deux entreprises ont contourné leurs normes de sécurité internes afin de rester compétitives, remettant en cause leur capacité d'autorégulation",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390261/D-anciens-chercheurs-d-OpenAI-et-d-Anthropic-affirment-que-les-deux-entreprises-ont-contourne-leurs-normes-de-securite-internes-afin-de-rester-competitives-remettant-en-cause-leur-capacite-d-autoregulation/",
-            "source": "Developpez.com",
-            "date": "2026-12-17",
-            "timestamp": 1797548220,
-            "resume": "D'anciens chercheurs d'OpenAI et d'Anthropic affirment que les deux entreprises ont contourné leurs normes de sécurité internes afin de rester compétitives\nce qui remet en cause l…"
+            "titre": "Meta prépare Muse for Enterprise pour conquérir les grands comptes",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/meta-prepare-muse-for-enterprise-pour-conquerir-les-grands-comptes",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-18",
+            "timestamp": 1797598800,
+            "resume": "Meta prévoit de lancer une version de son assistant IA destinée aux grandes entreprises au premier semestre 2027. Pour commercialiser et déployer ses technologies auprès des grand…"
         },
         {
-            "titre": "La série de lancements de modèles d'IA de Google se poursuit avec Lyria 4, un modèle de génération musicale capable de créer jusqu'à cinq minutes d'audio, que certains qualifieraient de musique",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390257/La-serie-de-lancements-de-modeles-d-IA-de-Google-se-poursuit-avec-Lyria-4-un-modele-de-generation-musicale-capable-de-creer-jusqu-a-cinq-minutes-d-audio-que-certains-qualifieraient-de-musique/",
-            "source": "Developpez.com",
-            "date": "2026-12-17",
-            "timestamp": 1797526380,
-            "resume": "La série de lancements de modèles d'IA de Google se poursuit avec Lyria 4, un modèle de génération musicale capable de créer jusqu'à cinq minutes d'audio que certains qualifieraie…"
+            "titre": "Face aux progrès de l'IA, l'Anssi recommande de renforcer la cryptographie RSA et ECC",
+            "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/face-aux-progres-de-l-ia-l-anssi-recommande-de-renforcer-la-cryptographie-rsa-et-ecc",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-18",
+            "timestamp": 1797595425,
+            "resume": "Les progrès de la cryptanalyse assistée par intelligence artificielle conduisent l'Anssi à revoir ses recommandations. L'agence préconise désormais des paramètres d'au moins 384 b…"
         }
     ]
 }
