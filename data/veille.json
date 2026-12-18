@@ -1,6 +1,46 @@
 {
-    "date": 1797541073,
+    "date": 1797591402,
     "articles": [
+        {
+            "titre": "Anthropic étend les capacités vocales de Claude",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-etend-les-capacites-vocales-de-claude",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-18",
+            "timestamp": 1797585232,
+            "resume": "Au menu, dictée directement dans les applications, traduction orale en 50 langues et exécution de tâches complexes à la voix. Mais les offres Team et Enterprise restent pour l'ins…"
+        },
+        {
+            "titre": "Puces IA : Huawei vise plus de deux millions d'Ascend en 2027 malgré la pénurie de mémoire HBM",
+            "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/puces-ia-huawei-vise-plus-de-deux-millions-d-ascend-en-2027-malgre-la-penurie-de-memoire-hbm",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-18",
+            "timestamp": 1797583500,
+            "resume": "Huawei ambitionne de doubler ses livraisons de processeurs d'intelligence artificielle en 2027 pour gagner du terrain face à Nvidia en Chine. La pénurie de mémoire HBM et les rest…"
+        },
+        {
+            "titre": "Salesforce développe des agents IA capables d'améliorer ses propres modèles",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/salesforce-developpe-des-agents-ia-capables-d-ameliorer-ses-propres-modeles",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-18",
+            "timestamp": 1797582600,
+            "resume": "Lors d'une conférence de presse à laquelle a assisté Le Monde Informatique, Salesforce a détaillé ses travaux sur l'automatisation de la R&D en intelligence artificielle, la sécur…"
+        },
+        {
+            "titre": "Mistral 5 Nano et Flash : Mistral AI s'attaque aux coûts d'inférence avec Nvidia",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/mistral-5-nano-et-flash-mistral-ai-s-attaque-aux-couts-d-inference-avec-nvidia",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-18",
+            "timestamp": 1797581529,
+            "resume": "Mistral AI a dévoilé le 17 décembre Mistral 5 Nano et Mistral 5 Flash, ses deux premiers modèles de cinquième génération, développés avec Nvidia et proposés en poids ouverts. Le p…"
+        },
+        {
+            "titre": "D'anciens chercheurs d'OpenAI et d'Anthropic affirment que les deux entreprises ont contourné leurs normes de sécurité internes afin de rester compétitives, remettant en cause leur capacité d'autorégulation",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390261/D-anciens-chercheurs-d-OpenAI-et-d-Anthropic-affirment-que-les-deux-entreprises-ont-contourne-leurs-normes-de-securite-internes-afin-de-rester-competitives-remettant-en-cause-leur-capacite-d-autoregulation/",
+            "source": "Developpez.com",
+            "date": "2026-12-17",
+            "timestamp": 1797548220,
+            "resume": "D'anciens chercheurs d'OpenAI et d'Anthropic affirment que les deux entreprises ont contourné leurs normes de sécurité internes afin de rester compétitives\nce qui remet en cause l…"
+        },
         {
             "titre": "La série de lancements de modèles d'IA de Google se poursuit avec Lyria 4, un modèle de génération musicale capable de créer jusqu'à cinq minutes d'audio, que certains qualifieraient de musique",
             "lien": "https://intelligence-artificielle.developpez.com/actu/390257/La-serie-de-lancements-de-modeles-d-IA-de-Google-se-poursuit-avec-Lyria-4-un-modele-de-generation-musicale-capable-de-creer-jusqu-a-cinq-minutes-d-audio-que-certains-qualifieraient-de-musique/",
@@ -8,46 +48,6 @@
             "date": "2026-12-17",
             "timestamp": 1797526380,
             "resume": "La série de lancements de modèles d'IA de Google se poursuit avec Lyria 4, un modèle de génération musicale capable de créer jusqu'à cinq minutes d'audio que certains qualifieraie…"
-        },
-        {
-            "titre": "Cohere lance North Code, une plateforme de développement assisté par IA sous contrôle des entreprises",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/cohere-lance-north-code-une-plateforme-de-developpement-assiste-par-ia-sous-controle-des-entreprises",
-            "source": "Le Monde Informatique",
-            "date": "2026-12-17",
-            "timestamp": 1797522238,
-            "resume": "L'éditeur canadien Cohere dévoile North Code, une plateforme de développement logiciel reposant sur des agents IA. Destinée aux grandes entreprises, elle mise sur la maîtrise des …"
-        },
-        {
-            "titre": "Anthropic s'associe à Arm pour permettre aux agents IA de piloter des équipements physiques",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-s-associe-a-arm-pour-permettre-aux-agents-ia-de-piloter-des-equipements-physiques",
-            "source": "Le Monde Informatique",
-            "date": "2026-12-17",
-            "timestamp": 1797515515,
-            "resume": "Anthropic renforce son Model Hardware Standard (MHS) avec le concours d'Arm et du centre de recherche HHMI Janelia. Cette spécification doit permettre aux agents IA de découvrir e…"
-        },
-        {
-            "titre": "« Charte des droits en matière d'IA » : les démocrates dévoilent un plan pour encadrer le développement de l'IA et conditionner la construction de centre de données à l'accord des collectivités locales",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390247/-Charte-des-droits-en-matiere-d-IA-les-democrates-devoilent-un-plan-pour-encadrer-le-developpement-de-l-IA-et-conditionner-la-construction-de-centre-de-donnees-a-l-accord-des-collectivites-locales/",
-            "source": "Developpez.com",
-            "date": "2026-12-17",
-            "timestamp": 1797513720,
-            "resume": "« Charte des droits en matière d'IA » : les démocrates dévoilent un plan pour encadrer le développement de l'IA et conditionner la construction de centre de données à l'accord des…"
-        },
-        {
-            "titre": "I-Tracing mise sur l'IA agentique pour accélérer la qualification des vulnérabilités critiques",
-            "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/i-tracing-mise-sur-l-ia-agentique-pour-accelerer-la-qualification-des-vulnerabilites-critiques",
-            "source": "Le Monde Informatique",
-            "date": "2026-12-17",
-            "timestamp": 1797513300,
-            "resume": "Avec Agentic VOC, I-Tracing développe un service de qualification des vulnérabilités reposant sur des agents IA. L'objectif est d'identifier les systèmes potentiellement exposés d…"
-        },
-        {
-            "titre": "JetBrains lance le programme d'accès anticipé à Kite, un agent IA sur Slack qui s'adapte au fonctionnement de votre équipe de développement logiciel",
-            "lien": "https://jetbrains.developpez.com/actu/390215/JetBrains-lance-le-programme-d-acces-anticipe-a-Kite-un-agent-IA-sur-Slack-qui-s-adapte-au-fonctionnement-de-votre-equipe-de-developpement-logiciel/",
-            "source": "Developpez.com",
-            "date": "2026-12-17",
-            "timestamp": 1797512340,
-            "resume": "JetBrains lance le programme d'accès anticipé à Kite, un agent IA sur Slack qui s'adapte au fonctionnement de votre équipe de développement logicielJetBrains est une société multi…"
         }
     ]
 }
