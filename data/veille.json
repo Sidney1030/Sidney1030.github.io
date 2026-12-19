@@ -1,6 +1,14 @@
 {
-    "date": 1797627426,
+    "date": 1797676120,
     "articles": [
+        {
+            "titre": "Anthropic offre 100 millions $ pour tester des centaines d'idées en biologie découvertes par des agents IA Claude, le catalogue \"Claude Conjectures\" repose sur des preuves, mais n'a pas encore été testé",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390295/Anthropic-offre-100-millions-pour-tester-des-centaines-d-idees-en-biologie-decouvertes-par-des-agents-IA-Claude-le-catalogue-Claude-Conjectures-repose-sur-des-preuves-mais-n-a-pas-encore-ete-teste/",
+            "source": "Developpez.com",
+            "date": "2026-12-19",
+            "timestamp": 1797640980,
+            "resume": "Anthropic offre 100 millions $ pour tester des centaines d'idées en biologie découvertes par l'IA Claude, le catalogue \"Claude Conjectures\" repose sur des preuves, mais n'a pas en…"
+        },
         {
             "titre": "Google lance Gemini Helium, un modèle taillé pour les architectures multi-agents",
             "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-lance-gemini-helium-un-modele-taille-pour-les-architectures-multi-agents",
@@ -8,6 +16,14 @@
             "date": "2026-12-18",
             "timestamp": 1797615482,
             "resume": "Avec Gemini Helium, Google enrichit son offre de modèles d’intelligence artificielle destinés à l’automatisation des processus métiers et au développement logiciel. Le fournisseur…"
+        },
+        {
+            "titre": "Les derniers chiffres d'OpenAI sur l'eau et l'électricité sont partiels : ils omettent l'énergie nécessaire à la fabrication des puces et à l'entraînement des modèles d'IA, et occultent le stress hydrique",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390296/Les-derniers-chiffres-d-OpenAI-sur-l-eau-et-l-electricite-sont-partiels-ils-omettent-l-energie-necessaire-a-la-fabrication-des-puces-et-a-l-entrainement-des-modeles-d-IA-et-occultent-le-stress-hydrique/",
+            "source": "Developpez.com",
+            "date": "2026-12-18",
+            "timestamp": 1797609780,
+            "resume": "Les derniers chiffres d'OpenAI sur l'eau et l'électricité sont partiels : ils omettent l'énergie nécessaire à la fabrication des puces et à l'entraînement des modèles d'IA\net occu…"
         },
         {
             "titre": "Nvidia renforce la surveillance des utilisateurs de ses puces chez les fournisseurs cloud",
@@ -26,28 +42,12 @@
             "resume": "Basée à Meudon, la jeune pousse française Vsora prépare la commercialisation de Jotunn8, un processeur conçu pour accélérer l'inférence IA dans les data centers. Soutenue par plus…"
         },
         {
-            "titre": "Data centers : l'explosion de la demande électrique menace la stabilité des réseaux",
-            "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/data-centers-l-explosion-de-la-demande-electrique-menace-la-stabilite-des-reseaux",
-            "source": "Le Monde Informatique",
+            "titre": "Les internautes font le buzz en transformant Astra GPT-6.3 en un outil de surveillance, mais des enquêtes révèlent une exagération des performances du modèle",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390293/Les-internautes-font-le-buzz-en-transformant-Astra-GPT-6-3-en-un-outil-de-surveillance-mais-des-enquetes-revelent-une-exageration-des-performances-du-modele/",
+            "source": "Developpez.com",
             "date": "2026-12-18",
-            "timestamp": 1797600804,
-            "resume": "L'essor des centres de données, alimenté par les besoins croissants de l’IA, met sous pression le réseau électrique américain. PJM, qui dessert près de 67 millions de personnes, e…"
-        },
-        {
-            "titre": "Meta prépare Muse for Enterprise pour conquérir les grands comptes",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/meta-prepare-muse-for-enterprise-pour-conquerir-les-grands-comptes",
-            "source": "Le Monde Informatique",
-            "date": "2026-12-18",
-            "timestamp": 1797598800,
-            "resume": "Meta prévoit de lancer une version de son assistant IA destinée aux grandes entreprises au premier semestre 2027. Pour commercialiser et déployer ses technologies auprès des grand…"
-        },
-        {
-            "titre": "Face aux progrès de l'IA, l'Anssi recommande de renforcer la cryptographie RSA et ECC",
-            "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/face-aux-progres-de-l-ia-l-anssi-recommande-de-renforcer-la-cryptographie-rsa-et-ecc",
-            "source": "Le Monde Informatique",
-            "date": "2026-12-18",
-            "timestamp": 1797595425,
-            "resume": "Les progrès de la cryptanalyse assistée par intelligence artificielle conduisent l'Anssi à revoir ses recommandations. L'agence préconise désormais des paramètres d'au moins 384 b…"
+            "timestamp": 1797603960,
+            "resume": "Les internautes font le buzz en transformant Astra GPT-6.3 en un outil de surveillance\nMais des enquêtes révèlent une exagération des performances du modèleL'utilisation virale de…"
         }
     ]
 }
