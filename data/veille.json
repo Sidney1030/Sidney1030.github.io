@@ -1,6 +1,22 @@
 {
-    "date": 1797676120,
+    "date": 1797710548,
     "articles": [
+        {
+            "titre": "Google lance Gemini Live 1 et Duplex 1, une IA vocale en temps réel capable de voir, d'entendre et de parler simultanément, avec plus de 70 langues et un mode duplex intégral",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390309/Google-lance-Gemini-Live-1-et-Duplex-1-une-IA-vocale-en-temps-reel-capable-de-voir-d-entendre-et-de-parler-simultanement-avec-plus-de-70-langues-et-un-mode-duplex-integral/",
+            "source": "Developpez.com",
+            "date": "2026-12-19",
+            "timestamp": 1797693480,
+            "resume": "Google lance Gemini Live 1 et Duplex 1, une IA vocale en temps réel capable de voir, d'entendre et de parler simultanément, avec plus de 70 langues et un mode duplex intégralGoogl…"
+        },
+        {
+            "titre": "Quels sont selon vous les métiers d'avenir ? Des internautes ironisent en citant des métiers absurdes de l'ère de l'intelligence artificielle comme « psychologue pour serveurs en surchauffe »",
+            "lien": "https://emploi.developpez.com/actu/390307/Quels-sont-selon-vous-les-metiers-d-avenir-Des-internautes-ironisent-en-citant-des-metiers-absurdes-de-l-ere-de-l-intelligence-artificielle-comme-psychologue-pour-serveurs-en-surchauffe/",
+            "source": "Developpez.com",
+            "date": "2026-12-19",
+            "timestamp": 1797681180,
+            "resume": "Quels sont selon vous les métiers d'avenir ? Des internautes ironisent en citant des métiers absurdes de l'ère de l'intelligence artificielle comme « psychologue pour serveurs en …"
+        },
         {
             "titre": "Anthropic offre 100 millions $ pour tester des centaines d'idées en biologie découvertes par des agents IA Claude, le catalogue \"Claude Conjectures\" repose sur des preuves, mais n'a pas encore été testé",
             "lien": "https://intelligence-artificielle.developpez.com/actu/390295/Anthropic-offre-100-millions-pour-tester-des-centaines-d-idees-en-biologie-decouvertes-par-des-agents-IA-Claude-le-catalogue-Claude-Conjectures-repose-sur-des-preuves-mais-n-a-pas-encore-ete-teste/",
@@ -32,22 +48,6 @@
             "date": "2026-12-18",
             "timestamp": 1797609259,
             "resume": "Nvidia demande aux fournisseurs de cloud spécialisés dans l'IA de mieux contrôler l'identité des entreprises qui utilisent leurs infrastructures, y compris les clients de leurs pr…"
-        },
-        {
-            "titre": "Vsora, la puce IA française qui veut bousculer Nvidia sur le marché de l'inférence",
-            "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/vsora-la-puce-ia-francaise-qui-veut-bousculer-nvidia-sur-le-marche-de-l-inference",
-            "source": "Le Monde Informatique",
-            "date": "2026-12-18",
-            "timestamp": 1797604648,
-            "resume": "Basée à Meudon, la jeune pousse française Vsora prépare la commercialisation de Jotunn8, un processeur conçu pour accélérer l'inférence IA dans les data centers. Soutenue par plus…"
-        },
-        {
-            "titre": "Les internautes font le buzz en transformant Astra GPT-6.3 en un outil de surveillance, mais des enquêtes révèlent une exagération des performances du modèle",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390293/Les-internautes-font-le-buzz-en-transformant-Astra-GPT-6-3-en-un-outil-de-surveillance-mais-des-enquetes-revelent-une-exageration-des-performances-du-modele/",
-            "source": "Developpez.com",
-            "date": "2026-12-18",
-            "timestamp": 1797603960,
-            "resume": "Les internautes font le buzz en transformant Astra GPT-6.3 en un outil de surveillance\nMais des enquêtes révèlent une exagération des performances du modèleL'utilisation virale de…"
         }
     ]
 }
