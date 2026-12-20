@@ -1,6 +1,14 @@
 {
-    "date": 1797762968,
+    "date": 1797798518,
     "articles": [
+        {
+            "titre": "Anthropic restreint l'usage de Claude pour la recherche et l'entraînement des LLM",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-restreint-l-usage-de-claude-pour-la-recherche-et-l-entrainement-des-llm",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-20",
+            "timestamp": 1797790377,
+            "resume": "Anthropic ralentit la progression des capacités de Claude en matière de conception et d'optimisation des grands modèles de langage. À partir du prochain Claude Opus, le fournisseu…"
+        },
         {
             "titre": "Google lance Gemini Live 1 et Duplex 1, une IA vocale en temps réel capable de voir, d'entendre et de parler simultanément, avec plus de 70 langues et un mode duplex intégral",
             "lien": "https://intelligence-artificielle.developpez.com/actu/390309/Google-lance-Gemini-Live-1-et-Duplex-1-une-IA-vocale-en-temps-reel-capable-de-voir-d-entendre-et-de-parler-simultanement-avec-plus-de-70-langues-et-un-mode-duplex-integral/",
@@ -40,14 +48,6 @@
             "date": "2026-12-18",
             "timestamp": 1797609780,
             "resume": "Les derniers chiffres d'OpenAI sur l'eau et l'électricité sont partiels : ils omettent l'énergie nécessaire à la fabrication des puces et à l'entraînement des modèles d'IA\net occu…"
-        },
-        {
-            "titre": "Nvidia renforce la surveillance des utilisateurs de ses puces chez les fournisseurs cloud",
-            "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-renforce-la-surveillance-des-utilisateurs-de-ses-puces-chez-les-fournisseurs-cloud",
-            "source": "Le Monde Informatique",
-            "date": "2026-12-18",
-            "timestamp": 1797609259,
-            "resume": "Nvidia demande aux fournisseurs de cloud spécialisés dans l'IA de mieux contrôler l'identité des entreprises qui utilisent leurs infrastructures, y compris les clients de leurs pr…"
         }
     ]
 }
