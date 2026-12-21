@@ -1,6 +1,46 @@
 {
-    "date": 1797856638,
+    "date": 1797895692,
     "articles": [
+        {
+            "titre": "Intelligence artificielle : Un développeur indépendant décide de quitter l'industrie du jeu vidéo suite au clonage en 20 minutes d'un de ses titres développé pendant 5 ans et à sa mise en ligne gratuite",
+            "lien": "https://jeux.developpez.com/actu/390358/Intelligence-artificielle-Un-developpeur-independant-decide-de-quitter-l-industrie-du-jeu-video-suite-au-clonage-en-20-minutes-d-un-de-ses-titres-developpe-pendant-5-ans-et-a-sa-mise-en-ligne-gratuite/",
+            "source": "Developpez.com",
+            "date": "2026-12-21",
+            "timestamp": 1797872760,
+            "resume": "Intelligence artificielle : Un développeur indépendant décide de quitter l'industrie du jeu vidéo suite au clonage en 20 minutes d'un de ses titres développé pendant 5 ans et à sa…"
+        },
+        {
+            "titre": "Le PDG de Microsoft alerte sur le coût croissant de la cybersécurité face à l'IA",
+            "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-pdg-de-microsoft-alerte-sur-le-cout-croissant-de-la-cybersecurite-face-a-l-ia",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-21",
+            "timestamp": 1797868857,
+            "resume": "Le développement de l'IA facilite la découverte et l'exploitation des vulnérabilités informatiques, accélérant le rythme des cyberattaques. Le patron de Microsoft appelle les acte…"
+        },
+        {
+            "titre": "Avec GPT-Ada, OpenAI réserve ses modèles d'IA de pointe à des partenaires sélectionnés",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-gpt-ada-openai-reserve-ses-modeles-d-ia-de-pointe-a-des-partenaires-selectionnes",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-21",
+            "timestamp": 1797867447,
+            "resume": "OpenAI lance Voyager, un programme donnant à certaines entreprises et organisations de recherche accès à ses modèles d'IA les plus avancés avant leur éventuelle commercialisation.…"
+        },
+        {
+            "titre": "Yann LeCun, Clément Delangue et Elon Musk contestent les restrictions de Claude sur la recherche en IA",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/les-restrictions-de-claude-sur-la-recherche-en-ia-provoquent-une-levee-de-boucliers",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-21",
+            "timestamp": 1797864725,
+            "resume": "La décision d'Anthropic de restreindre les capacités de Claude pour la recherche et l'entraînement des grands modèles de langage suscite de vives réactions dans l'industrie de l'I…"
+        },
+        {
+            "titre": "Puces IA : le Sénat américain renforce les contrôles à l'export après l'affaire Nvidia",
+            "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/puces-ia-le-senat-americain-renforce-les-controles-a-l-export-apres-l-affaire-nvidia",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-21",
+            "timestamp": 1797857947,
+            "resume": "Le texte prévoit notamment une meilleure traçabilité des puces IA et davantage de restrictions sur les équipements de fabrication. Les fournisseurs européens, dont le néerlandais …"
+        },
         {
             "titre": "Gemini Helium est désormais disponible et remplace Gemini 4 Hydrogen, lancé il y a un mois, utilisant plus de 40 % de jetons de sortie en moins tout en réduisant certains coûts de codage jusqu'à 30 %",
             "lien": "https://intelligence-artificielle.developpez.com/actu/390324/Gemini-Helium-est-desormais-disponible-et-remplace-Gemini-4-Hydrogen-lance-il-y-a-un-mois-utilisant-plus-de-40-pourcent-de-jetons-de-sortie-en-moins-tout-en-reduisant-certains-couts-de-codage-jusqu-a-30-pourcent/",
@@ -8,46 +48,6 @@
             "date": "2026-12-21",
             "timestamp": 1797853320,
             "resume": "Gemini Helium est désormais disponible et remplace Gemini 4 Hydrogen, lancé il y a un mois, utilisant plus de 40 % de jetons de sortie en moins tout en réduisant certains coûts de…"
-        },
-        {
-            "titre": "Un deuxième ingénieur de haut niveau de Google démissionne et lance un avertissement inquiétant sur un « Tchernobyl de l'IA », estimant que la technologie évolue « trop vite »",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390319/Un-deuxieme-ingenieur-de-haut-niveau-de-Google-demissionne-et-lance-un-avertissement-inquietant-sur-un-Tchernobyl-de-l-IA-estimant-que-la-technologie-evolue-trop-vite/",
-            "source": "Developpez.com",
-            "date": "2026-12-21",
-            "timestamp": 1797853200,
-            "resume": "CATASTROPHE NUMÉRIQUE : un deuxième ingénieur de haut niveau de Google démissionne et lance un avertissement inquiétant sur un « Tchernobyl de l'IA », estimant que la technologie …"
-        },
-        {
-            "titre": "OpenAI met fin à un modèle expérimental IA après que des agents aient créé une « fille » IA, organisé un mariage, défini leurs propres objectifs, et cherché à fonctionner indéfiniment",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390318/OpenAI-met-fin-a-un-modele-experimental-IA-apres-que-des-agents-aient-cree-une-fille-IA-organise-un-mariage-defini-leurs-propres-objectifs-et-cherche-a-fonctionner-indefiniment/",
-            "source": "Developpez.com",
-            "date": "2026-12-21",
-            "timestamp": 1797853140,
-            "resume": "OpenAI met fin à un modèle expérimental après que des agents ont créé une « fille » dotée d'IA, organisé un mariage, défini leurs propres objectifs et cherché à fonctionner indéfi…"
-        },
-        {
-            "titre": "Un câble diplomatique rédigé à Taïwan suggère que les États-Unis ont ignoré les avertissements concernant un « détournement systémique et à grande échelle » de puces d'IA Nvidia vers la Chine",
-            "lien": "https://hardware.developpez.com/actu/390334/Un-cable-diplomatique-redige-a-Taiwan-suggere-que-les-Etats-Unis-ont-ignore-les-avertissements-concernant-un-detournement-systemique-et-a-grande-echelle-de-puces-d-IA-Nvidia-vers-la-Chine/",
-            "source": "Developpez.com",
-            "date": "2026-12-21",
-            "timestamp": 1797851580,
-            "resume": "Un câble diplomatique rédigé à Taïwan suggère que les États-Unis ont ignoré les avertissements concernant un « détournement systémique et à grande échelle » de puces d'IA Nvidia v…"
-        },
-        {
-            "titre": "Nscale : un effondrement partiel fragilise le chantier de son datacenter destiné à Anthropic",
-            "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/nscale-un-effondrement-partiel-fragilise-le-chantier-de-son-datacenter-destine-a-anthropic",
-            "source": "Le Monde Informatique",
-            "date": "2026-12-21",
-            "timestamp": 1797846753,
-            "resume": "Le projet de datacenter de Nscale destiné à Anthropic connaît un nouveau revers. Après l'effondrement partiel d'une structure métallique en Virginie-Occidentale, le chantier fait …"
-        },
-        {
-            "titre": "Anthropic dévoile Rattle, un langage pour vérifier le code généré par l'IA",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-devoile-rattle-un-langage-pour-verifier-le-code-genere-par-l-ia",
-            "source": "Le Monde Informatique",
-            "date": "2026-12-21",
-            "timestamp": 1797846672,
-            "resume": "Ce langage inspiré de Rust associe contrats de programmation et preuves mathématiques pour vérifier la correction des applications jusqu'au code machine."
         }
     ]
 }
