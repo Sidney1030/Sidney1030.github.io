@@ -1,53 +1,53 @@
 {
-    "date": 1797798518,
+    "date": 1797856638,
     "articles": [
         {
-            "titre": "Anthropic restreint l'usage de Claude pour la recherche et l'entraînement des LLM",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-restreint-l-usage-de-claude-pour-la-recherche-et-l-entrainement-des-llm",
+            "titre": "Gemini Helium est désormais disponible et remplace Gemini 4 Hydrogen, lancé il y a un mois, utilisant plus de 40 % de jetons de sortie en moins tout en réduisant certains coûts de codage jusqu'à 30 %",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390324/Gemini-Helium-est-desormais-disponible-et-remplace-Gemini-4-Hydrogen-lance-il-y-a-un-mois-utilisant-plus-de-40-pourcent-de-jetons-de-sortie-en-moins-tout-en-reduisant-certains-couts-de-codage-jusqu-a-30-pourcent/",
+            "source": "Developpez.com",
+            "date": "2026-12-21",
+            "timestamp": 1797853320,
+            "resume": "Gemini Helium est désormais disponible et remplace Gemini 4 Hydrogen, lancé il y a un mois, utilisant plus de 40 % de jetons de sortie en moins tout en réduisant certains coûts de…"
+        },
+        {
+            "titre": "Un deuxième ingénieur de haut niveau de Google démissionne et lance un avertissement inquiétant sur un « Tchernobyl de l'IA », estimant que la technologie évolue « trop vite »",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390319/Un-deuxieme-ingenieur-de-haut-niveau-de-Google-demissionne-et-lance-un-avertissement-inquietant-sur-un-Tchernobyl-de-l-IA-estimant-que-la-technologie-evolue-trop-vite/",
+            "source": "Developpez.com",
+            "date": "2026-12-21",
+            "timestamp": 1797853200,
+            "resume": "CATASTROPHE NUMÉRIQUE : un deuxième ingénieur de haut niveau de Google démissionne et lance un avertissement inquiétant sur un « Tchernobyl de l'IA », estimant que la technologie …"
+        },
+        {
+            "titre": "OpenAI met fin à un modèle expérimental IA après que des agents aient créé une « fille » IA, organisé un mariage, défini leurs propres objectifs, et cherché à fonctionner indéfiniment",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390318/OpenAI-met-fin-a-un-modele-experimental-IA-apres-que-des-agents-aient-cree-une-fille-IA-organise-un-mariage-defini-leurs-propres-objectifs-et-cherche-a-fonctionner-indefiniment/",
+            "source": "Developpez.com",
+            "date": "2026-12-21",
+            "timestamp": 1797853140,
+            "resume": "OpenAI met fin à un modèle expérimental après que des agents ont créé une « fille » dotée d'IA, organisé un mariage, défini leurs propres objectifs et cherché à fonctionner indéfi…"
+        },
+        {
+            "titre": "Un câble diplomatique rédigé à Taïwan suggère que les États-Unis ont ignoré les avertissements concernant un « détournement systémique et à grande échelle » de puces d'IA Nvidia vers la Chine",
+            "lien": "https://hardware.developpez.com/actu/390334/Un-cable-diplomatique-redige-a-Taiwan-suggere-que-les-Etats-Unis-ont-ignore-les-avertissements-concernant-un-detournement-systemique-et-a-grande-echelle-de-puces-d-IA-Nvidia-vers-la-Chine/",
+            "source": "Developpez.com",
+            "date": "2026-12-21",
+            "timestamp": 1797851580,
+            "resume": "Un câble diplomatique rédigé à Taïwan suggère que les États-Unis ont ignoré les avertissements concernant un « détournement systémique et à grande échelle » de puces d'IA Nvidia v…"
+        },
+        {
+            "titre": "Nscale : un effondrement partiel fragilise le chantier de son datacenter destiné à Anthropic",
+            "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/nscale-un-effondrement-partiel-fragilise-le-chantier-de-son-datacenter-destine-a-anthropic",
             "source": "Le Monde Informatique",
-            "date": "2026-12-20",
-            "timestamp": 1797790377,
-            "resume": "Anthropic ralentit la progression des capacités de Claude en matière de conception et d'optimisation des grands modèles de langage. À partir du prochain Claude Opus, le fournisseu…"
+            "date": "2026-12-21",
+            "timestamp": 1797846753,
+            "resume": "Le projet de datacenter de Nscale destiné à Anthropic connaît un nouveau revers. Après l'effondrement partiel d'une structure métallique en Virginie-Occidentale, le chantier fait …"
         },
         {
-            "titre": "Google lance Gemini Live 1 et Duplex 1, une IA vocale en temps réel capable de voir, d'entendre et de parler simultanément, avec plus de 70 langues et un mode duplex intégral",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390309/Google-lance-Gemini-Live-1-et-Duplex-1-une-IA-vocale-en-temps-reel-capable-de-voir-d-entendre-et-de-parler-simultanement-avec-plus-de-70-langues-et-un-mode-duplex-integral/",
-            "source": "Developpez.com",
-            "date": "2026-12-19",
-            "timestamp": 1797693480,
-            "resume": "Google lance Gemini Live 1 et Duplex 1, une IA vocale en temps réel capable de voir, d'entendre et de parler simultanément, avec plus de 70 langues et un mode duplex intégralGoogl…"
-        },
-        {
-            "titre": "Quels sont selon vous les métiers d'avenir ? Des internautes ironisent en citant des métiers absurdes de l'ère de l'intelligence artificielle comme « psychologue pour serveurs en surchauffe »",
-            "lien": "https://emploi.developpez.com/actu/390307/Quels-sont-selon-vous-les-metiers-d-avenir-Des-internautes-ironisent-en-citant-des-metiers-absurdes-de-l-ere-de-l-intelligence-artificielle-comme-psychologue-pour-serveurs-en-surchauffe/",
-            "source": "Developpez.com",
-            "date": "2026-12-19",
-            "timestamp": 1797681180,
-            "resume": "Quels sont selon vous les métiers d'avenir ? Des internautes ironisent en citant des métiers absurdes de l'ère de l'intelligence artificielle comme « psychologue pour serveurs en …"
-        },
-        {
-            "titre": "Anthropic offre 100 millions $ pour tester des centaines d'idées en biologie découvertes par des agents IA Claude, le catalogue \"Claude Conjectures\" repose sur des preuves, mais n'a pas encore été testé",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390295/Anthropic-offre-100-millions-pour-tester-des-centaines-d-idees-en-biologie-decouvertes-par-des-agents-IA-Claude-le-catalogue-Claude-Conjectures-repose-sur-des-preuves-mais-n-a-pas-encore-ete-teste/",
-            "source": "Developpez.com",
-            "date": "2026-12-19",
-            "timestamp": 1797640980,
-            "resume": "Anthropic offre 100 millions $ pour tester des centaines d'idées en biologie découvertes par l'IA Claude, le catalogue \"Claude Conjectures\" repose sur des preuves, mais n'a pas en…"
-        },
-        {
-            "titre": "Google lance Gemini Helium, un modèle taillé pour les architectures multi-agents",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/google-lance-gemini-helium-un-modele-taille-pour-les-architectures-multi-agents",
+            "titre": "Anthropic dévoile Rattle, un langage pour vérifier le code généré par l'IA",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-devoile-rattle-un-langage-pour-verifier-le-code-genere-par-l-ia",
             "source": "Le Monde Informatique",
-            "date": "2026-12-18",
-            "timestamp": 1797615482,
-            "resume": "Avec Gemini Helium, Google enrichit son offre de modèles d’intelligence artificielle destinés à l’automatisation des processus métiers et au développement logiciel. Le fournisseur…"
-        },
-        {
-            "titre": "Les derniers chiffres d'OpenAI sur l'eau et l'électricité sont partiels : ils omettent l'énergie nécessaire à la fabrication des puces et à l'entraînement des modèles d'IA, et occultent le stress hydrique",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390296/Les-derniers-chiffres-d-OpenAI-sur-l-eau-et-l-electricite-sont-partiels-ils-omettent-l-energie-necessaire-a-la-fabrication-des-puces-et-a-l-entrainement-des-modeles-d-IA-et-occultent-le-stress-hydrique/",
-            "source": "Developpez.com",
-            "date": "2026-12-18",
-            "timestamp": 1797609780,
-            "resume": "Les derniers chiffres d'OpenAI sur l'eau et l'électricité sont partiels : ils omettent l'énergie nécessaire à la fabrication des puces et à l'entraînement des modèles d'IA\net occu…"
+            "date": "2026-12-21",
+            "timestamp": 1797846672,
+            "resume": "Ce langage inspiré de Rust associe contrats de programmation et preuves mathématiques pour vérifier la correction des applications jusqu'au code machine."
         }
     ]
 }
