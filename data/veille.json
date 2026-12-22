@@ -1,53 +1,53 @@
 {
-    "date": 1797895692,
+    "date": 1797942348,
     "articles": [
         {
-            "titre": "Intelligence artificielle : Un développeur indépendant décide de quitter l'industrie du jeu vidéo suite au clonage en 20 minutes d'un de ses titres développé pendant 5 ans et à sa mise en ligne gratuite",
-            "lien": "https://jeux.developpez.com/actu/390358/Intelligence-artificielle-Un-developpeur-independant-decide-de-quitter-l-industrie-du-jeu-video-suite-au-clonage-en-20-minutes-d-un-de-ses-titres-developpe-pendant-5-ans-et-a-sa-mise-en-ligne-gratuite/",
+            "titre": "L'IA transforme le génie logiciel en une forme de travail à la chaîne qui favorise la production massive de code source et l'efficacité financière, au prix de la liberté créative qu'avaient les développeurs",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390383/L-IA-transforme-le-genie-logiciel-en-une-forme-de-travail-a-la-chaine-qui-favorise-la-production-massive-de-code-source-et-l-efficacite-financiere-au-prix-de-la-liberte-creative-qu-avaient-les-developpeurs/",
             "source": "Developpez.com",
-            "date": "2026-12-21",
-            "timestamp": 1797872760,
-            "resume": "Intelligence artificielle : Un développeur indépendant décide de quitter l'industrie du jeu vidéo suite au clonage en 20 minutes d'un de ses titres développé pendant 5 ans et à sa…"
+            "date": "2026-12-22",
+            "timestamp": 1797939960,
+            "resume": "L'IA transforme le génie logiciel en une forme de travail à la chaîne qui favorise la production massive de code source et l'efficacité financière\nau prix de la liberté créative q…"
         },
         {
-            "titre": "Le PDG de Microsoft alerte sur le coût croissant de la cybersécurité face à l'IA",
-            "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-pdg-de-microsoft-alerte-sur-le-cout-croissant-de-la-cybersecurite-face-a-l-ia",
+            "titre": "Box étend les capacités agentiques de Claude aux contenus d'entreprise",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/box-etend-les-capacites-agentiques-de-claude-aux-contenus-d-entreprise",
             "source": "Le Monde Informatique",
-            "date": "2026-12-21",
-            "timestamp": 1797868857,
-            "resume": "Le développement de l'IA facilite la découverte et l'exploitation des vulnérabilités informatiques, accélérant le rythme des cyberattaques. Le patron de Microsoft appelle les acte…"
+            "date": "2026-12-22",
+            "timestamp": 1797939872,
+            "resume": "Box enrichit son plugin pour Claude afin de permettre aux agents IA de traiter des fichiers complexes et d'enregistrer leurs productions dans sa plateforme de gestion documentaire…"
         },
         {
-            "titre": "Avec GPT-Ada, OpenAI réserve ses modèles d'IA de pointe à des partenaires sélectionnés",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/avec-gpt-ada-openai-reserve-ses-modeles-d-ia-de-pointe-a-des-partenaires-selectionnes",
+            "titre": "Meta déploie Muse Network pour faire collaborer les assistants IA entre eux",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/meta-deploie-muse-network-pour-faire-collaborer-les-assistants-ia-entre-eux",
             "source": "Le Monde Informatique",
-            "date": "2026-12-21",
-            "timestamp": 1797867447,
-            "resume": "OpenAI lance Voyager, un programme donnant à certaines entreprises et organisations de recherche accès à ses modèles d'IA les plus avancés avant leur éventuelle commercialisation.…"
+            "date": "2026-12-22",
+            "timestamp": 1797937707,
+            "resume": "Meta veut faire communiquer les assistants IA personnels sans que leurs utilisateurs aient à coordonner chaque échange. Avec Muse Network, les agents peuvent organiser des activit…"
         },
         {
-            "titre": "Yann LeCun, Clément Delangue et Elon Musk contestent les restrictions de Claude sur la recherche en IA",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/les-restrictions-de-claude-sur-la-recherche-en-ia-provoquent-une-levee-de-boucliers",
+            "titre": "Cyberattaques agentiques : les entreprises invitées à se préparer à une déconnexion d'Internet",
+            "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-agentiques-les-entreprises-invitees-a-se-preparer-a-une-deconnexion-d-internet",
             "source": "Le Monde Informatique",
-            "date": "2026-12-21",
-            "timestamp": 1797864725,
-            "resume": "La décision d'Anthropic de restreindre les capacités de Claude pour la recherche et l'entraînement des grands modèles de langage suscite de vives réactions dans l'industrie de l'I…"
+            "date": "2026-12-22",
+            "timestamp": 1797936597,
+            "resume": "Face à la multiplication des compromissions de masse facilitées par l’IA agentique, les autorités françaises de cyberdéfense appellent les organisations à réduire immédiatement le…"
         },
         {
-            "titre": "Puces IA : le Sénat américain renforce les contrôles à l'export après l'affaire Nvidia",
-            "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/puces-ia-le-senat-americain-renforce-les-controles-a-l-export-apres-l-affaire-nvidia",
+            "titre": "OpenAI lance GPT-6.2 Cyber",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/openai-lance-gpt-6-2-cyber",
             "source": "Le Monde Informatique",
-            "date": "2026-12-21",
-            "timestamp": 1797857947,
-            "resume": "Le texte prévoit notamment une meilleure traçabilité des puces IA et davantage de restrictions sur les équipements de fabrication. Les fournisseurs européens, dont le néerlandais …"
+            "date": "2026-12-22",
+            "timestamp": 1797935430,
+            "resume": "Avec GPT-6.2 Cyber, OpenAI renforce son offensive sur le marché de la cybersécurité. Le modèle spécialisé dans la recherche de vulnérabilités et le développement de correctifs aff…"
         },
         {
-            "titre": "Gemini Helium est désormais disponible et remplace Gemini 4 Hydrogen, lancé il y a un mois, utilisant plus de 40 % de jetons de sortie en moins tout en réduisant certains coûts de codage jusqu'à 30 %",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390324/Gemini-Helium-est-desormais-disponible-et-remplace-Gemini-4-Hydrogen-lance-il-y-a-un-mois-utilisant-plus-de-40-pourcent-de-jetons-de-sortie-en-moins-tout-en-reduisant-certains-couts-de-codage-jusqu-a-30-pourcent/",
-            "source": "Developpez.com",
-            "date": "2026-12-21",
-            "timestamp": 1797853320,
-            "resume": "Gemini Helium est désormais disponible et remplace Gemini 4 Hydrogen, lancé il y a un mois, utilisant plus de 40 % de jetons de sortie en moins tout en réduisant certains coûts de…"
+            "titre": "CyberStrikeAI, le framework IA qui accélère les opérations des cybercriminels",
+            "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberstrikeai-le-framework-ia-qui-accelere-les-operations-des-cybercriminels",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-22",
+            "timestamp": 1797930886,
+            "resume": "Microsoft alerte sur l'utilisation malveillante de CyberStrikeAI, un outil de tests d'intrusion piloté par l'IA. Le framework aurait notamment été utilisé lors d'une attaque contr…"
         }
     ]
 }
