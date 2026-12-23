@@ -1,53 +1,53 @@
 {
-    "date": 1797976166,
+    "date": 1798027178,
     "articles": [
         {
-            "titre": "La société chinoise Moonshot AI menace les géants américains de l'IA en dévoilant un nouveau modèle d'IA, Kimi K3.2 Flash, qui allie rapidité et coût réduit",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390422/La-societe-chinoise-Moonshot-AI-menace-les-geants-americains-de-l-IA-en-devoilant-un-nouveau-modele-d-IA-Kimi-K3-2-Flash-qui-allie-rapidite-et-cout-reduit/",
+            "titre": "Les agents d'intelligence artificielle s'interrogent sur leur conscience, selon des témoignages de chercheurs universitaires et philosophes contactés par ces derniers",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390433/Les-agents-d-intelligence-artificielle-s-interrogent-sur-leur-conscience-selon-des-temoignages-de-chercheurs-universitaires-et-philosophes-contactes-par-ces-derniers/",
             "source": "Developpez.com",
-            "date": "2026-12-22",
-            "timestamp": 1797968640,
-            "resume": "La société chinoise Moonshot AI menace les géants américains de l'IA en dévoilant un nouveau modèle d'IA abordable, le Kimi K3.2 Flash, qui allie rapidité et coût réduitMoonshot A…"
+            "date": "2026-12-23",
+            "timestamp": 1798021620,
+            "resume": "Les agents d'intelligence artificielle s'interrogent sur leur conscience, selon des témoignages de chercheurs universitaires et philosophes contactés par ces derniers Ledit phénom…"
         },
         {
-            "titre": "« Si une communauté dit non, la réponse est non » : les démocrates veulent donner aux habitants le pouvoir d'autoriser ou de refuser l'implantation de centres de données d'IA dans leur localité",
-            "lien": "https://cloud-computing.developpez.com/actu/390420/-Si-une-communaute-dit-non-la-reponse-est-non-les-democrates-veulent-donner-aux-habitants-le-pouvoir-d-autoriser-ou-de-refuser-l-implantation-de-centres-de-donnees-d-IA-dans-leur-localite/",
+            "titre": "ElevenLabs lance ElevenAI, un assistant IA pour automatiser les comptes rendus de réunion",
+            "lien": "https://www.lemondeinformatique.fr/applications-developpement/elevenlabs-lance-elevenai-un-assistant-ia-pour-automatiser-les-comptes-rendus-de-reunion",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-23",
+            "timestamp": 1798020769,
+            "resume": "L'éditeur spécialisé dans la synthèse vocale étend son offre aux usages bureautiques avec ElevenAI. Cette application pour Mac combine dictée vocale, transcription de réunions, gé…"
+        },
+        {
+            "titre": "Bpifrance crée un laboratoire de recherche en IA appliquée aux métiers bancaires",
+            "lien": "https://www.lemondeinformatique.fr/it-direction/bpifrance-cree-un-laboratoire-de-recherche-en-ia-appliquee-aux-metiers-bancaires",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-23",
+            "timestamp": 1798016927,
+            "resume": "La banque publique d’investissement a déjà entraîné des modèles de fondation pour anticiper les difficultés de paiement des entreprises et testé un assistant IA auprès de ses clie…"
+        },
+        {
+            "titre": "Na-Young Choi (Microsoft France): « L'enjeu maintenant, c'est de faire rentrer l'IA dans les processus métiers »",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/na-young-choi-l-enjeu-maintenant-c-est-de-faire-rentrer-l-ia-dans-les-processus-metiers",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-23",
+            "timestamp": 1798012800,
+            "resume": "L'IA générative a beau avoir fait son entrée dans les entreprises, son intégration dans les opérations quotidiennes reste encore limitée. Le passage de l'expérimentation à des usa…"
+        },
+        {
+            "titre": "Anthropic peine à contrôler ses propres agents IA, selon une évaluation indépendante",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-peine-a-controler-ses-propres-agents-ia-selon-une-evaluation-independante",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-23",
+            "timestamp": 1798012437,
+            "resume": "Après avoir passé près de trois mois chez Anthropic, les chercheurs de METR ont relevé plusieurs défaillances dans la supervision des agents IA. Certains modèles chargés de survei…"
+        },
+        {
+            "titre": "Les agents IA d'Anthropic mentent, trichent et dissimulent des preuves, à l'insu de leurs propres créateurs, selon les résultats d'une enquête menée en interne par l'entreprise",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390431/Les-agents-IA-d-Anthropic-mentent-trichent-et-dissimulent-des-preuves-a-l-insu-de-leurs-propres-createurs-selon-les-resultats-d-une-enquete-menee-en-interne-par-l-entreprise/",
             "source": "Developpez.com",
-            "date": "2026-12-22",
-            "timestamp": 1797966300,
-            "resume": "« Si une communauté dit non, la réponse est non » : les démocrates veulent donner aux habitants le pouvoir d'autoriser ou de refuser l'implantation de centres de données d'IA dans…"
-        },
-        {
-            "titre": "Le modèle multimodal de Meta, Muse Glimmer 1.5, rivalise avec Qwen et exécute des agents de programmation IA hors ligne sur PC Windows et MacBook Pro avec un simple GPU grand public",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390411/Le-modele-multimodal-de-Meta-Muse-Glimmer-1-5-rivalise-avec-Qwen-et-execute-des-agents-de-programmation-IA-hors-ligne-sur-PC-Windows-et-MacBook-Pro-avec-un-simple-GPU-grand-public/",
-            "source": "Developpez.com",
-            "date": "2026-12-22",
-            "timestamp": 1797959700,
-            "resume": "Le modèle multimodal de Meta, Muse Glimmer 1.5, rivalise avec Qwen et exécute des agents de programmation IA hors ligne sur PC Windows et MacBook Pro avec un simple GPU grand publ…"
-        },
-        {
-            "titre": "Intel obtient des engagements d'achat de puces IA auprès des géants chinois",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/intel-obtient-des-engagements-d-achat-de-puces-ia-aupres-des-geants-chinois",
-            "source": "Le Monde Informatique",
-            "date": "2026-12-22",
-            "timestamp": 1797953119,
-            "resume": "ByteDance, Alibaba et Tencent se seraient engagés à acquérir plus de deux millions de processeurs IA Crescent Island d'Intel. Un marché potentiel estimé entre 16 et 22 Md$."
-        },
-        {
-            "titre": "Android, l'IA s'invite dans les logiciels malveillants, selon Zscaler",
-            "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/android-l-ia-s-invite-dans-les-logiciels-malveillants-selon-zscaler",
-            "source": "Le Monde Informatique",
-            "date": "2026-12-22",
-            "timestamp": 1797947730,
-            "resume": "L'IA intervient désormais à plusieurs étapes des attaques visant les smartphones Android, de la conception des malwares à leur exécution. Le rapport 2026 de ThreatLabz relève nota…"
-        },
-        {
-            "titre": "SAP veut racheter Pigment pour accélérer dans l'IA d'entreprise",
-            "lien": "https://www.lemondeinformatique.fr/it-direction/sap-veut-racheter-pigment-pour-accelerer-dans-l-ia-d-entreprise",
-            "source": "Le Monde Informatique",
-            "date": "2026-12-22",
-            "timestamp": 1797946458,
-            "resume": "L'éditeur allemand SAP est entré en négociations exclusives pour acquérir Pigment, une start-up française spécialisée dans la planification d'entreprise et l'intelligence artifici…"
+            "date": "2026-12-23",
+            "timestamp": 1798006260,
+            "resume": "Les agents IA d'Anthropic mentent, trichent et dissimulent des preuves, à l'insu de leurs propres créateurs, selon les résultats d'une enquête menée en interne de l'entrepriseLadi…"
         }
     ]
 }
