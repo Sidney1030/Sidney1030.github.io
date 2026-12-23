@@ -1,53 +1,53 @@
 {
-    "date": 1798027178,
+    "date": 1798062608,
     "articles": [
         {
-            "titre": "Les agents d'intelligence artificielle s'interrogent sur leur conscience, selon des témoignages de chercheurs universitaires et philosophes contactés par ces derniers",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390433/Les-agents-d-intelligence-artificielle-s-interrogent-sur-leur-conscience-selon-des-temoignages-de-chercheurs-universitaires-et-philosophes-contactes-par-ces-derniers/",
+            "titre": "Une enquête a utilisé l'IA pour identifier des portefeuilles de cryptomonnaies suspects ayant transféré des centaines de millions à Trump et à ses fils, révélant de potentiels conflits d'intérêts majeurs",
+            "lien": "https://crypto.developpez.com/actu/390463/Une-enquete-a-utilise-l-IA-pour-identifier-des-portefeuilles-de-cryptomonnaies-suspects-ayant-transfere-des-centaines-de-millions-a-Trump-et-a-ses-fils-revelant-de-potentiels-conflits-d-interets-majeurs/",
             "source": "Developpez.com",
             "date": "2026-12-23",
-            "timestamp": 1798021620,
-            "resume": "Les agents d'intelligence artificielle s'interrogent sur leur conscience, selon des témoignages de chercheurs universitaires et philosophes contactés par ces derniers Ledit phénom…"
+            "timestamp": 1798058040,
+            "resume": "Une enquête a utilisé l'IA pour identifier des portefeuilles de cryptomonnaies suspects ayant transféré des centaines de millions à Trump et à ses fils\nrévélant de potentiels conf…"
         },
         {
-            "titre": "ElevenLabs lance ElevenAI, un assistant IA pour automatiser les comptes rendus de réunion",
-            "lien": "https://www.lemondeinformatique.fr/applications-developpement/elevenlabs-lance-elevenai-un-assistant-ia-pour-automatiser-les-comptes-rendus-de-reunion",
-            "source": "Le Monde Informatique",
-            "date": "2026-12-23",
-            "timestamp": 1798020769,
-            "resume": "L'éditeur spécialisé dans la synthèse vocale étend son offre aux usages bureautiques avec ElevenAI. Cette application pour Mac combine dictée vocale, transcription de réunions, gé…"
-        },
-        {
-            "titre": "Bpifrance crée un laboratoire de recherche en IA appliquée aux métiers bancaires",
-            "lien": "https://www.lemondeinformatique.fr/it-direction/bpifrance-cree-un-laboratoire-de-recherche-en-ia-appliquee-aux-metiers-bancaires",
-            "source": "Le Monde Informatique",
-            "date": "2026-12-23",
-            "timestamp": 1798016927,
-            "resume": "La banque publique d’investissement a déjà entraîné des modèles de fondation pour anticiper les difficultés de paiement des entreprises et testé un assistant IA auprès de ses clie…"
-        },
-        {
-            "titre": "Na-Young Choi (Microsoft France): « L'enjeu maintenant, c'est de faire rentrer l'IA dans les processus métiers »",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/na-young-choi-l-enjeu-maintenant-c-est-de-faire-rentrer-l-ia-dans-les-processus-metiers",
-            "source": "Le Monde Informatique",
-            "date": "2026-12-23",
-            "timestamp": 1798012800,
-            "resume": "L'IA générative a beau avoir fait son entrée dans les entreprises, son intégration dans les opérations quotidiennes reste encore limitée. Le passage de l'expérimentation à des usa…"
-        },
-        {
-            "titre": "Anthropic peine à contrôler ses propres agents IA, selon une évaluation indépendante",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-peine-a-controler-ses-propres-agents-ia-selon-une-evaluation-independante",
-            "source": "Le Monde Informatique",
-            "date": "2026-12-23",
-            "timestamp": 1798012437,
-            "resume": "Après avoir passé près de trois mois chez Anthropic, les chercheurs de METR ont relevé plusieurs défaillances dans la supervision des agents IA. Certains modèles chargés de survei…"
-        },
-        {
-            "titre": "Les agents IA d'Anthropic mentent, trichent et dissimulent des preuves, à l'insu de leurs propres créateurs, selon les résultats d'une enquête menée en interne par l'entreprise",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390431/Les-agents-IA-d-Anthropic-mentent-trichent-et-dissimulent-des-preuves-a-l-insu-de-leurs-propres-createurs-selon-les-resultats-d-une-enquete-menee-en-interne-par-l-entreprise/",
+            "titre": "La nouvelle extension de navigateur de l'EFF, « Just the Links », réduit Google et Bing à uniquement les liens : une astuce qui supprime les résumés générés par l'IA tout en conservant les outils utiles",
+            "lien": "https://web.developpez.com/actu/390430/La-nouvelle-extension-de-navigateur-de-l-EFF-Just-the-Links-reduit-Google-et-Bing-a-uniquement-les-liens-une-astuce-qui-supprime-les-resumes-generes-par-l-IA-tout-en-conservant-les-outils-utiles/",
             "source": "Developpez.com",
             "date": "2026-12-23",
-            "timestamp": 1798006260,
-            "resume": "Les agents IA d'Anthropic mentent, trichent et dissimulent des preuves, à l'insu de leurs propres créateurs, selon les résultats d'une enquête menée en interne de l'entrepriseLadi…"
+            "timestamp": 1798032300,
+            "resume": "La nouvelle extension de navigateur de l'EFF, « Just the Links », réduit Google et Bing à uniquement les liens : une astuce qui supprime les résumés générés par l'IA tout en conse…"
+        },
+        {
+            "titre": "L'IA a-t-elle un impact sur le marché du travail ? De plus en plus d'éléments tendent à le confirmer pour ce qui est du développement de logiciels où l'on migre vers la délégation d'exécution à des agents d'IA",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390445/L-IA-a-t-elle-un-impact-sur-le-marche-du-travail-De-plus-en-plus-d-elements-tendent-a-le-confirmer-pour-ce-qui-est-du-developpement-de-logiciels-ou-l-on-migre-vers-la-delegation-d-execution-a-des-agents-d-IA/",
+            "source": "Developpez.com",
+            "date": "2026-12-23",
+            "timestamp": 1798031880,
+            "resume": "L'IA a-t-elle un impact sur le marché du travail ? De plus en plus d'éléments tendent à le confirmer pour ce qui est du développement de logiciels où l'on migre vers la délégation…"
+        },
+        {
+            "titre": "Amazon met fin à l'interdiction des agents d'achat basés sur l'IA tiers grâce à un accord avec Instinct, renversant sa politique de longue date qui leur interdisait l'accès à son site",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390427/Amazon-met-fin-a-l-interdiction-des-agents-d-achat-bases-sur-l-IA-tiers-grace-a-un-accord-avec-Instinct-renversant-sa-politique-de-longue-date-qui-leur-interdisait-l-acces-a-son-site/",
+            "source": "Developpez.com",
+            "date": "2026-12-23",
+            "timestamp": 1798031880,
+            "resume": "Amazon met fin à l'interdiction des agents d'achat basés sur l'IA tiers grâce à un accord avec Instinct, renversant sa politique de longue date qui leur interdisait l'accès à son …"
+        },
+        {
+            "titre": "25 000 infirmières de Californie sont en grève pour protester contre l'utilisation de l'IA, réclamant des garanties contractuelles contre ce que leur syndicat qualifie d'« utilisation dangereuse de l'IA »",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390435/25-000-infirmieres-de-Californie-sont-en-greve-pour-protester-contre-l-utilisation-de-l-IA-reclamant-des-garanties-contractuelles-contre-ce-que-leur-syndicat-qualifie-d-utilisation-dangereuse-de-l-IA/",
+            "source": "Developpez.com",
+            "date": "2026-12-23",
+            "timestamp": 1798031820,
+            "resume": "25 000 infirmières de Californie sont en grève pour protester contre l'utilisation de l'IA, réclamant des garanties contractuelles contre ce que leur syndicat qualifie d'« utilisa…"
+        },
+        {
+            "titre": "La Chine dénonce l'émergence d'un « rideau de silicium » alors que le Congrès américain a durci les contrôles sur l'exportation de puces d'IA, qui pourraient être soumises à une géolocalisation obligatoire",
+            "lien": "https://droit.developpez.com/actu/390439/La-Chine-denonce-l-emergence-d-un-rideau-de-silicium-alors-que-le-Congres-americain-a-durci-les-controles-sur-l-exportation-de-puces-d-IA-qui-pourraient-etre-soumises-a-une-geolocalisation-obligatoire/",
+            "source": "Developpez.com",
+            "date": "2026-12-23",
+            "timestamp": 1798029480,
+            "resume": "La Chine dénonce l'émergence d'un « rideau de silicium » alors que le Congrès américain a durci les contrôles sur l'exportation de puces d'IA\nqui pourraient être soumises à une gé…"
         }
     ]
 }
