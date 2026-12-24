@@ -1,53 +1,53 @@
 {
-    "date": 1798062608,
+    "date": 1798114114,
     "articles": [
         {
-            "titre": "Une enquête a utilisé l'IA pour identifier des portefeuilles de cryptomonnaies suspects ayant transféré des centaines de millions à Trump et à ses fils, révélant de potentiels conflits d'intérêts majeurs",
-            "lien": "https://crypto.developpez.com/actu/390463/Une-enquete-a-utilise-l-IA-pour-identifier-des-portefeuilles-de-cryptomonnaies-suspects-ayant-transfere-des-centaines-de-millions-a-Trump-et-a-ses-fils-revelant-de-potentiels-conflits-d-interets-majeurs/",
-            "source": "Developpez.com",
-            "date": "2026-12-23",
-            "timestamp": 1798058040,
-            "resume": "Une enquête a utilisé l'IA pour identifier des portefeuilles de cryptomonnaies suspects ayant transféré des centaines de millions à Trump et à ses fils\nrévélant de potentiels conf…"
+            "titre": "Le fournisseur d'infrastructures Internet Cloudflare a enregistré une hausse de 3 000 % des appels liés à des cyberattaques en décembre 2026, alors que le piratage assisté par IA prend le dessus",
+            "lien": "https://securite.developpez.com/actu/390487/Le-fournisseur-d-infrastructures-Internet-Cloudflare-a-enregistre-une-hausse-de-3-000-pourcent-des-appels-lies-a-des-cyberattaques-en-decembre-2026-alors-que-le-piratage-assiste-par-IA-prend-le-dessus/",
+            "source": "Developpez.com Sécurité",
+            "date": "2026-12-24",
+            "timestamp": 1798112760,
+            "resume": "Le fournisseur d'infrastructures Internet Cloudflare a enregistré une hausse de 3 000 % des signalements de cyberattaques en décembre 2026, alors que le piratage assisté par IA pr…"
         },
         {
-            "titre": "La nouvelle extension de navigateur de l'EFF, « Just the Links », réduit Google et Bing à uniquement les liens : une astuce qui supprime les résumés générés par l'IA tout en conservant les outils utiles",
-            "lien": "https://web.developpez.com/actu/390430/La-nouvelle-extension-de-navigateur-de-l-EFF-Just-the-Links-reduit-Google-et-Bing-a-uniquement-les-liens-une-astuce-qui-supprime-les-resumes-generes-par-l-IA-tout-en-conservant-les-outils-utiles/",
-            "source": "Developpez.com",
-            "date": "2026-12-23",
-            "timestamp": 1798032300,
-            "resume": "La nouvelle extension de navigateur de l'EFF, « Just the Links », réduit Google et Bing à uniquement les liens : une astuce qui supprime les résumés générés par l'IA tout en conse…"
+            "titre": "Huit façons d’apprendre avec l’IA au travail",
+            "lien": "https://www.lemondeinformatique.fr/it-direction/huit-facons-d-apprendre-avec-l-ia-au-travail",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-24",
+            "timestamp": 1798109100,
+            "resume": "L’intelligence est la capacité de comprendre une situation, de tirer parti de l’expérience et de s’adapter à l’imprévu. Comment exercer ces facultés avec l’IA ? Une équipe informa…"
         },
         {
-            "titre": "L'IA a-t-elle un impact sur le marché du travail ? De plus en plus d'éléments tendent à le confirmer pour ce qui est du développement de logiciels où l'on migre vers la délégation d'exécution à des agents d'IA",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390445/L-IA-a-t-elle-un-impact-sur-le-marche-du-travail-De-plus-en-plus-d-elements-tendent-a-le-confirmer-pour-ce-qui-est-du-developpement-de-logiciels-ou-l-on-migre-vers-la-delegation-d-execution-a-des-agents-d-IA/",
-            "source": "Developpez.com",
-            "date": "2026-12-23",
-            "timestamp": 1798031880,
-            "resume": "L'IA a-t-elle un impact sur le marché du travail ? De plus en plus d'éléments tendent à le confirmer pour ce qui est du développement de logiciels où l'on migre vers la délégation…"
+            "titre": "OpenAI va reprendre les tests de son modèle IA dont les agents avaient planifié un mariage",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/openai-va-reprendre-les-tests-de-son-modele-ia-dont-les-agents-avaient-planifie-un-mariage",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-24",
+            "timestamp": 1798106400,
+            "resume": "Après avoir suspendu son modèle expérimental EIM1, OpenAI s'apprête à en reprendre l'utilisation interne sous des conditions plus restrictives. L'enquête du fournisseur révèle qu'…"
         },
         {
-            "titre": "Amazon met fin à l'interdiction des agents d'achat basés sur l'IA tiers grâce à un accord avec Instinct, renversant sa politique de longue date qui leur interdisait l'accès à son site",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390427/Amazon-met-fin-a-l-interdiction-des-agents-d-achat-bases-sur-l-IA-tiers-grace-a-un-accord-avec-Instinct-renversant-sa-politique-de-longue-date-qui-leur-interdisait-l-acces-a-son-site/",
-            "source": "Developpez.com",
-            "date": "2026-12-23",
-            "timestamp": 1798031880,
-            "resume": "Amazon met fin à l'interdiction des agents d'achat basés sur l'IA tiers grâce à un accord avec Instinct, renversant sa politique de longue date qui leur interdisait l'accès à son …"
+            "titre": "Anthropic précise quelles données les entreprises peuvent extraire de Claude",
+            "lien": "https://www.lemondeinformatique.fr/it-direction/anthropic-precise-quelles-donnees-les-entreprises-peuvent-extraire-de-claude",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-24",
+            "timestamp": 1798103117,
+            "resume": "Dans une mise à jour de sa documentation technique, Anthropic détaille les conditions d'export des données de Claude Meetings et de Claude Duet. L'éditeur précise notamment quelle…"
         },
         {
-            "titre": "25 000 infirmières de Californie sont en grève pour protester contre l'utilisation de l'IA, réclamant des garanties contractuelles contre ce que leur syndicat qualifie d'« utilisation dangereuse de l'IA »",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390435/25-000-infirmieres-de-Californie-sont-en-greve-pour-protester-contre-l-utilisation-de-l-IA-reclamant-des-garanties-contractuelles-contre-ce-que-leur-syndicat-qualifie-d-utilisation-dangereuse-de-l-IA/",
+            "titre": "Sam Altman aménage une immense propriété d'environ 30 millions de dollars incluant un possible bunker apocalyptique, ce qui soulève des questions inquiétantes sur les risques liés à l'IA",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390484/Sam-Altman-amenage-une-immense-propriete-d-environ-30-millions-de-dollars-incluant-un-possible-bunker-apocalyptique-ce-qui-souleve-des-questions-inquietantes-sur-les-risques-lies-a-l-IA/",
             "source": "Developpez.com",
-            "date": "2026-12-23",
-            "timestamp": 1798031820,
-            "resume": "25 000 infirmières de Californie sont en grève pour protester contre l'utilisation de l'IA, réclamant des garanties contractuelles contre ce que leur syndicat qualifie d'« utilisa…"
+            "date": "2026-12-24",
+            "timestamp": 1798102500,
+            "resume": "Sam Altman aménage une immense propriété d'environ 30 millions de dollars incluant un possible bunker apocalyptique, ce qui soulève des questions inquiétantes sur les risques liés…"
         },
         {
-            "titre": "La Chine dénonce l'émergence d'un « rideau de silicium » alors que le Congrès américain a durci les contrôles sur l'exportation de puces d'IA, qui pourraient être soumises à une géolocalisation obligatoire",
-            "lien": "https://droit.developpez.com/actu/390439/La-Chine-denonce-l-emergence-d-un-rideau-de-silicium-alors-que-le-Congres-americain-a-durci-les-controles-sur-l-exportation-de-puces-d-IA-qui-pourraient-etre-soumises-a-une-geolocalisation-obligatoire/",
-            "source": "Developpez.com",
-            "date": "2026-12-23",
-            "timestamp": 1798029480,
-            "resume": "La Chine dénonce l'émergence d'un « rideau de silicium » alors que le Congrès américain a durci les contrôles sur l'exportation de puces d'IA\nqui pourraient être soumises à une gé…"
+            "titre": "Comment les cybercriminels délèguent leurs attaques à des agents IA",
+            "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/comment-les-cybercriminels-deleguent-leurs-attaques-a-des-agents-ia",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-24",
+            "timestamp": 1798099200,
+            "resume": "En cinq jours, un attaquant a sollicité plus de 17 000 fois deux modèles de langage pour cibler des établissements financiers. Microsoft estime ses dépenses d'inférence à 30 dolla…"
         }
     ]
 }
