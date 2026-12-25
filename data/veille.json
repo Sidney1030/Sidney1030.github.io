@@ -1,6 +1,22 @@
 {
-    "date": 1798149026,
+    "date": 1798199830,
     "articles": [
+        {
+            "titre": "Sam Altman d'OpenAI met en garde contre le fait que les développements en matière d'intelligence artificielle ont atteint un tournant critique et appelle à un renforcement en matière de régulation",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390515/Sam-Altman-d-OpenAI-met-en-garde-contre-le-fait-que-les-developpements-en-matiere-d-intelligence-artificielle-ont-atteint-un-tournant-critique-et-appelle-a-un-renforcement-en-matiere-de-regulation/",
+            "source": "Developpez.com",
+            "date": "2026-12-25",
+            "timestamp": 1798194300,
+            "resume": "Sam Altman d'OpenAI met en garde contre le fait que les développements en matière d'intelligence artificielle ont atteint un tournant critique et appelle à un renforcement en mati…"
+        },
+        {
+            "titre": "« L'IA est aux jeux vidéo ce qu'Ozempic est aux stars d'Hollywood. Tous les studios s'en servent en coulisses, mais le nient en public », selon Cliff Bleszinski, le créateur de Gears of War",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390512/-L-IA-est-aux-jeux-video-ce-qu-Ozempic-est-aux-stars-d-Hollywood-Tous-les-studios-s-en-servent-en-coulisses-mais-le-nient-en-public-selon-Cliff-Bleszinski-le-createur-de-Gears-of-War/",
+            "source": "Developpez.com",
+            "date": "2026-12-25",
+            "timestamp": 1798183860,
+            "resume": "« L'IA est aux jeux vidéo ce qu'Ozempic est aux stars d'Hollywood. Tous les studios s'en servent en coulisses, mais le nient en public », selon Cliff Bleszinski, le créateur de Ge…"
+        },
         {
             "titre": "Mistral AI lance Mistral Discovery, une équipe de recherche dont l'objectif est d'utiliser l'IA pour faire progresser la recherche scientifique, notamment des simulations en physique quantique",
             "lien": "https://intelligence-artificielle.developpez.com/actu/390507/Mistral-AI-lance-Mistral-Discovery-une-equipe-de-recherche-dont-l-objectif-est-d-utiliser-l-IA-pour-faire-progresser-la-recherche-scientifique-notamment-des-simulations-en-physique-quantique/",
@@ -32,22 +48,6 @@
             "date": "2026-12-24",
             "timestamp": 1798118100,
             "resume": "Le fournisseur d'infrastructures Internet Cloudflare a enregistré une hausse de 3 000 % des signalements de cyberattaques en décembre 2026, alors que le piratage assisté par IA pr…"
-        },
-        {
-            "titre": "OpenAI présente GPT-Ada, un nouveau modèle puissant du programme restreint Voyager, offrant un accès anticipé à des modèles de pointe à des entreprises et organismes de recherche sélectionnés",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390483/OpenAI-presente-GPT-Ada-un-nouveau-modele-puissant-du-programme-restreint-Voyager-offrant-un-acces-anticipe-a-des-modeles-de-pointe-a-des-entreprises-et-organismes-de-recherche-selectionnes/",
-            "source": "Developpez.com",
-            "date": "2026-12-24",
-            "timestamp": 1798118040,
-            "resume": "OpenAI présente GPT-Ada, un nouveau modèle puissant du programme restreint Voyager, offrant un accès anticipé à des modèles de pointe à des entreprises et organismes de recherche …"
-        },
-        {
-            "titre": "Donald Trump avertit que la loi adoptée par le Congrès pour renforcer les contrôles à l'exportation des puces IA avancées pourrait « déclencher une guerre commerciale à grande échelle, voire pire »",
-            "lien": "https://droit.developpez.com/actu/390486/Donald-Trump-avertit-que-la-loi-adoptee-par-le-Congres-pour-renforcer-les-controles-a-l-exportation-des-puces-IA-avancees-pourrait-declencher-une-guerre-commerciale-a-grande-echelle-voire-pire/",
-            "source": "Developpez.com",
-            "date": "2026-12-24",
-            "timestamp": 1798117920,
-            "resume": "Donald Trump avertit que la loi adoptée par le Congrès pour renforcer les contrôles à l'exportation des puces IA avancées pourrait « déclencher une guerre commerciale à grande éch…"
         }
     ]
 }
