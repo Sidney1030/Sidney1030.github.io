@@ -1,6 +1,14 @@
 {
-    "date": 1798284455,
+    "date": 1798317553,
     "articles": [
+        {
+            "titre": "ChatGPT et Codex refusent de composer de la musique sous forme de code Python, de fichiers MIDI ou de partition depuis l'ajout de l'outil « Sound », suscitant la colère des développeurs et des créateurs",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390536/ChatGPT-et-Codex-refusent-de-composer-de-la-musique-sous-forme-de-code-Python-de-fichiers-MIDI-ou-de-partition-depuis-l-ajout-de-l-outil-Sound-suscitant-la-colere-des-developpeurs-et-des-createurs/",
+            "source": "Developpez.com",
+            "date": "2026-12-26",
+            "timestamp": 1798294920,
+            "resume": "ChatGPT et Codex refusent de composer de la musique sous forme de code Python, de fichiers MIDI ou de partition depuis l'ajout de l'outil « Sound »\nsuscitant la colère des dévelop…"
+        },
         {
             "titre": "Un être humain a-t-il seulement jeté un il à votre curriculum vitae ? Les syndicats et les étudiants réclament une réglementation sur le tri par IA des candidatures",
             "lien": "https://droit.developpez.com/actu/390528/Un-etre-humain-a-t-il-seulement-jete-un-oeil-a-votre-curriculum-vitae-Les-syndicats-et-les-etudiants-reclament-une-reglementation-sur-le-tri-par-IA-des-candidatures/",
@@ -40,14 +48,6 @@
             "date": "2026-12-25",
             "timestamp": 1798201860,
             "resume": "L'IA Claude refuse désormais de nombreux calculs. Des mathématiciens rapportent que les nouveaux garde-fous d'Anthropic rendent Opus 5.6 et Sonnet 5.6 inutilisables pour certaines…"
-        },
-        {
-            "titre": "Sam Altman d'OpenAI met en garde contre le fait que les développements en matière d'intelligence artificielle ont atteint un tournant critique et appelle à un renforcement en matière de régulation",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390515/Sam-Altman-d-OpenAI-met-en-garde-contre-le-fait-que-les-developpements-en-matiere-d-intelligence-artificielle-ont-atteint-un-tournant-critique-et-appelle-a-un-renforcement-en-matiere-de-regulation/",
-            "source": "Developpez.com",
-            "date": "2026-12-25",
-            "timestamp": 1798194300,
-            "resume": "Sam Altman d'OpenAI met en garde contre le fait que les développements en matière d'intelligence artificielle ont atteint un tournant critique et appelle à un renforcement en mati…"
         }
     ]
 }
