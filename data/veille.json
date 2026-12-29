@@ -1,13 +1,37 @@
 {
-    "date": 1798466165,
+    "date": 1798505502,
     "articles": [
         {
-            "titre": "DataGrip, l'EDI JetBrains pour les bases de données, débarque sur Visual Studio Code et Grok Build, apportant des outils de gestion de bases de données pour les développeurs et les agents IA",
-            "lien": "https://jetbrains.developpez.com/actu/390538/DataGrip-l-EDI-JetBrains-pour-les-bases-de-donnees-debarque-sur-Visual-Studio-Code-et-Grok-Build-apportant-des-outils-de-gestion-de-bases-de-donnees-pour-les-developpeurs-et-les-agents-IA/",
+            "titre": "La politique de confidentialité de PlayStation précise désormais que Sony s'autorise à utiliser vos données personnelles pour entraîner des modèles d'IA et d'apprentissage automatique, sans option de refus",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390605/La-politique-de-confidentialite-de-PlayStation-precise-desormais-que-Sony-s-autorise-a-utiliser-vos-donnees-personnelles-pour-entrainer-des-modeles-d-IA-et-d-apprentissage-automatique-sans-option-de-refus/",
             "source": "Developpez.com",
             "date": "2026-12-28",
-            "timestamp": 1798460700,
-            "resume": "DataGrip, l'EDI JetBrains pour les bases de données, débarque sur Visual Studio Code et Grok Build, apportant des outils de gestion de bases de données pour les développeurs et le…"
+            "timestamp": 1798483260,
+            "resume": "La politique de confidentialité de PlayStation précise désormais que Sony s'autorise à utiliser vos données personnelles pour entraîner des modèles d'IA et d'apprentissage automat…"
+        },
+        {
+            "titre": "Microsoft rend payants les sept outils d'IA de Notepad et celui de création d'images de Paint sous Windows 11. Les abonnements commencent à 9,99 $ par mois",
+            "lien": "https://windows.developpez.com/actu/390603/Microsoft-rend-payants-les-sept-outils-d-IA-de-Notepad-et-celui-de-creation-d-images-de-Paint-sous-Windows-11-Les-abonnements-commencent-a-9-99-par-mois/",
+            "source": "Developpez.com",
+            "date": "2026-12-28",
+            "timestamp": 1798470480,
+            "resume": "Microsoft rend payants les sept outils d'IA de Notepad et celui de création d'images de Paint sous Windows 11. Les abonnements commencent à 9,99 $ par moisMicrosoft n'a publié auc…"
+        },
+        {
+            "titre": "PaperCut NG et MF : des attaques assistées par IA exploitent plusieurs failles",
+            "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/papercut-ng-et-mf-des-attaques-assistees-par-ia-exploitent-plusieurs-failles",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-28",
+            "timestamp": 1798468322,
+            "resume": "Des attaquants exploitent en chaîne plusieurs vulnérabilités des serveurs de gestion d'impression PaperCut NG et MF avec l'aide de l'IA, selon l'éditeur. Celui-ci indique avoir ét…"
+        },
+        {
+            "titre": "Cyberattaques de Noël : les accès aux SI et les prestataires en première ligne",
+            "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-de-noel-les-acces-aux-si-et-les-prestataires-en-premiere-ligne",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-28",
+            "timestamp": 1798467120,
+            "resume": "Intrusion dans des environnements cloud de Mistral AI, données clients exposées chez les prestataires de La Poste Mobile et Nexity : les cyberattaques révélées autour de Noël, en …"
         },
         {
             "titre": "Le coût de l'assurance de la dette par le biais de swaps sur défaillance de crédit a atteint des niveaux records en décembre 2026 pour les principaux emprunteurs du secteur de l'IA, tels qu'Oracle et Nvidia",
@@ -24,30 +48,6 @@
             "date": "2026-12-28",
             "timestamp": 1798460520,
             "resume": "Google affirme mettre en place des garde-fous pour empêcher l'IA Gemini d'affaiblir la cryptographie, à la suite de longues discussions avec des experts en sécurité et d'un dialog…"
-        },
-        {
-            "titre": "Le mot de l'année au Japon est « gyurareru », un terme qui désigne la peur de perdre son emploi au profit de l'IA, en référence à la « singularité », moment où l'IA dépassera l'intelligence humaine",
-            "lien": "https://emploi.developpez.com/actu/390583/Le-mot-de-l-annee-au-Japon-est-gyurareru-un-terme-qui-designe-la-peur-de-perdre-son-emploi-au-profit-de-l-IA-en-reference-a-la-singularite-moment-ou-l-IA-depassera-l-intelligence-humaine/",
-            "source": "Developpez.com",
-            "date": "2026-12-28",
-            "timestamp": 1798460460,
-            "resume": "Le mot de l'année au Japon est « gyurareru », un terme qui désigne la peur de perdre son emploi au profit de l'IA, en référence à la « singularité », moment où l'IA dépassera l'in…"
-        },
-        {
-            "titre": "Les actions de Xerox s'envolent de 110 % alors que les investisseurs considèrent les documents papier comme une protection contre les cyberattaques basées sur l'IA",
-            "lien": "https://securite.developpez.com/actu/390573/Les-actions-de-Xerox-s-envolent-de-110-pourcent-alors-que-les-investisseurs-considerent-les-documents-papier-comme-une-protection-contre-les-cyberattaques-basees-sur-l-IA/",
-            "source": "Developpez.com",
-            "date": "2026-12-28",
-            "timestamp": 1798460400,
-            "resume": "Les actions de Xerox s'envolent de 110 % alors que les investisseurs considèrent les documents papier comme une protection contre les cyberattaques basées sur l'IALe cours de l'ac…"
-        },
-        {
-            "titre": "Microsoft utilise Claude pour refondre une appli intégrée à Windows 11 sous forme d'application web et non d'application native WinUI. Une partie de son code porte le nom de VibePhotos",
-            "lien": "https://windows.developpez.com/actu/390576/Microsoft-utilise-Claude-pour-refondre-une-appli-integree-a-Windows-11-sous-forme-d-application-web-et-non-d-application-native-WinUI-Une-partie-de-son-code-porte-le-nom-de-VibePhotos/",
-            "source": "Developpez.com",
-            "date": "2026-12-28",
-            "timestamp": 1798451460,
-            "resume": "Microsoft utilise Claude pour refondre une appli intégrée à Windows 11 sous forme d'application web et non d'application native WinUI. Une partie de son code porte le nom de VibeP…"
         }
     ]
 }
