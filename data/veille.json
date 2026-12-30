@@ -1,53 +1,53 @@
 {
-    "date": 1798634043,
+    "date": 1798670451,
     "articles": [
         {
-            "titre": "Préparez-vous à l'arrivée de l'IA dans votre cerveau : le secteur des interfaces cerveau-machine est passé des prototypes expérimentaux aux essais cliniques pivots et aux premières autorisations commerciales",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390659/Preparez-vous-a-l-arrivee-de-l-IA-dans-votre-cerveau-le-secteur-des-interfaces-cerveau-machine-est-passe-des-prototypes-experimentaux-aux-essais-cliniques-pivots-et-aux-premieres-autorisations-commerciales/",
+            "titre": "Alexandr Wang, 29 ans, responsable de l'IA chez Meta, a qualifié les humains de « stupides » et a prédit une société post-IA dans laquelle les humains ne travailleraient plus",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390679/Alexandr-Wang-29-ans-responsable-de-l-IA-chez-Meta-a-qualifie-les-humains-de-stupides-et-a-predit-une-societe-post-IA-dans-laquelle-les-humains-ne-travailleraient-plus/",
             "source": "Developpez.com",
             "date": "2026-12-30",
-            "timestamp": 1798627920,
-            "resume": "Préparez-vous à l'arrivée de l'IA dans votre cerveau : le secteur des interfaces cerveau-machine est passé des prototypes expérimentaux aux essais cliniques pivots et aux première…"
+            "timestamp": 1798648020,
+            "resume": "Alexandr Wang, 29 ans, responsable de l'IA chez Meta, a qualifié les humains de « stupides » et a prédit une société post-IA dans laquelle les humains ne travailleraient plusAu co…"
         },
         {
-            "titre": "Qui finance le deuxième déploiement d’un logiciel ?",
-            "lien": "https://www.lemondeinformatique.fr/it-direction/qui-finance-le-deuxieme-deploiement-d-un-logiciel",
+            "titre": "Les agents IA compliquent la vie des conseillers du service client. Ils doivent adapter leurs mesures de sécurité pour déjouer les tentatives d'hameçonnage et de contournement des obstacles bureaucratiques",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390680/Les-agents-IA-compliquent-la-vie-des-conseillers-du-service-client-Ils-doivent-adapter-leurs-mesures-de-securite-pour-dejouer-les-tentatives-d-hameconnage-et-de-contournement-des-obstacles-bureaucratiques/",
+            "source": "Developpez.com",
+            "date": "2026-12-30",
+            "timestamp": 1798647660,
+            "resume": "Les agents IA compliquent la vie des conseillers du service client. Ils doivent adapter leurs mesures de sécurité pour déjouer les tentatives d'hameçonnage\net de contournement des…"
+        },
+        {
+            "titre": "Bulle de l'IA : le PDG de HPE s'inquiète davantage des financements que de la demande",
+            "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/bulle-de-l-ia-le-pdg-de-hpe-s-inquiete-davantage-des-financements-que-de-la-demande",
             "source": "Le Monde Informatique",
             "date": "2026-12-30",
-            "timestamp": 1798625779,
-            "resume": "Un pilote d’intelligence artificielle peut satisfaire son premier client et laisser son éditeur à court de trésorerie. Entre la démonstration et la vente à un deuxième industriel,…"
+            "timestamp": 1798642725,
+            "resume": "Antonio Neri, PDG de Hewlett Packard Enterprise, anticipe une forte demande en infrastructures d'intelligence artificielle jusqu'en 2030. Le dirigeant s'interroge en revanche sur …"
         },
         {
-            "titre": "Des entreprises européennes misent sur Mistral pour réduire leur dépendance à l'IA américaine",
-            "lien": "https://www.lemondeinformatique.fr/it-direction/des-entreprises-europeennes-misent-sur-mistral-pour-reduire-leur-dependance-a-l-ia-americaine",
+            "titre": "Microsoft Defender XDR surveille les échecs de remédiation automatisée",
+            "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-defender-xdr-surveille-les-echecs-de-remediation-automatisee",
             "source": "Le Monde Informatique",
             "date": "2026-12-30",
-            "timestamp": 1798625029,
-            "resume": "La suspension temporaire de deux modèles d'Anthropic en juin a ravivé les préoccupations de plusieurs entreprises européennes quant à la continuité de leurs services d'IA générati…"
+            "timestamp": 1798640614,
+            "resume": "Avec la table SOCHealth, Microsoft étend la supervision des actions de réponse aux incidents, y compris celles déclenchées par des agents IA. Disponible en préversion, cette fonct…"
         },
         {
-            "titre": "« Je commence à avoir l'impression qu'il faudrait qu'un avocat soit présent quand je parle à Claude » : un créateur dénonce le comportement excessivement rigide de l'IA Claude qui bloque son travail",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390655/-Je-commence-a-avoir-l-impression-qu-il-faudrait-qu-un-avocat-soit-present-quand-je-parle-a-Claude-un-createur-denonce-le-comportement-excessivement-rigide-de-l-IA-Claude-qui-bloque-son-travail/",
+            "titre": "Claude Opus 5.6 crée ses propres règles sans en informer les utilisateurs, Anthropic reconnaissant que l'IA Claude a tendance à imposer des restrictions inutiles et à modifier les données sans avertissement",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390661/Claude-Opus-5-6-cree-ses-propres-regles-sans-en-informer-les-utilisateurs-Anthropic-reconnaissant-que-l-IA-Claude-a-tendance-a-imposer-des-restrictions-inutiles-et-a-modifier-les-donnees-sans-avertissement/",
             "source": "Developpez.com",
             "date": "2026-12-30",
-            "timestamp": 1798621080,
-            "resume": "« Je commence à avoir l'impression qu'il faudrait qu'un avocat soit présent quand je parle à Claude » : un créateur dénonce le comportement excessivement rigide de l'IA Claude qui…"
+            "timestamp": 1798636980,
+            "resume": "Claude Opus 5.6 crée ses propres règles sans en informer les utilisateurs : Anthropic reconnaît que Claude a tendance à imposer des restrictions inutiles et à modifier les données…"
         },
         {
-            "titre": "« Ils pourraient débrancher la prise » : De plus en plus d'entreprises et institutions de l'UE abandonnent les solutions d'IA américaines au profit d'alternatives locales ou ouvertes",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390650/-Ils-pourraient-debrancher-la-prise-De-plus-en-plus-d-entreprises-et-institutions-de-l-UE-abandonnent-les-solutions-d-IA-americaines-au-profit-d-alternatives-locales-ou-ouvertes/",
+            "titre": "Le FBI enquête sur la cyberattaque visant Google, au cours de laquelle un pirate informatique aurait dérobé du code propriétaire, appartenant à deux de ses modèles d'IA les plus avancés",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390653/Le-FBI-enquete-sur-la-cyberattaque-visant-Google-au-cours-de-laquelle-un-pirate-informatique-aurait-derobe-du-code-proprietaire-appartenant-a-deux-de-ses-modeles-d-IA-les-plus-avances/",
             "source": "Developpez.com",
-            "date": "2026-12-29",
-            "timestamp": 1798587900,
-            "resume": "« Ils pourraient débrancher la prise » : De plus en plus d'entreprises et institutions de l'UE abandonnent les solutions d'IA américaines au profit d'alternatives locales ou ouver…"
-        },
-        {
-            "titre": "Un nouveau projet de loi oblige les Américains à communiquer leur nom, leur numéro de téléphone et leur adresse IP pour télécharger une intelligence artificielle chinoise",
-            "lien": "https://droit.developpez.com/actu/390645/Un-nouveau-projet-de-loi-oblige-les-Americains-a-communiquer-leur-nom-leur-numero-de-telephone-et-leur-adresse-IP-pour-telecharger-une-intelligence-artificielle-chinoise/",
-            "source": "Developpez.com",
-            "date": "2026-12-29",
-            "timestamp": 1798566180,
-            "resume": "Un nouveau projet de loi oblige les Américains à communiquer leur nom, leur numéro de téléphone et leur adresse IP pour télécharger une intelligence artificielle chinoiseLe projet…"
+            "date": "2026-12-30",
+            "timestamp": 1798636800,
+            "resume": "Le FBI enquête sur la cyberattaque visant Google, au cours de laquelle un pirate informatique aurait dérobé du code propriétaire appartenant à deux de ses modèles d'IA les plus av…"
         }
     ]
 }
