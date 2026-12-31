@@ -1,53 +1,53 @@
 {
-    "date": 1798721586,
+    "date": 1798756149,
     "articles": [
         {
-            "titre": "Cryptographie post-quantique : la NSA liste les algorithmes à remplacer en priorité",
-            "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-liste-les-algorithmes-a-remplacer-en-priorite",
-            "source": "Le Monde Informatique",
-            "date": "2026-12-31",
-            "timestamp": 1798721100,
-            "resume": "Des découvertes mathématiques réalisées par des laboratoires américains d'intelligence artificielle conduisent Washington à accélérer la transition vers la cryptographie post-quan…"
-        },
-        {
-            "titre": "Google avertit que ses modèles d'IA Gemini 4 Hydrogen et Gemini 4 Carbon sont désormais entre les mains de pirates qui peuvent s'en servir pour causer des scénarios catastrophe à l'échelle globale",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390696/Google-avertit-que-ses-modeles-d-IA-Gemini-4-Hydrogen-et-Gemini-4-Carbon-sont-desormais-entre-les-mains-de-pirates-qui-peuvent-s-en-servir-pour-causer-des-scenarios-catastrophe-a-l-echelle-globale/",
+            "titre": "« Artificial » : un thriller horrifique qui retrace la genèse d'OpenAI et l'avènement d'une IA apocalyptique. Il dépeint l'hubris et la froideur de Sam Altman et d'autres magnats de la tech comme Elon Musk",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390722/-Artificial-un-thriller-horrifique-qui-retrace-la-genese-d-OpenAI-et-l-avenement-d-une-IA-apocalyptique-Il-depeint-l-hubris-et-la-froideur-de-Sam-Altman-et-d-autres-magnats-de-la-tech-comme-Elon-Musk/",
             "source": "Developpez.com",
             "date": "2026-12-31",
-            "timestamp": 1798713180,
-            "resume": "Google avertit que ses modèles d'IA Gemini 4 Hydrogen et Gemini 4 Carbon sont désormais entre les mains de pirates qui peuvent s'en servir pour causer des scénarios catastrophe à …"
+            "timestamp": 1798739580,
+            "resume": "« Artificial » : un thriller horrifique qui retrace la genèse d'OpenAI et l'avènement d'une IA apocalyptique. Il dépeint l'hubris et la froideur de Sam Altman\net d'autres magnats …"
         },
         {
-            "titre": "SpaceX aurait utilisé Claude pour entraîner Grok",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/spacex-aurait-utilise-claude-pour-entrainer-grok",
+            "titre": "La Silicon Valley se demande si l'IA devrait nous gouverner : le secteur technologique semble convaincu qu'un « passage de relais » entre humain et IA est imminent",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390718/La-Silicon-Valley-se-demande-si-l-IA-devrait-nous-gouverner-le-secteur-technologique-semble-convaincu-qu-un-passage-de-relais-entre-humain-et-IA-est-imminent/",
+            "source": "Developpez.com",
+            "date": "2026-12-31",
+            "timestamp": 1798732860,
+            "resume": "La Silicon Valley se demande si l'IA devrait nous gouverner : le secteur technologique semble convaincu qu'un « passage de relais » entre humain et IA est imminentDean Ball, un di…"
+        },
+        {
+            "titre": "IA vocale : 2027, l'année du passage à l'échelle dans les entreprises",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-vocale-2027-l-annee-du-passage-a-l-echelle-dans-les-entreprises",
             "source": "Le Monde Informatique",
             "date": "2026-12-31",
-            "timestamp": 1798712569,
-            "resume": "Pendant plus d'un an, les équipes d'Elon Musk auraient exploité Claude pour améliorer Grok, quitte à contourner les restrictions d'Anthropic, révèle le New York Times. Selon une s…"
+            "timestamp": 1798728300,
+            "resume": "En deux semaines, Google, Meta, OpenAI et Alibaba ont présenté de nouveaux modèles de conversation en temps réel. Plus de la moitié des multinationales interrogées par Avoxi et Me…"
         },
         {
-            "titre": "IA générative : les nouveaux modèles perdent rapidement du terrain face à leurs successeurs",
-            "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-generative-les-nouveaux-modeles-perdent-rapidement-du-terrain-face-a-leurs-successeurs",
-            "source": "Le Monde Informatique",
+            "titre": "Le modèle d'IA Marlin-4B, un petit modèle open source gratuit ne nécessitant que 2,6 Go, atteint une performance de 115 téraflops par seconde, surpassant ainsi les modèles Mistral 24B et Gemma 12B",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390692/Le-modele-d-IA-Marlin-4B-un-petit-modele-open-source-gratuit-ne-necessitant-que-2-6-Go-atteint-une-performance-de-115-teraflops-par-seconde-surpassant-ainsi-les-modeles-Mistral-24B-et-Gemma-12B/",
+            "source": "Developpez.com",
             "date": "2026-12-31",
-            "timestamp": 1798710955,
-            "resume": "La durée de vie commerciale des modèles d'intelligence artificielle se raccourcit. Selon les données d'OpenRouter reprises dans son rapport State of AI 2026, 82 % des tokens conso…"
+            "timestamp": 1798725840,
+            "resume": "Le modèle d'IA Marlin-4B, un petit modèle open source gratuit ne nécessitant que 2,6 Go, atteint une performance de 115 téraflops par seconde, surpassant ainsi les modèles Mistral…"
         },
         {
-            "titre": "La société française Mistral AI confirme une intrusion dans les environnements de test cloud de Vibe, son assistant IA de programmation et de bureautique, exposant le code client et les données de session",
-            "lien": "https://securite.developpez.com/actu/390694/La-societe-francaise-Mistral-AI-confirme-une-intrusion-dans-les-environnements-de-test-cloud-de-Vibe-son-assistant-IA-de-programmation-et-de-bureautique-exposant-le-code-client-et-les-donnees-de-session/",
-            "source": "Developpez.com Sécurité",
+            "titre": "Mustafa Suleyman, PDG de Microsoft AI, met en garde contre une IA autosuffisante capable de générer des revenus, et prédit que l'IA finira par payer les frais de serveur et échappera au contrôle humain",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390695/Mustafa-Suleyman-PDG-de-Microsoft-AI-met-en-garde-contre-une-IA-autosuffisante-capable-de-generer-des-revenus-et-predit-que-l-IA-finira-par-payer-les-frais-de-serveur-et-echappera-au-controle-humain/",
+            "source": "Developpez.com",
             "date": "2026-12-31",
-            "timestamp": 1798710540,
-            "resume": "La société française Mistral AI confirme une intrusion dans les environnements de test cloud de Vibe, son assistant IA de programmation et de bureautique, exposant le code client …"
+            "timestamp": 1798725720,
+            "resume": "Mustafa Suleyman, PDG de Microsoft AI, met en garde contre une IA autosuffisante capable de générer des revenus, et prédit que l'IA finira par payer les frais de serveur et échapp…"
         },
         {
-            "titre": "IA en 2027 : le patron de Microsoft AI prédit une automatisation massive et redoute une perte de contrôle",
-            "lien": "https://www.lemondeinformatique.fr/it-direction/ia-en-2027-le-patron-de-microsoft-ai-predit-une-automatisation-massive-et-redoute-une-perte-de-controle",
-            "source": "Le Monde Informatique",
+            "titre": "Le déploiement d'outils d'IA sans repenser les flux de travail et les structures des effectifs s'avère insuffisant pour générer des gains de productivité significatifs, selon un rapport de McKinsey",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390702/Le-deploiement-d-outils-d-IA-sans-repenser-les-flux-de-travail-et-les-structures-des-effectifs-s-avere-insuffisant-pour-generer-des-gains-de-productivite-significatifs-selon-un-rapport-de-McKinsey/",
+            "source": "Developpez.com",
             "date": "2026-12-31",
-            "timestamp": 1798708425,
-            "resume": "Deux jours après l'appel de Satya Nadella à mieux contrôler les agents IA, le patron de Microsoft AI livre quinze prédictions pour 2027. Mustafa Suleyman maintient que la majorité…"
+            "timestamp": 1798725600,
+            "resume": "Le déploiement d'outils d'IA sans repenser les flux de travail et les structures des effectifs s'avère insuffisant pour générer des gains de productivité significatifs, selon un r…"
         }
     ]
 }
