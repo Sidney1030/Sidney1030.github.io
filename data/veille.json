@@ -1,53 +1,53 @@
 {
-    "date": 1798670451,
+    "date": 1798721586,
     "articles": [
         {
-            "titre": "Alexandr Wang, 29 ans, responsable de l'IA chez Meta, a qualifié les humains de « stupides » et a prédit une société post-IA dans laquelle les humains ne travailleraient plus",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390679/Alexandr-Wang-29-ans-responsable-de-l-IA-chez-Meta-a-qualifie-les-humains-de-stupides-et-a-predit-une-societe-post-IA-dans-laquelle-les-humains-ne-travailleraient-plus/",
-            "source": "Developpez.com",
-            "date": "2026-12-30",
-            "timestamp": 1798648020,
-            "resume": "Alexandr Wang, 29 ans, responsable de l'IA chez Meta, a qualifié les humains de « stupides » et a prédit une société post-IA dans laquelle les humains ne travailleraient plusAu co…"
-        },
-        {
-            "titre": "Les agents IA compliquent la vie des conseillers du service client. Ils doivent adapter leurs mesures de sécurité pour déjouer les tentatives d'hameçonnage et de contournement des obstacles bureaucratiques",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390680/Les-agents-IA-compliquent-la-vie-des-conseillers-du-service-client-Ils-doivent-adapter-leurs-mesures-de-securite-pour-dejouer-les-tentatives-d-hameconnage-et-de-contournement-des-obstacles-bureaucratiques/",
-            "source": "Developpez.com",
-            "date": "2026-12-30",
-            "timestamp": 1798647660,
-            "resume": "Les agents IA compliquent la vie des conseillers du service client. Ils doivent adapter leurs mesures de sécurité pour déjouer les tentatives d'hameçonnage\net de contournement des…"
-        },
-        {
-            "titre": "Bulle de l'IA : le PDG de HPE s'inquiète davantage des financements que de la demande",
-            "lien": "https://www.lemondeinformatique.fr/infrastructure-cloud/bulle-de-l-ia-le-pdg-de-hpe-s-inquiete-davantage-des-financements-que-de-la-demande",
+            "titre": "Cryptographie post-quantique : la NSA liste les algorithmes à remplacer en priorité",
+            "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-liste-les-algorithmes-a-remplacer-en-priorite",
             "source": "Le Monde Informatique",
-            "date": "2026-12-30",
-            "timestamp": 1798642725,
-            "resume": "Antonio Neri, PDG de Hewlett Packard Enterprise, anticipe une forte demande en infrastructures d'intelligence artificielle jusqu'en 2030. Le dirigeant s'interroge en revanche sur …"
+            "date": "2026-12-31",
+            "timestamp": 1798721100,
+            "resume": "Des découvertes mathématiques réalisées par des laboratoires américains d'intelligence artificielle conduisent Washington à accélérer la transition vers la cryptographie post-quan…"
         },
         {
-            "titre": "Microsoft Defender XDR surveille les échecs de remédiation automatisée",
-            "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-defender-xdr-surveille-les-echecs-de-remediation-automatisee",
+            "titre": "Google avertit que ses modèles d'IA Gemini 4 Hydrogen et Gemini 4 Carbon sont désormais entre les mains de pirates qui peuvent s'en servir pour causer des scénarios catastrophe à l'échelle globale",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390696/Google-avertit-que-ses-modeles-d-IA-Gemini-4-Hydrogen-et-Gemini-4-Carbon-sont-desormais-entre-les-mains-de-pirates-qui-peuvent-s-en-servir-pour-causer-des-scenarios-catastrophe-a-l-echelle-globale/",
+            "source": "Developpez.com",
+            "date": "2026-12-31",
+            "timestamp": 1798713180,
+            "resume": "Google avertit que ses modèles d'IA Gemini 4 Hydrogen et Gemini 4 Carbon sont désormais entre les mains de pirates qui peuvent s'en servir pour causer des scénarios catastrophe à …"
+        },
+        {
+            "titre": "SpaceX aurait utilisé Claude pour entraîner Grok",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/spacex-aurait-utilise-claude-pour-entrainer-grok",
             "source": "Le Monde Informatique",
-            "date": "2026-12-30",
-            "timestamp": 1798640614,
-            "resume": "Avec la table SOCHealth, Microsoft étend la supervision des actions de réponse aux incidents, y compris celles déclenchées par des agents IA. Disponible en préversion, cette fonct…"
+            "date": "2026-12-31",
+            "timestamp": 1798712569,
+            "resume": "Pendant plus d'un an, les équipes d'Elon Musk auraient exploité Claude pour améliorer Grok, quitte à contourner les restrictions d'Anthropic, révèle le New York Times. Selon une s…"
         },
         {
-            "titre": "Claude Opus 5.6 crée ses propres règles sans en informer les utilisateurs, Anthropic reconnaissant que l'IA Claude a tendance à imposer des restrictions inutiles et à modifier les données sans avertissement",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390661/Claude-Opus-5-6-cree-ses-propres-regles-sans-en-informer-les-utilisateurs-Anthropic-reconnaissant-que-l-IA-Claude-a-tendance-a-imposer-des-restrictions-inutiles-et-a-modifier-les-donnees-sans-avertissement/",
-            "source": "Developpez.com",
-            "date": "2026-12-30",
-            "timestamp": 1798636980,
-            "resume": "Claude Opus 5.6 crée ses propres règles sans en informer les utilisateurs : Anthropic reconnaît que Claude a tendance à imposer des restrictions inutiles et à modifier les données…"
+            "titre": "IA générative : les nouveaux modèles perdent rapidement du terrain face à leurs successeurs",
+            "lien": "https://www.lemondeinformatique.fr/donnees-ia/ia-generative-les-nouveaux-modeles-perdent-rapidement-du-terrain-face-a-leurs-successeurs",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-31",
+            "timestamp": 1798710955,
+            "resume": "La durée de vie commerciale des modèles d'intelligence artificielle se raccourcit. Selon les données d'OpenRouter reprises dans son rapport State of AI 2026, 82 % des tokens conso…"
         },
         {
-            "titre": "Le FBI enquête sur la cyberattaque visant Google, au cours de laquelle un pirate informatique aurait dérobé du code propriétaire, appartenant à deux de ses modèles d'IA les plus avancés",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390653/Le-FBI-enquete-sur-la-cyberattaque-visant-Google-au-cours-de-laquelle-un-pirate-informatique-aurait-derobe-du-code-proprietaire-appartenant-a-deux-de-ses-modeles-d-IA-les-plus-avances/",
-            "source": "Developpez.com",
-            "date": "2026-12-30",
-            "timestamp": 1798636800,
-            "resume": "Le FBI enquête sur la cyberattaque visant Google, au cours de laquelle un pirate informatique aurait dérobé du code propriétaire appartenant à deux de ses modèles d'IA les plus av…"
+            "titre": "La société française Mistral AI confirme une intrusion dans les environnements de test cloud de Vibe, son assistant IA de programmation et de bureautique, exposant le code client et les données de session",
+            "lien": "https://securite.developpez.com/actu/390694/La-societe-francaise-Mistral-AI-confirme-une-intrusion-dans-les-environnements-de-test-cloud-de-Vibe-son-assistant-IA-de-programmation-et-de-bureautique-exposant-le-code-client-et-les-donnees-de-session/",
+            "source": "Developpez.com Sécurité",
+            "date": "2026-12-31",
+            "timestamp": 1798710540,
+            "resume": "La société française Mistral AI confirme une intrusion dans les environnements de test cloud de Vibe, son assistant IA de programmation et de bureautique, exposant le code client …"
+        },
+        {
+            "titre": "IA en 2027 : le patron de Microsoft AI prédit une automatisation massive et redoute une perte de contrôle",
+            "lien": "https://www.lemondeinformatique.fr/it-direction/ia-en-2027-le-patron-de-microsoft-ai-predit-une-automatisation-massive-et-redoute-une-perte-de-controle",
+            "source": "Le Monde Informatique",
+            "date": "2026-12-31",
+            "timestamp": 1798708425,
+            "resume": "Deux jours après l'appel de Satya Nadella à mieux contrôler les agents IA, le patron de Microsoft AI livre quinze prédictions pour 2027. Mustafa Suleyman maintient que la majorité…"
         }
     ]
 }
