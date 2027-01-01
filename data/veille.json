@@ -1,6 +1,22 @@
 {
-    "date": 1798809954,
+    "date": 1798842765,
     "articles": [
+        {
+            "titre": "SpaceX lance le modèle d'IA Grok 5 en version bêta, destiné à la résolution de problèmes de programmation, d'ingénierie, de mathématiques et de sciences, avec un bond en avant par rapport à son prédécesseur",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390732/SpaceX-lance-le-modele-d-IA-Grok-5-en-version-beta-destine-a-la-resolution-de-problemes-de-programmation-d-ingenierie-de-mathematiques-et-de-sciences-avec-un-bond-en-avant-par-rapport-a-son-predecesseur/",
+            "source": "Developpez.com",
+            "date": "2027-01-01",
+            "timestamp": 1798829100,
+            "resume": "SpaceX lance le modèle d'IA Grok 5 en version bêta, destiné à la résolution de problèmes de programmation, d'ingénierie, de mathématiques et de sciences, avec un bond en avant par…"
+        },
+        {
+            "titre": "Alibaba lance Qwen-Image-3.5, un modèle d'IA multimodale de génération rapide d'image, qui promet une stabilité au niveau du pixel même après des centaines de modifications",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390730/Alibaba-lance-Qwen-Image-3-5-un-modele-d-IA-multimodale-de-generation-rapide-d-image-qui-promet-une-stabilite-au-niveau-du-pixel-meme-apres-des-centaines-de-modifications/",
+            "source": "Developpez.com",
+            "date": "2027-01-01",
+            "timestamp": 1798812780,
+            "resume": "Alibaba lance Qwen-Image-3.5, un modèle d'IA multimodale de génération rapide d'image, qui promet une stabilité au niveau du pixel même après des centaines de modificationsAlibaba…"
+        },
         {
             "titre": "Au troisième trimestre 2026, OpenAI a perdu 13,5 milliards, soit plus que les pertes cumulées de son concurrent Anthropic depuis sa création. L'entreprise prévoit de brûler au total 45 milliards en 2026",
             "lien": "https://intelligence-artificielle.developpez.com/actu/390727/Au-troisieme-trimestre-2026-OpenAI-a-perdu-13-5-milliards-soit-plus-que-les-pertes-cumulees-de-son-concurrent-Anthropic-depuis-sa-creation-L-entreprise-prevoit-de-bruler-au-total-45-milliards-en-2026/",
@@ -32,22 +48,6 @@
             "date": "2026-12-31",
             "timestamp": 1798728300,
             "resume": "En deux semaines, Google, Meta, OpenAI et Alibaba ont présenté de nouveaux modèles de conversation en temps réel. Plus de la moitié des multinationales interrogées par Avoxi et Me…"
-        },
-        {
-            "titre": "Le modèle d'IA Marlin-4B, un petit modèle open source gratuit ne nécessitant que 2,6 Go, atteint une performance de 115 téraflops par seconde, surpassant ainsi les modèles Mistral 24B et Gemma 12B",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390692/Le-modele-d-IA-Marlin-4B-un-petit-modele-open-source-gratuit-ne-necessitant-que-2-6-Go-atteint-une-performance-de-115-teraflops-par-seconde-surpassant-ainsi-les-modeles-Mistral-24B-et-Gemma-12B/",
-            "source": "Developpez.com",
-            "date": "2026-12-31",
-            "timestamp": 1798725840,
-            "resume": "Le modèle d'IA Marlin-4B, un petit modèle open source gratuit ne nécessitant que 2,6 Go, atteint une performance de 115 téraflops par seconde, surpassant ainsi les modèles Mistral…"
-        },
-        {
-            "titre": "Mustafa Suleyman, PDG de Microsoft AI, met en garde contre une IA autosuffisante capable de générer des revenus, et prédit que l'IA finira par payer les frais de serveur et échappera au contrôle humain",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390695/Mustafa-Suleyman-PDG-de-Microsoft-AI-met-en-garde-contre-une-IA-autosuffisante-capable-de-generer-des-revenus-et-predit-que-l-IA-finira-par-payer-les-frais-de-serveur-et-echappera-au-controle-humain/",
-            "source": "Developpez.com",
-            "date": "2026-12-31",
-            "timestamp": 1798725720,
-            "resume": "Mustafa Suleyman, PDG de Microsoft AI, met en garde contre une IA autosuffisante capable de générer des revenus, et prédit que l'IA finira par payer les frais de serveur et échapp…"
         }
     ]
 }
