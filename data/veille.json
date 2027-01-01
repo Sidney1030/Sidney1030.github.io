@@ -1,6 +1,14 @@
 {
-    "date": 1798756149,
+    "date": 1798809954,
     "articles": [
+        {
+            "titre": "Au troisième trimestre 2026, OpenAI a perdu 13,5 milliards, soit plus que les pertes cumulées de son concurrent Anthropic depuis sa création. L'entreprise prévoit de brûler au total 45 milliards en 2026",
+            "lien": "https://intelligence-artificielle.developpez.com/actu/390727/Au-troisieme-trimestre-2026-OpenAI-a-perdu-13-5-milliards-soit-plus-que-les-pertes-cumulees-de-son-concurrent-Anthropic-depuis-sa-creation-L-entreprise-prevoit-de-bruler-au-total-45-milliards-en-2026/",
+            "source": "Developpez.com",
+            "date": "2027-01-01",
+            "timestamp": 1798804140,
+            "resume": "Au troisième trimestre 2026, OpenAI a perdu 13,5 milliards, soit plus que les pertes cumulées de son concurrent Anthropic depuis sa création\nL'entreprise prévoit de brûler au tota…"
+        },
         {
             "titre": "« Artificial » : un thriller horrifique qui retrace la genèse d'OpenAI et l'avènement d'une IA apocalyptique. Il dépeint l'hubris et la froideur de Sam Altman et d'autres magnats de la tech comme Elon Musk",
             "lien": "https://intelligence-artificielle.developpez.com/actu/390722/-Artificial-un-thriller-horrifique-qui-retrace-la-genese-d-OpenAI-et-l-avenement-d-une-IA-apocalyptique-Il-depeint-l-hubris-et-la-froideur-de-Sam-Altman-et-d-autres-magnats-de-la-tech-comme-Elon-Musk/",
@@ -40,14 +48,6 @@
             "date": "2026-12-31",
             "timestamp": 1798725720,
             "resume": "Mustafa Suleyman, PDG de Microsoft AI, met en garde contre une IA autosuffisante capable de générer des revenus, et prédit que l'IA finira par payer les frais de serveur et échapp…"
-        },
-        {
-            "titre": "Le déploiement d'outils d'IA sans repenser les flux de travail et les structures des effectifs s'avère insuffisant pour générer des gains de productivité significatifs, selon un rapport de McKinsey",
-            "lien": "https://intelligence-artificielle.developpez.com/actu/390702/Le-deploiement-d-outils-d-IA-sans-repenser-les-flux-de-travail-et-les-structures-des-effectifs-s-avere-insuffisant-pour-generer-des-gains-de-productivite-significatifs-selon-un-rapport-de-McKinsey/",
-            "source": "Developpez.com",
-            "date": "2026-12-31",
-            "timestamp": 1798725600,
-            "resume": "Le déploiement d'outils d'IA sans repenser les flux de travail et les structures des effectifs s'avère insuffisant pour générer des gains de productivité significatifs, selon un r…"
         }
     ]
 }
